@@ -25,19 +25,19 @@
 * [Accessibility][Accessibility]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> Awareness
-* [Getting Started][GettingStartedDB]
-* [Schemas][Schemas]
+* [About][AboutAwareness]
+* [Project Lockdown][PLD]
+* [Stage Play][StagePlay]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100782836-f3a60c00-3447-11eb-9273-1b65d8f020ff.jpg" alt="Back Office" title="Back Office" xwidth="100" height="15" /> Engagement
-* [Getting Started][GettingStartedBO]
-* [Sources][Sources]
+* [About][AboutEngagement]
+* [TechUp][TU]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Strategic
-* [Getting Started][GettingStartedFunnels]
-* [Insourcing][Insourcing]
-* [Crowdsourcing][Crowdsourcing]
-* [Machine Learning][MachineLearning]
-* [Direct Feed][DirectFeed]
+* [About][AboutStrategic]
+* [UDDR][UDDR]
+* [NFDR][NFDR]
+* [BHR in Tech][BiT]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94660914-e92ca080-0338-11eb-94ed-72817fadbd2c.png" alt="Data Entry Interface" title="Data Entry Interface" xwidth="100" height="15" /> Data E. Interface
 * [Getting Started][GettingStartedDEI]

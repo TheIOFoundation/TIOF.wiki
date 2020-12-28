@@ -11,13 +11,8 @@
    - [Mission](#Mission)
    - [Vision](#Vision)
    - [Values](#Values)
-
-
-
 3. [Engaged Individuals](#Engaged-Individuals)
 4. [Partner Network](#Partner-Network)
-5. [Awards](#Awards)
-6. [External Data Sources](#External-Data-Sources)
 7. [Acknowledgments](#Acknowledgments)
 8. [Attributions](#Attributions)
 
@@ -65,67 +60,6 @@ Please note that some of our Editors prefer to remain anonymous. There are many 
 
 
 # Partner Network
-
-Project Lockdown has created a network of partner organizations that actively collaborate in a diverse range of areas.
-
-## <img src="https://user-images.githubusercontent.com/9198668/84808812-d0bfa100-b03b-11ea-92c8-ec8f4b8e2113.png" alt="The IO Foundation" title="The IO Foundation" width="50px" height="50px" align="center" /> The IO Foundation
-
-[The IO Foundation (TIOF)](www.TheIOFoundation.org)is a global non-profit organization advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, protect and provide solutions for Digital Rights, thus aiming to bridge technological and humanitarian perspectives. 
-As data becomes an increasingly powerful economic, political, and social force, programmers are becoming the next generation of human rights defenders. There remains, however, a limited international understanding of the impact of technology on human rights.
-Following its vision of a world where Human Rights and Digital Rights are one and the same, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with other organizations, both from civil society and bodies of governance.
-
-
-
-## <img src="https://user-images.githubusercontent.com/9198668/84809565-c520aa00-b03c-11ea-8a04-90a9e23a372a.png" alt="Code for All" title="Code for All" width="50px" height="50px" align="center" /> Code for All
-
-[Code for All](https://CodeForAll.org/) is an international network of civic tech organizations that drive change through digital technology, citizen participation, collaborative decision-making and good governance to deliver solutions for social challenges while improving the relationship between governments and citizens.
-
-The network enables individual organizations to scale by leveraging international resources, sharing expertise and promoting shared funding to tackle social issues collectively. Our diversity allows for varied approaches and solutions, while motivating alternative and modern methods for government.
-
-
-
-## <img src="https://user-images.githubusercontent.com/9198668/84810657-3c0a7280-b03e-11ea-8053-5db4db7360dd.png" alt="Code for NL" title="Code for NL" width="50px" height="50px" align="center" />Code for NL
-
-[Code for NL](https://www.CodeFor.nl/) is a member of the Code for All network and a key stakeholder in the initial development of Project Lockdown.
-
-
-
-## <img src="https://user-images.githubusercontent.com/9198668/84809563-c4881380-b03c-11ea-871b-6755d2a3306b.png" alt="Netmission" title="Netmission" width="50px" height="50px" align="center" /> Netmission
-
-Supported by [DotAsia Organisation](https://dot.asia/), [NetMission.Asia](https://NetMission.asia/) is an initiative designed to empower young minds and to constructively contribute to the local, regional and global Internet governance discourse through organizing the Hong Kong Youth Internet Governance Forum (HKyIGF), international conferences and community projects. NetMission.Asia has been actively participating in various Internet conferences both regionally and globally, including ICANN meetings, IGF, APrIGF, Asia Pacific Internet Governance Academy (APIGA) and the Asia Pacific Next Generation Camp (APNG Camp) among others.
-
-
-
-## <img src="https://user-images.githubusercontent.com/9198668/84809555-c356e680-b03c-11ea-95f0-504fff91999b.png" alt="Open Development Mekong" title="Open Development Mekong" width="50px" height="50px" align="center" /> Open Development Mekong
-
-[Open Development Initiative (ODI)](https://OpenDevelopmentMekong.net/en/), a project of [East-West Management Institute (EWMI)](http://ewmi.org/), stimulates public demand, builds coalitions, and offers a constantly evolving platform to support the transparent sharing and analysis of data to improve and inform constructive dialogue and decision-making for sustainable and equitable development. 
-
-
-
-<a href="#top">Back to top</a>
-
-
-# External Data Sources
-
-[Work In Progress]
-
-<!--
-Population
-COVID-19 Data: API.CoronaTracker.com
--->
-
-
-
-<a href="#top">Back to top</a>
-
-
-# Awards
-Project Lockdown participated in the [EU vs Virus Hackathon](https://eunitedvsvirus.devpost.com/) organized by the [European Commission](https://ec.europa.eu/info/index_en/) on April 24-26 2020 where it emerged as a [Challenge Winner](https://eunitedvsvirus.devpost.com/submissions/search?utf8=%E2%9C%93&terms=%22project+lockdown%22&sort=recent).
-
-After successfully participating in the [EU vs Virus Matchathon](https://www.euvsvirus.org/), where it fared as one of the the Top 10 projects per successful pledges, the initiative is now a member of the [COVID-19 Challenge Platform](https://covid-eic.easme-web.eu/) created by the European Innovation Council to further support the winning projects.
-
-<a href="#top">Back to top</a>
-
 
 
 # Acknowledgments

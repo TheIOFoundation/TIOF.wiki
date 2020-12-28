@@ -8,19 +8,13 @@
 
 ***
 
-# Transparency & Accountability
-Project Lockdown operates under the principles of Transparency and Accountability.
-All efforts are made to ensure:
-- Citing all the sources used to codify all data points
-- Access to all the database both in raw ([Data Entry Interface](https://TIOF.Click/PLDDEI)) and processed formats ([Mapping Platform](https://ProjectLockdown.world) + API)
-- Provide a method to allow external users to flag potentially incorrect data
-- Provide a deliberation platform to resolve flagged information
+# Data & Privacy
+Project Lockdown does not collect any data from its users.  
+All information from any project member shown anywhere in the application is under their prior consent.
 
-<!--
-## Flagging information
-Insert Information Flow Graph  
-Deliberations
--->
+Please note that in some instances people may see their personal safety (and of those around them) in jeopardy by participating in initiatives such as Project Lockdown. As a result, some of our team members prefer to remain anonymous. There are of course many reasons why they may wish to do so and we respect their decision.
 
+## Cookies Policy
+Active efforts are made to eliminate completely the use of [cookies](https://en.wikipedia.org/wiki/HTTP_cookie) and favor the more privacy-oriented [HTML Web Storage](https://www.w3schools.com/html/html5_webstorage.asp).
 
 <a href="#top">Back to top</a>

@@ -37,6 +37,8 @@
 * [Data & Privacy][Data & Privacy]
 
 [home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki
+[Publications]: https://github.com/TheIOFoundation/TIOF/wiki#pubications
+[Events]: https://github.com/TheIOFoundation/TIOF/wiki#events
 [HowItWorks]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-it-works
 [HowToUse]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-to-use
 [HowParticipate]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-to-participate

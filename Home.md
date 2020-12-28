@@ -10,6 +10,10 @@
    - [Mission](#Mission)
    - [Vision](#Vision)
    - [Values](#Values)
+2. [TIOF's Principles](#TIOF-Principles)
+   - [I Am My Data]()
+   - [End Remedy]()
+   - [Rights By Design]()
 2. [Publications](#Publications)
 3. [Events](#Events)
 4. [Engaged Individuals](#Engaged-Individuals)
@@ -37,6 +41,14 @@ Because upholding Human and Digital Rights is a global endeavor that requires th
 
 - Impact<br/>
 Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
+
+# TIOF's Principles
+
+## I Am My Data
+
+## End Remedy
+
+## Rights By Design
 
 # Publications
 The IO Foundation regularly publishes articles, research papers and other documents such as comments on public consultations related to its advocacy.

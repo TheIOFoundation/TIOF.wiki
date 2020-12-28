@@ -54,5 +54,13 @@
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
 
 
+[]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#awareness
+[PLD]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#project-lockdown
+[]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#stage-play
+
+[]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#engagement
+[TU]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#techup
+
+
 [CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
 [Data & Privacy]: https://github.com/TheIOFoundation/TIOF/wiki/Policies#data--privacy

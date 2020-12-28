@@ -6,6 +6,7 @@
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669905-76292700-0344-11eb-8794-8902b5dde6e8.png" alt="Start" title="Start" xwidth="100" height="15" />  Start
 * [Home][home]
+* [TIOF's Principles][Princples]
 * [Publications][Publications]
 * [Events][Events]
 * [How to participate][HowParticipate]
@@ -38,6 +39,7 @@
 * [Data & Privacy][Data & Privacy]
 
 [home]: https://github.com/TheIOFoundation/TIOF/wiki
+[Princples]: https://github.com/TheIOFoundation/TIOF/wiki#tiofs-principles
 [Publications]: https://github.com/TheIOFoundation/TIOF/wiki#pubications
 [Events]: https://github.com/TheIOFoundation/TIOF/wiki#events
 [HowParticipate]: https://github.com/TheIOFoundation/TIOF/wiki/Join-TIOF

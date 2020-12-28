@@ -6,20 +6,6 @@
 ***
 
 
-
-
-
-# Awareness
-## Project Lockdown
-
-## Stage Play
-
-
-
-# Engagement
-
-## TechUp
-
 # Strategic
 
 ## Universal Declaration of Digital Rights
@@ -27,6 +13,20 @@
 ## National Framework on Digital Rights
 
 ## Business and Human Rights in Tech
+
+
+
+
+# Engagement
+
+## TechUp
+
+
+# Awareness
+## Project Lockdown
+
+## Stage Play
+
 
 
 

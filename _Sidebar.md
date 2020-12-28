@@ -54,12 +54,17 @@
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
 
 
-[]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#awareness
+[AboutAwareness]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#awareness
 [PLD]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#project-lockdown
-[]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#stage-play
+[StagePlay]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#stage-play
 
-[]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#engagement
+[AboutEngagement]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#engagement
 [TU]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#techup
+
+[AboutStrategic]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#strategic
+[UDDR]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#universal-declaration-of-digital-rights
+[NFDR]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#national-framework-on-digital-rights
+[BiT]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#business-and-human-rights-in-tech
 
 
 [CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct

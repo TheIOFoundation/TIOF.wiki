@@ -34,7 +34,6 @@
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
 * [Code of Conduct][CodeOfConduct]
-* [Transparency][Transparency]
 * [Data & Privacy][Data & Privacy]
 
 [home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki
@@ -51,37 +50,7 @@
 [ProjectArchitecture]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Project-Architecture
 [CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
-[BackEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-End-Guidelines
-[FrontEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Front-End-Guidelines
-[UXUI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Design-Guidelines
-[Accessibility]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Accessibility
-
-[GettingStartedBO]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-Office-(BO)
-[Sources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Sources
-
-[GettingStartedFunnels]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Funnels
-[Insourcing]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Insourcing
-[Crowdsourcing]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Crowdsourcing
-[MachineLearning]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Machine-Learning-(NLP)
-[DirectFeed]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Direct-Feed
-
-[GettingStartedDB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Database-(DB)
-[Schemas]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Schemas
-
-[GettingStartedDEI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Data-Entry-Interface-(DEI)
 
 
-[GettingStartedAPI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Open-Data-API-(API)
-
-
-[GettingStartedMP]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Mapping-Platform-(MAP)
-
-
-[GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Website-(WEB)
-
-[CodeOfConduct]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Code-of-Conduct
-[Transparency]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#transparency--accountability
-[Territories]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#territories
-[Sources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#sources
-[Data & Privacy]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#data--privacy
-
+[CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
+[Data & Privacy]: https://github.com/TheIOFoundation/TIOF/wiki/Policies#data--privacy

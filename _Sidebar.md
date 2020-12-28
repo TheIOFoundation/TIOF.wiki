@@ -6,10 +6,9 @@
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669905-76292700-0344-11eb-8794-8902b5dde6e8.png" alt="Start" title="Start" xwidth="100" height="15" />  Start
 * [Home][home]
-* [Publications][HowItWorks]
-* [Events][HowToUse]
+* [Publications][Publications]
+* [Events][Events]
 * [How to participate][HowParticipate]
-* [Voices from the Agora][VoicesFromTheAgora]
 * [Roadmap][Roadmap]
 * [FAQ][FAQ]
 * [About][About]
@@ -17,12 +16,6 @@
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Projects
 * [General considerations][GeneralConsiderations]
 * [Project Architecture][ProjectArchitecture]
-* [CI/CD][CICD]
-* [Documenting][Documenting]
-* [Back End][BackEnd]
-* [Font End][FrontEnd]
-* [UX/UI][UXUI]
-* [Accessibility][Accessibility]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> Awareness
 * [About][AboutAwareness]
@@ -54,8 +47,6 @@
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
 * [Code of Conduct][CodeOfConduct]
 * [Transparency][Transparency]
-* [Territories][Territories]
-* [Sources][Sources]
 * [Data & Privacy][Data & Privacy]
 
 [home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki

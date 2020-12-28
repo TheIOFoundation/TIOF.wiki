@@ -37,11 +37,10 @@
 * [Code of Conduct][CodeOfConduct]
 * [Data & Privacy][Data & Privacy]
 
-[home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki
+[home]: https://github.com/TheIOFoundation/TIOF/wiki
 [Publications]: https://github.com/TheIOFoundation/TIOF/wiki#pubications
 [Events]: https://github.com/TheIOFoundation/TIOF/wiki#events
 [HowParticipate]: https://github.com/TheIOFoundation/TIOF/wiki/Join-TIOF
-[VoicesFromTheAgora]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Voices-from-the-Agora
 [Roadmap]: https://github.com/TheIOFoundation/TIOF/wiki/Roadmap
 [FAQ]: https://github.com/TheIOFoundation/TIOF/wiki/FAQ
 

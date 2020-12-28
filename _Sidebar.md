@@ -11,11 +11,10 @@
 * [How to participate][HowParticipate]
 * [Roadmap][Roadmap]
 * [FAQ][FAQ]
-* [About][About]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Projects
 * [General considerations][GeneralConsiderations]
-* [Project Architecture][ProjectArchitecture]
+* [Projects Reference][ProjectsReference]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> Awareness
 * [About][AboutAwareness]
@@ -39,17 +38,13 @@
 [home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki
 [Publications]: https://github.com/TheIOFoundation/TIOF/wiki#pubications
 [Events]: https://github.com/TheIOFoundation/TIOF/wiki#events
-[HowItWorks]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-it-works
-[HowToUse]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-to-use
-[HowParticipate]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-to-participate
+[HowParticipate]: https://github.com/TheIOFoundation/TIOF/wiki/Join-TIOF
 [VoicesFromTheAgora]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Voices-from-the-Agora
-[Roadmap]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Project-Roadmap
-[FAQ]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/FAQ
-[About]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/About
+[Roadmap]: https://github.com/TheIOFoundation/TIOF/wiki/Roadmap
+[FAQ]: https://github.com/TheIOFoundation/TIOF/wiki/FAQ
 
-
-[GeneralConsiderations]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Dev-Guidelines
-[ProjectArchitecture]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Project-Architecture
+[GeneralConsiderations]: https://github.com/TheIOFoundation/TIOF/wiki/Dev-Guidelines
+[ProjectsReference]: https://github.com/TheIOFoundation/TIOF/wiki/Projects-Reference
 [CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
 

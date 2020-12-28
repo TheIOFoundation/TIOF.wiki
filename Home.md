@@ -1,76 +1,105 @@
-
-## NOTE: Welcome to the TIOF wiki! This section will be used for technical reference on TIOF's projects and is currently a work in progress.
-
 <a id="top"></a>
 ![logo](https://user-images.githubusercontent.com/9198668/103214045-6c668e00-494a-11eb-94bb-4246857b8380.png)
 ***
 
+## NOTE: Welcome to the TIOF wiki! This section will be used for technical reference on TIOF's projects and is currently a work in progress.
+
+
 # Table of Contents
-1. [History](#History)
-2. [TIOF Principles](#Project-Principles)
+1. [About TIOF](#About-TIOF)
    - [Mission](#Mission)
    - [Vision](#Vision)
    - [Values](#Values)
-3. [Engaged Individuals](#Engaged-Individuals)
-4. [Partner Network](#Partner-Network)
-7. [Acknowledgments](#Acknowledgments)
-8. [Attributions](#Attributions)
+2. [Publications](#Publications)
+3. [Events](#Events)
+4. [Engaged Individuals](#Engaged-Individuals)
+5. [Partner Network](#partner-network--collaborating-organizations)
+6. [Acknowledgments](#Acknowledgments)
+7. [Attributions](#Attributions)
 
 ***
 
-# History
-Project Lockdown was born as an organic response to the COVID-19 pandemic crisis. Not being able to find the information they were searching for, a member of The IO Foundation posted a technical question on Code for All about mapping data and soon after a first prototype was developed.
-What started as an idea has transformed into a very active initiative bringing together dozens of engaged individuals and organizations, forming a team of over 50 citizens passionate about the future of Human and Digital Rights worldwide.
+# About TIOF
+The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, protect and provide solutions for Digital Rights, thus aiming to bridge technological and humanitarian perspectives. As data becomes an increasingly powerful economic, political, and social force, programmers are emerging as the next generation of Human and Digital Rights defenders. Following its vision of a world where Human Rights and Digital Rights are one and the same, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with other organizations, both from civil society and bodies of governance.
 
 <a href="#top">Back to top</a>
 
-
-# Project Principles
-
 ## Mission
-Ensure the observance of Human and Digital Rights through the analysis of worldwide policies.
+To promote, protect and provide solutions for Digital Rights.
 
 ## Vision
-A world where Project Lockdown is not needed.
+A world where Human Rights and Digital Rights are one and the same.
 
 ## Values
-Project Lockdown delivers its mission through the observance of the following values:
+The IO Foundation delivers its mission through the observance of the following values:
 - Community<br/>
 Because upholding Human and Digital Rights is a global endeavor that requires the active participation of everyone.
-
-- Accountability<br/>
-Because for a project of this nature to be reliable and meaningful, it requires<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- that its data is of high quality and fully transparent in its sources, methodology and representation<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- that it provides adequate means of community feedback
 
 - Impact<br/>
 Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
 
-# Pubications
-
+# Publications
+The IO Foundation regularly publishes articles, research papers and other documents such as comments on public consultations related to its advocacy.
+You can access TIOF's publications [here](https://www.theiofoundation.org/publications)
 
 # Events
-
+The IO Foundation regularly organizes events and participates in international fora where the organization puts forward its advocacy and engages with all stakeholders. 
+You can access TIOF's events [here](https://www.theiofoundation.org/events)
 
 # Engaged Individuals
 
-Project Lockdown is made possible by the collaboration of a number of organizations and individuals.
+TIOF's advocacy is made possible by the collaboration of a number of organizations and individuals.
 
-Using a number of volunteer recruitment platforms, over 100 individuals have participated in the initiative, of which more than 50 are currently active.
+Using a number of volunteer recruitment platforms, over 150 individuals have participated in the advocacy, of which more than 50 are currently active.
 A Credits page is under development.
-
-Please note that some of our Editors prefer to remain anonymous. There are many reasons why they may wish to do so and we respect their decision. Consider that in some instances some people may consider their personal safety, and those around them, in jeopardy. 
 
 <a href="#top">Back to top</a>
 
 
-# Partner Network
+# Partner Network & Collaborating organizations
+
+Project Lockdown has created a network of partner organizations that actively collaborate in a diverse range of areas.
+
+## <img src="https://user-images.githubusercontent.com/9198668/84808812-d0bfa100-b03b-11ea-92c8-ec8f4b8e2113.png" alt="The IO Foundation" title="The IO Foundation" width="50px" height="50px" align="center" /> The IO Foundation
+
+[The IO Foundation (TIOF)](www.TheIOFoundation.org)is a global non-profit organization advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, protect and provide solutions for Digital Rights, thus aiming to bridge technological and humanitarian perspectives. 
+As data becomes an increasingly powerful economic, political, and social force, programmers are becoming the next generation of human rights defenders. There remains, however, a limited international understanding of the impact of technology on human rights.
+Following its vision of a world where Human Rights and Digital Rights are one and the same, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with other organizations, both from civil society and bodies of governance.
+
+
+
+## <img src="https://user-images.githubusercontent.com/9198668/84809565-c520aa00-b03c-11ea-8a04-90a9e23a372a.png" alt="Code for All" title="Code for All" width="50px" height="50px" align="center" /> Code for All
+
+[Code for All](https://CodeForAll.org/) is an international network of civic tech organizations that drive change through digital technology, citizen participation, collaborative decision-making and good governance to deliver solutions for social challenges while improving the relationship between governments and citizens.
+
+The network enables individual organizations to scale by leveraging international resources, sharing expertise and promoting shared funding to tackle social issues collectively. Our diversity allows for varied approaches and solutions, while motivating alternative and modern methods for government.
+
+
+
+## <img src="https://user-images.githubusercontent.com/9198668/84810657-3c0a7280-b03e-11ea-8053-5db4db7360dd.png" alt="Code for NL" title="Code for NL" width="50px" height="50px" align="center" />Code for NL
+
+[Code for NL](https://www.CodeFor.nl/) is a member of the Code for All network and a key stakeholder in the initial development of Project Lockdown.
+
+
+
+## <img src="https://user-images.githubusercontent.com/9198668/84809563-c4881380-b03c-11ea-871b-6755d2a3306b.png" alt="Netmission" title="Netmission" width="50px" height="50px" align="center" /> Netmission
+
+Supported by [DotAsia Organisation](https://dot.asia/), [NetMission.Asia](https://NetMission.asia/) is an initiative designed to empower young minds and to constructively contribute to the local, regional and global Internet governance discourse through organizing the Hong Kong Youth Internet Governance Forum (HKyIGF), international conferences and community projects. NetMission.Asia has been actively participating in various Internet conferences both regionally and globally, including ICANN meetings, IGF, APrIGF, Asia Pacific Internet Governance Academy (APIGA) and the Asia Pacific Next Generation Camp (APNG Camp) among others.
+
+
+
+## <img src="https://user-images.githubusercontent.com/9198668/84809555-c356e680-b03c-11ea-95f0-504fff91999b.png" alt="Open Development Mekong" title="Open Development Mekong" width="50px" height="50px" align="center" /> Open Development Mekong
+
+[Open Development Initiative (ODI)](https://OpenDevelopmentMekong.net/en/), a project of [East-West Management Institute (EWMI)](http://ewmi.org/), stimulates public demand, builds coalitions, and offers a constantly evolving platform to support the transparent sharing and analysis of data to improve and inform constructive dialogue and decision-making for sustainable and equitable development. 
+
+
+
+<a href="#top">Back to top</a>
 
 
 # Acknowledgments
 
-The IO Foundation would like to thank the following organizations for their support in the development of Project Lockdown.
-
+The IO Foundation would like to thank the following organizations for their support in making our advocacy possible:
 
 | <img src="https://user-images.githubusercontent.com/9198668/84778198-364c6700-b015-11ea-9037-603cfd2540da.jpg" alt="Mapbox" title="Mapbox" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/84778207-38aec100-b015-11ea-9860-433f3cdca1d0.png" alt="Netlify" title="Netlify" width="100" height="100" />| <img src="https://user-images.githubusercontent.com/9198668/85203203-abce7500-b33e-11ea-9ce7-56a4b1afd614.jpg" alt="Internews" title="Internews" width="100" height="100" />| <img src="https://user-images.githubusercontent.com/9198668/84778203-38162a80-b015-11ea-90fd-94073f45d3a0.png" alt="Figma" title="Figma" width="100" height="100" /> |<img src="https://user-images.githubusercontent.com/9198668/93131720-207b3a80-f707-11ea-863a-1e05534f4431.png" alt="Cloudflare" title="Cloudflare" width="100" height="100" />|<img src="https://user-images.githubusercontent.com/9198668/93509977-16e61280-f953-11ea-8314-76bf07f1c0c3.jpg" alt="National Democratic Institute" title="National Democratic Institute" xwidth="100" height="100" />|
 |:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|
@@ -95,13 +124,12 @@ The IO Foundation would like to thank the following organizations for their supp
 
 # Attributions
 
-The following resources have been used across Project Lockdown.
+The following resources have been used across TIOF's projects.
 
 - <div>Icons made by <a href="https://www.flaticon.com/authors/eucalyp" title="Eucalyp">Eucalyp</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
 - <div>Icons made by <a href="https://fontawesome.com/" title="Font Awesome">Font Awesome</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
 - <div>Icons made by <a href="https://www.flaticon.com/authors/pixel-perfect" title="Pixel perfect">Pixel perfect</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
 - <div>Images by <a href="https://unsplash.com/" title="Unsplash">Unsplash</a>.</div>
 - <div><a href="https://material.io/resources/icons/?style=baseline">Material Icons</a> by Google.</div>
-
 
 <a href="#top">Back to top</a>

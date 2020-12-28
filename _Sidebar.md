@@ -32,18 +32,6 @@
 * [NFDR][NFDR]
 * [BHR in Tech][BiT]
 
-# <img src="https://user-images.githubusercontent.com/9198668/94660914-e92ca080-0338-11eb-94ed-72817fadbd2c.png" alt="Data Entry Interface" title="Data Entry Interface" xwidth="100" height="15" /> Data E. Interface
-* [Getting Started][GettingStartedDEI]
-
-# <img src="https://user-images.githubusercontent.com/9198668/94660909-e7fb7380-0338-11eb-9fc4-e76ecacd4c34.png" alt="API" title="API" xwidth="100" height="15" /> API
-* [Getting Started][GettingStartedAPI]
-
-# <img src="https://user-images.githubusercontent.com/9198668/94660918-e9c53700-0338-11eb-9a6b-0fda5063301b.png" alt="Mapping Platform" title="Mapping Platform" xwidth="100" height="15" /> Mapping Platform
-* [Getting Started][GettingStartedMP]
-
-# <img src="https://user-images.githubusercontent.com/9198668/94660919-e9c53700-0338-11eb-96e4-dd85b22350bf.png" alt="Website" title="Website" xwidth="100" height="15" /> Website
-* [Getting Started][GettingStartedWEB]
-
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
 * [Code of Conduct][CodeOfConduct]
 * [Transparency][Transparency]

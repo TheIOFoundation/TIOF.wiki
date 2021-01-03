@@ -20,6 +20,10 @@
 7. [Acknowledgments](#Acknowledgments)
 8. [Attributions](#Attributions)
 
+Pending:
+- Org Chart
+- Project structure
+
 ***
 
 # About TIOF

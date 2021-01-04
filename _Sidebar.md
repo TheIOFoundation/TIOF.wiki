@@ -5,6 +5,7 @@
 * [TIOF's Principles][Princples]
 * [Publications][Publications]
 * [Events][Events]
+* [Finance][Finance]
 * [How to participate][HowParticipate]
 * [Roadmap][Roadmap]
 * [FAQ][FAQ]
@@ -38,6 +39,7 @@
 [Princples]: https://github.com/TheIOFoundation/TIOF/wiki#tiofs-principles
 [Publications]: https://github.com/TheIOFoundation/TIOF/wiki#pubications
 [Events]: https://github.com/TheIOFoundation/TIOF/wiki#events
+[Finance]: https://github.com/TheIOFoundation/TIOF/wiki/Finance
 [HowParticipate]: https://github.com/TheIOFoundation/TIOF/wiki/Join-TIOF
 [Roadmap]: https://github.com/TheIOFoundation/TIOF/wiki/Roadmap
 [FAQ]: https://github.com/TheIOFoundation/TIOF/wiki/FAQ

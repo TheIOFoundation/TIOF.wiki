@@ -13,6 +13,7 @@
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Projects
 * [General considerations][GeneralConsiderations]
 * [Projects Reference][ProjectsReference]
+* [Quick Monitor][QuickMonitor]
 
 
 # <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Strategic
@@ -46,6 +47,7 @@
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/TIOF/wiki/Dev-Guidelines
 [ProjectsReference]: https://github.com/TheIOFoundation/TIOF/wiki/Projects-Reference
+[QuickMonitor]: 
 [CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
 

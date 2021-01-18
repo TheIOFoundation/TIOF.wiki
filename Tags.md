@@ -8,13 +8,13 @@ Link to Requisition form:
 https://docs.google.com/forms/d/e/1FAIpQLSfUOuTHpqLD1i7XDXmgvN1se1-9WfL_FcNKwCCnQg9_rzGqQQ/viewform
 
 ## Creating a new Tag
-Go to TIOF main repo Labels: https://github.com/TheIOFoundation/TIOF/labels
-Create new Tag, following existing code convention
-Dry run Tag replication to all TIOF repos with github-sync.js
-node github-sync.js labels -s TheIOFoundation/TIOF -t TheIOFoundation --token [INSERT TOKEN] --dry-run
-If all correct, execute Tag replication to all TIOF repos with github-sync.js
-node github-sync.js labels -s TheIOFoundation/TIOF -t TheIOFoundation --token [INSERT TOKEN]
-Enjoy
+* Go to TIOF main repo Labels: https://github.com/TheIOFoundation/TIOF/labels
+* Create new Tag, following existing code convention
+* Dry run Tag replication to all TIOF repos with github-sync.js
+* node github-sync.js labels -s TheIOFoundation/TIOF -t TheIOFoundation --token [INSERT TOKEN] --dry-run
+* If all correct, execute Tag replication to all TIOF repos with github-sync.js
+* node github-sync.js labels -s TheIOFoundation/TIOF -t TheIOFoundation --token [INSERT TOKEN]
+* Enjoy
 
 
 

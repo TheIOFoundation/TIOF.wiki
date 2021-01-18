@@ -47,7 +47,7 @@
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/TIOF/wiki/Dev-Guidelines
 [ProjectsReference]: https://github.com/TheIOFoundation/TIOF/wiki/Projects-Reference
-[QuickMonitor]: 
+[QuickMonitor]: https://github.com/TheIOFoundation/TIOF/wiki/Quick-Monitor
 [CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
 

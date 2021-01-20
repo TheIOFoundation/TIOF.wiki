@@ -39,10 +39,13 @@ A world where Human Rights and Digital Rights are one and the same.
 
 ## Values
 The IO Foundation delivers its mission through the observance of the following values:
-- Community<br/>
+### Community<br/>
 Because upholding Human and Digital Rights is a global endeavor that requires the active participation of everyone.
 
-- Impact<br/>
+### Accountability
+
+
+### Impact<br/>
 Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
 
 # TIOF's Principles

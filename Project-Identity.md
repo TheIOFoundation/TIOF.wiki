@@ -1,4 +1,22 @@
 
+# Project Identity
+
+See reference document: https://github.com/TheIOFoundation/TIOF/blob/main/Project%20Identity/%5BTIOF%5D%20Comms%20%5BP%5D%20Branding%20Guidelines%20ENG%20v1.4.pdf
+
+
+# Font
+
+Montserrat, Calibri(?)
+
+Website data:
+DESKTOP TEXT (General - Apply at ROW level)
+Text 12px
+Line Height 20px
+Letter spacing 1px
+Note: Some pages will have  their own custom settings as needed.
+
+
+
 
 # Main folder
 

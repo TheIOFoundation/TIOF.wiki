@@ -8,13 +8,13 @@
 * [Finance][Finance]
 * [How to participate][HowParticipate]
 * [Roadmap][Roadmap]
+* [Project Identity][ProjectIdentity]
 * [Media Kit][MediaKit]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Projects
 * [General considerations][GeneralConsiderations]
 * [Projects Reference][ProjectsReference]
 * [Quick Monitor][QuickMonitor]
-
 
 # <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Strategic
 * [About][AboutStrategic]
@@ -43,6 +43,7 @@
 [Finance]: https://github.com/TheIOFoundation/TIOF/wiki/Finance
 [HowParticipate]: https://github.com/TheIOFoundation/TIOF/wiki/Join-TIOF
 [Roadmap]: https://github.com/TheIOFoundation/TIOF/wiki/Roadmap
+[ProjectIdentity]: https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity
 [MediaKit]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Kit
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/TIOF/wiki/Dev-Guidelines

@@ -39,4 +39,34 @@ TIOF aims to provide platforms to raise awareness on Digital Rights as well as e
 TIOF 
 
 
+TIOF Team: See Canva folders for edits.
+
+
+
+# Logos
+
+
+
+## TIOF Color
+
+
+
+
+## TIOF B&W
+
+
+
+
+## QR Codes
+
+
+To generate any new QR Codes, please refer to the [QR Codes Reference](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity#qr-codes)
+
+
+## TIOF Principles
+
+
+
+
+
 ---

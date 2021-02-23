@@ -43,7 +43,7 @@
 [Finance]: https://github.com/TheIOFoundation/TIOF/wiki/Finance
 [HowParticipate]: https://github.com/TheIOFoundation/TIOF/wiki/Join-TIOF
 [Roadmap]: https://github.com/TheIOFoundation/TIOF/wiki/Roadmap
-[FAQ]: https://github.com/TheIOFoundation/TIOF/wiki/FAQ
+[MediaKit]: https://github.com/TheIOFoundation/TIOF/wiki/MediaKit
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/TIOF/wiki/Dev-Guidelines
 [ProjectsReference]: https://github.com/TheIOFoundation/TIOF/wiki/Projects-Reference

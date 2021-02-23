@@ -8,7 +8,7 @@
 * [Finance][Finance]
 * [How to participate][HowParticipate]
 * [Roadmap][Roadmap]
-* [FAQ][FAQ]
+* [MediaKit][MediaKit]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Projects
 * [General considerations][GeneralConsiderations]

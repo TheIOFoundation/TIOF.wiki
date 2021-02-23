@@ -2,3 +2,41 @@
 ![logo](https://user-images.githubusercontent.com/9198668/103214045-6c668e00-494a-11eb-94bb-4246857b8380.png)
 ***
 ## NOTE: This page is a Work in Progress. Please stay tuned as it will be populated soon.
+
+
+
+
+
+
+# Descriptions
+
+## Full version
+The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, _protect and provide solutions for Digital Rights_, thus aiming to bridge technological and humanitarian perspectives. As data becomes an increasingly powerful economic, political, and social force, _programmers are emerging as the next generation of human rights defenders_. There remains, however, a limited international understanding of the impact of technology on Human and Digital Rights. Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with all stakeholders, from civil society, programmer communities, bodies of governance and corporate.
+
+
+## Mini 1
+TIOF is a nonprofit advocating for Data-Centric Digital Rights (DCDR) aiming to ensure a more transparent and solid approach to Rights from a technical standards perspective.
+
+## Mini 2
+The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights to establish a more solid approach from a technical standards perspective and to raise awareness on the critical role of programmers as the next generation of Human and Digital Rights defenders.
+
+## Mini 3
+The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective and seek to prevent misuse of user data in our digital societies.
+
+## Mini 4
+The IO Foundation (TIOF) is a global nonprofit advocating for Data-Centric Digital Rights, born out of a fundamental concern on the future of digital communities, both in their governance and implementation, and the critical role of programmers as digital architects.
+
+## X < 160 characters
+The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective.
+
+## Micro
+The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCDR).
+
+
+Through the **I am my data**, **End Remedy** and **Rights By Design** principles.
+TIOF aims to provide platforms to raise awareness on Digital Rights as well as effective solutions to ensure that Digital Rights are observed.
+
+TIOF 
+
+
+---

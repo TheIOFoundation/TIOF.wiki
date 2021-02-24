@@ -71,11 +71,29 @@ To generate any new QR Codes, please refer to the [QR Codes Reference](https://g
 # Tags
 
 
-For TIOF
+## TIOF
 #TIOF #DCDR #DigitalRights #IamMyData #EndRemedy #RightsByDesign
 
 
+
 List all projects + Link here
+
+
+
+## Universal Declaration of Digital Rights (UDDR)
+
+
+
+## TechUp (TU)
+
+
+## BHR in Tech (BiT)
+
+
+
+## Project Lockdown (PLD)
+
+
 
 
 

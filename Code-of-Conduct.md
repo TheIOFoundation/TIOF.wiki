@@ -14,7 +14,7 @@ and orientation or any other dimension that essentially amplifies differences am
 
 By participating in this project, we pledge to act and interact in ways that contribute to an open, welcoming and healthy community.
 
-We likewise pledge to strive to achieve TIOF's [mission](https://github.com/TheIOFoundation/TIOF/wiki#mission) and [vision](https://github.com/TheIOFoundation/TIOF/wiki#vision) by embracing its [values](https://github.com/TheIOFoundation/TIOF/wiki#values), which will inform our decisions at all times.
+We likewise pledge to strive to achieve TIOF's [mission](https://github.com/TheIOFoundation/TIOF/wiki#mission) and [vision](https://github.com/TheIOFoundation/TIOF/wiki#vision) by embracing its [values](https://github.com/TheIOFoundation/TIOF/wiki#values), which will inform our decisions at all times. Finally, we will be observant of the [Dhatham House Rule](http://TIOF.Click/Dhatam) in all of our digital interactions.
 
 ## Our Standards
 

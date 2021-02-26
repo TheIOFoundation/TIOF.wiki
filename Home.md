@@ -56,6 +56,37 @@ Because we recognize the importance of preserving and protecting our own Rights 
 
 ## Rights By Design
 
+
+
+
+
+
+
+
+
+
+
+# Dhatham House Rule
+The DHATHAM v0.5 House Rule, which is an evolution from the CHATHAM House rule in response to the new digital realities, stipulates:  
+
+When a digital interaction, or part of thereof, is held under the DHATHAM House Rule, participants are free to use the information received and to produce digital materials (audio, photos, video) yet neither the identity nor the affiliation of contributors or participants may be revealed, tagged or implied without their expressed consent.
+
+In other words, be considerate and ask for permission before capturing a digital representation of others or posting about them on social media or any other digital medium.
+
+
+
+Note: The Dhatam House Rule is a live statement that is open for adaptation and improvements.
+
+To participate in the next iteration of the rule, check the [Dhatam House Rule live discussion](http://TIOF.Click/DhathamBuild).
+
+
+
+
+
+
+
+
+
 # Publications
 The IO Foundation regularly publishes articles, research papers and other documents such as comments on public consultations related to its advocacy.
 You can access TIOF's publications [here](https://www.theiofoundation.org/publications)

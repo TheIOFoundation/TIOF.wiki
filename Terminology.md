@@ -5,13 +5,15 @@
 # The IO Foundation
 
 
-## Members
+## Member
 Any person officially involved in the implementation of projects under The IO Foundation.
 This includes from staff to volunteers.
 
 
-## Partners
+## Partner
 
+
+## Channel
 
 
 # Other

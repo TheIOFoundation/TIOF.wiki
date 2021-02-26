@@ -33,6 +33,25 @@ Press
 
 Social Media
 
+Who can post in this channel:
+- Designated members of Team Coms from each Project
+
+
+When 
+
+
+General strategy
+- Coordinate with Project Managers the contents to be published
+- Schedule contents with at least 1 month in advance
+
+
+Sharing of 3rd party contents
+
+
+
+
+
+
 
 
 

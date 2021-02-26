@@ -1,6 +1,30 @@
 
+- Channels
+A list of channels used by The IO Foundation can be found here: @@@
+
+- Media Archive
+A list of media appearances and references can be found here: @@@
 
 General rule: Datham House Rule
+
+
+General Use
+TIOF employs any outreach channel only to update its beneficiaries, partners and members about the following:
+- The progress of its advocacy
+- Updates on its projects
+- Announcements (Events, etc.)
+- Exposing disinformation relative to technology and its advocacy
+
+
+Comments
+TIOF will not engage in exchanges that users may initiate as a result of its media outreach campaigns.
+
+
+For requests for comments, please address your inquiry to Contact@TheIOFoundation.org
+
+
+Sharing policy
+TIOF will review carefully the information it shares from 3rd party sources.
 
 
 Press
@@ -10,6 +34,20 @@ Press
 Social Media
 
 
+
+
+
+The IO Foundation expresses its disconformity 
+
+
+
+Oversight Board
+
+
+
+
+TIOF members can make use of Social Media in the manner that they wish.
+Their opinions remain theirs and do not represent the organization.
 
 
 

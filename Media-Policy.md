@@ -37,8 +37,11 @@ Social Media
 
 
 
+
+
 The IO Foundation expresses its disconformity 
 
+The IO Foundation also wishes to invite everyone to brainstorm about alternative ways of outreach that would be more aligned with the concept of Rights.
 
 
 Oversight Board

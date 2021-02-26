@@ -17,7 +17,7 @@ This includes from staff to volunteers.
 
 ## Share
 Any action that involves disseminating information.
-From publishing, posting online, forwarding 3rd party content, interacting with 3rd party content (likes, etc.)
+From publishing, posting online, forwarding 3rd party content, interacting with 3rd party content (likes, etc.), participating through Comments, 
 
 
 ## #Tags

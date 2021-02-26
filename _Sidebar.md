@@ -35,6 +35,7 @@
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
 * [Code of Conduct][CodeOfConduct]
 * [Data & Privacy][Data & Privacy]
+* [Media][Media]
 
 [home]: https://github.com/TheIOFoundation/TIOF/wiki
 [Princples]: https://github.com/TheIOFoundation/TIOF/wiki#tiofs-principles
@@ -66,3 +67,4 @@
 
 [CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
 [Data & Privacy]: https://github.com/TheIOFoundation/TIOF/wiki/Policies#data--privacy
+[Media]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy

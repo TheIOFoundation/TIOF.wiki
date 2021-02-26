@@ -37,6 +37,7 @@
 * [Code of Conduct][PoliciesCodeOfConduct]
 * [Data & Privacy][PoliciesDataPrivacy]
 * [Media][PoliciesMedia]
+* [Security][PoliciesSecurity]
 
 [home]: https://github.com/TheIOFoundation/TIOF/wiki
 [Principles]: https://github.com/TheIOFoundation/TIOF/wiki#tiofs-principles
@@ -71,3 +72,4 @@
 [PoliciesCodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
 [PoliciesDataPrivacy]: https://github.com/TheIOFoundation/TIOF/wiki/Data-&-Privacy-Policy
 [PoliciesMedia]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy
+[PoliciesSecurity]: https://github.com/TheIOFoundation/TIOF/wiki/Security-Policy

@@ -33,10 +33,10 @@
 
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
-* [Summary][Summary]
-* [Code of Conduct][CodeOfConduct]
-* [Data & Privacy][Data & Privacy]
-* [Media][Media]
+* [Summary][PoliciesSummary]
+* [Code of Conduct][PoliciesCodeOfConduct]
+* [Data & Privacy][PoliciesDataPrivacy]
+* [Media][PoliciesMedia]
 
 [home]: https://github.com/TheIOFoundation/TIOF/wiki
 [Principles]: https://github.com/TheIOFoundation/TIOF/wiki#tiofs-principles
@@ -66,7 +66,8 @@
 [PLD]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#project-lockdown
 [StagePlay]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#stage-play
 
-[Policies]: https://github.com/TheIOFoundation/TIOF/wiki/Policies
-[CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
-[Data & Privacy]: https://github.com/TheIOFoundation/TIOF/wiki/Data-&-Privacy-Policy
-[Media]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy
+
+[PoliciesSummary]: https://github.com/TheIOFoundation/TIOF/wiki/Policies
+[PoliciesCodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
+[PoliciesDataPrivacy]: https://github.com/TheIOFoundation/TIOF/wiki/Data-&-Privacy-Policy
+[PoliciesMedia]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy

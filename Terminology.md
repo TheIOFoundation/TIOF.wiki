@@ -15,6 +15,17 @@ This includes from staff to volunteers.
 
 ## Channel
 
+## Share
+Any action that involves disseminating information.
+From publishing, posting online, forwarding 3rd party content, interacting with 3rd party content (likes, etc.)
+
+
+## #Tags
+
+There is a list of approved #Tags [here](https://TIOF.Click/Tags)
+
+
+
 
 # Other
 

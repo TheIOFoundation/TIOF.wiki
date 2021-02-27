@@ -5,6 +5,17 @@
 # The IO Foundation
 
 ## Data-Centric Digital Rights
+The advocacy bringing forward the observance of the Digital Rights to be applied over data to protect it from its undue usage or extinction.
+
+## Digital Harm
+Any algorithmic action that may bring closer the extinction of a given data point.
+
+## Harmful action
+Any algorithmic decision that will result in the occurrence of a Digital Harm.
+
+## Digital Right
+An algorithmic action that proactively prevents the occurrence of a Digital Harm on a given data point.
+
 
 
 ## Member

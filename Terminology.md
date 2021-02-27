@@ -4,6 +4,8 @@
 
 # The IO Foundation
 
+## Data-Centric Digital Rights
+
 
 ## Member
 Any person officially involved in the implementation of projects under The IO Foundation.

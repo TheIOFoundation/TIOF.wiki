@@ -1,55 +1,35 @@
+<a id="top"></a>
+![logo](https://user-images.githubusercontent.com/9198668/103214045-6c668e00-494a-11eb-94bb-4246857b8380.png)
 
 # About
-This policy provides guidance on the 
+This document describes the Media Policy of The IO Foundation.
 
 
 # For media organizations
 This section provides guidance for media channels in their mention to The IO Foundation, its advocacy and the programs it implements on their channels.
+For any further clarifications, please send your inquires to Media@TheIOFoundation.org
 
-For further clarifications, you can send your inquires to Media@TheIOFoundation.org
+## Media Kits
+
+The following Media Kits are available:
+* [The IO Foundation](http://TIOF.Click/TIOFMediaKit)
+* [Universal Declaration of Digital Rights](http://TIOF.Click/UDDRMediaKit)
+* [TechUp](http://TIOF.Click/TUMediaKit)
+* [Project Lockdown](http://TIOF.Click/PLDMediaKit)
+* [BHR in Tech](http://TIOF.Click/BiTMediaKit)
 
 
 # For TIOF Members
 
-
-
-# About
 This policy provides guidance for those [Members](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#members) responsible for [sharing](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#share) content for outreach campaigns of projects under The IO Foundation. It applies to both the use of media on behalf of TIOF.
+For any further clarifications, please contact your Team Comms Coordinator.
 
 > as well as its personal use when referencing TIOF. 
-
-
-
 > use of all types of media, which should be broadly
 > understood for purposes of this policy to include blogs, wikis, microblogs, message boards, chat
 > rooms, electronic newsletters, online forums, social networking sites, and other sites and services
 > that permit users to share information with others in a contemporaneous manner. 
 
-# List of approved channels
-The following are the list of approved media [channels](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#channel).
-
-* 📢 Channel: Calendar
-  * TIOF Public Events Calendar
-  * TIOF Project Teams Calendars
-* 📢 Channel: Email
-* 📢 Channel: Eventbrite
-   * TIOF organization profile
-* 📢 Channel: GitHub
-   * TIOF organization profile
-* 📢 Channel: LinkedIn
-  * TIOF organization profile
-  * TIOF projects profile
-* 📢 Channel: Meetup
-* 📢 Channel: RSS
-* 📢 Channel: Slack
-  * TIOF
-  * Selected 3rd party Slack workspaces
-* 📢 Channel: Telegram
-* 📢 Channel: Twitter
-  * TIOF organization profile
-  * TIOF projects profile
-  * TIOF project Teams profile
-* 📢 Channel: Website
 
 @@@Create links to CRM Reports to extra the corresponding lists.
 @@@Create links to the specific handbooks for each of the Channels
@@ -202,6 +182,36 @@ Their opinions remain theirs and do not represent the organization.
 
 
 Radio & Podcasts
+
+
+
+
+
+# List of approved channels
+The following are the list of approved media [channels](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#channel).
+
+* 📢 Channel: Calendar
+  * TIOF Public Events Calendar
+  * TIOF Project Teams Calendars
+* 📢 Channel: Email
+* 📢 Channel: Eventbrite
+   * TIOF organization profile
+* 📢 Channel: GitHub
+   * TIOF organization profile
+* 📢 Channel: LinkedIn
+  * TIOF organization profile
+  * TIOF projects profile
+* 📢 Channel: Meetup
+* 📢 Channel: RSS
+* 📢 Channel: Slack
+  * TIOF
+  * Selected 3rd party Slack workspaces
+* 📢 Channel: Telegram
+* 📢 Channel: Twitter
+  * TIOF organization profile
+  * TIOF projects profile
+  * TIOF project Teams profile
+* 📢 Channel: Website
 
 
 

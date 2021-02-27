@@ -1,5 +1,19 @@
 
 # About
+This policy provides guidance on the 
+
+
+# For media organizations
+This section provides guidance for media channels in their mention to The IO Foundation, its advocacy and the programs it implements on their channels.
+
+For further clarifications, you can send your inquires to Media@TheIOFoundation.org
+
+
+# For TIOF Members
+
+
+
+# About
 This policy provides guidance for those [Members](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#members) responsible for [sharing](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#share) content for outreach campaigns of projects under The IO Foundation. It applies to both the use of media on behalf of TIOF.
 
 > as well as its personal use when referencing TIOF. 

@@ -20,6 +20,9 @@ Any action that involves disseminating information.
 From publishing, posting online, forwarding 3rd party content, interacting with 3rd party content (likes, etc.), participating through Comments, 
 
 
+## Content
+Any sort of posts + Comments + Reactions
+
 ## #Tags
 
 There is a list of approved #Tags [here](https://TIOF.Click/Tags)

@@ -4,17 +4,41 @@
 
 # The IO Foundation
 
-## Data-Centric Digital Rights
+## Human Rights (HR) advocacy
+The advocacy bringing forward the observance of the Human Rights that are conferred to people.
+
+## Physical Harm (PH)
+
+## Physical Harmful Action (PHA)
+
+## Physical Harmful Outcome (PHO)
+
+## Human Rights (HR)
+
+
+## Data-Centric Digital Rights (DCDR) advocacy
 The advocacy bringing forward the observance of the Digital Rights to be applied over data to protect it from its undue usage or extinction.
 
-## Digital Harm
+## Digital Harm (DH)
 Any algorithmic action that may bring closer the extinction of a given data point.
 
-## Harmful action
+## Digital Harmful Action (DHA)
 Any algorithmic decision that will result in the occurrence of a Digital Harm.
 
-## Digital Right
+## Digital Harmful Outcome (DHO)
+The resulting damaging outcome, be it over the Representational Entity or its Source Entity, that will result in Digital or Physical Harm.
+
+## Digital Right (DR)
 An algorithmic action that proactively prevents the occurrence of a Digital Harm on a given data point.
+
+## Harm
+Any harm applied, be it Physical (PH) or Digital (DH).
+
+## Harmful Action
+Any harmful action, be it Physical (PHA) or Digital (DHA).
+
+## Harmful Outcome
+Any harmful outcome, be it Physical (PHO) or Digital (DHO).
 
 
 

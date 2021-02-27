@@ -18,6 +18,22 @@ The following Media Kits are available:
 * [Project Lockdown](http://TIOF.Click/PLDMediaKit)
 * [BHR in Tech](http://TIOF.Click/BiTMediaKit)
 
+## Where do we stand on Social Media (and equivalent platforms)
+
+Simply put, TIOF won’t be using social networks for as long as they don’t ensure users’ Digital Rights properly.
+
+In the current state of things, we cannot in good conscience support the use of mainstream social networks. They simply are not protecting people’s Digital Rights, merely following regulations.
+And reluctantly, at that.
+
+We do have profiles there. They are empty and mostly there to protect the organization from identity theft. If you find us, please don’t “Like” us, don’t “Follow us” or anything alike. We don’t support generating metadata that may define who you are.
+
+The IO Foundation is actively researching alternative methods to reach out to its beneficiaries, stakeholders and partners. If you'd like to participate in this research, visit our [discussion](https://github.com/TheIOFoundation/BiT/discussions/4).
+
+
+## Declaration
+The IO Foundation has used your platform with the sole purpose of communicating information related to its advocacies and events. We do not endorse in any way possible malpractices on collecting users' data as a result of their interaction with it.
+
+
 
 # For TIOF Members
 

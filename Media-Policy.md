@@ -44,13 +44,17 @@ And reluctantly, at that.
 
 We do have profiles there. They are empty and mostly there to protect the organization from identity theft. If you find us, please don’t “Like” us, don’t “Follow us” or anything alike. We don’t support generating metadata that may define who you are.
 
-The IO Foundation is actively researching alternative methods to reach out to its beneficiaries, stakeholders and partners. If you'd like to participate in this research, visit our [discussion](https://github.com/TheIOFoundation/BiT/discussions/4).
-
+The IO Foundation is actively researching alternative methods to reach out to its beneficiaries, stakeholders and partners that would be more aligned with the concept of Rights.
+If you'd like to participate in this research, visit our [discussion](https://github.com/TheIOFoundation/BiT/discussions/4).
 
 ## Declaration
 The IO Foundation has used your platform with the sole purpose of communicating information related to its advocacies and events. We do not endorse in any way possible malpractices on collecting users' data as a result of their interaction with it.
 
 
+## Media Archive
+A list of media appearances and references can be found here: @@@
+
+Should you wish to notify The IO Foundation about your reporting, please do so by contacting us at Media@TheIOFoundation.org
 
 # For TIOF Members
 This section provides guidance for those [Members](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#members) responsible for [sharing](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#share) content on behalf of The IO Foundation for the purpose of outreach campaigns for its advocacy and projects.
@@ -65,12 +69,15 @@ All media sharing, regardless of the channel, will involve the following 3 steps
 
 * Creating, approving and planning
  All activities leading to the generation of the content.
+ Content shall be generated at most one month and not later than a week before its assigned sharing date.
 
 * Executing
  All activities involved in the sharing of the content.
+ Content shall be shared on the scheduled dates, maximizing the use of scheduling tools.
 
 * Reporting
  All activities performed to evaluate the impact of the content.
+ Reports are to be provided at least one week before the established review dates.
 
 Note:
 Members are to be provided with the necessary tools to perform their tasks. Should they experience any difficulty, they are to notify to their Team Comms Coordinator so that TIOF can find a suitable solution as soon as possible.
@@ -115,76 +122,8 @@ While good judgment is always encouraged, The IO Foundation does not wish to reg
 
 Members are to understand, and agree, that their sharing is to be considered solely theirs and do not imply any type of endorsement from The IO Foundation.
 
-
-PROCEDURES
-
-
-
-# Media Archive
-A list of media appearances and references can be found here: @@@
-
-
-
-General rule: Datham House Rule
-
-
-
-Sharing policy
-TIOF will review carefully the information it shares from 3rd party sources.
-
-
-Press
-
-
-
-Social Media
-
-Who can post in this channel:
-- Designated members of Team Coms from each Project
-
-
-When 
-
-
-General strategy
-- Coordinate with Project Managers the contents to be published
-- Schedule contents with at least 1 month in advance
-
-
-Sharing of 3rd party contents
-
-
-
-
-
-
-
-
-
-
-
-
-The IO Foundation expresses its disconformity 
-
-The IO Foundation also wishes to invite everyone to brainstorm about alternative ways of outreach that would be more aligned with the concept of Rights.
-
-
-Oversight Board
-
-
-
-
-TIOF members can make use of Social Media in the manner that they wish.
-Their opinions remain theirs and do not represent the organization.
-
-
-
-
-
-Radio & Podcasts
-
-
-
+## Relaying of 3rd party content
+TIOF will review carefully the information it shares from 3rd party sources. Only 3rd party content approved by the Team Comms Coordinator may be relayed by TIOF.
 
 
 # List of approved channels

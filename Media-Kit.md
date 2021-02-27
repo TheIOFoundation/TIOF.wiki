@@ -7,6 +7,24 @@
 
 
 
+## Name
+The following forms are authorized when referring to The IO Foundation
+
+* The IO Foundation
+* TIOF
+
+
+
+## Mission & Vision
+
+
+
+
+## Logos, Descriptions and other materials
+
+
+
+
 
 # Descriptions
 
@@ -47,6 +65,28 @@ TIOF Team: See Canva folders for edits.
 
 
 
+
+
+
+# The IO Foundation's advocacy Data-Centric Digital Rights
+
+## Name
+The recommended names would be:
+Data-Centric Digital Rights
+DCDR
+
+
+
+## Logo
+While there is currently no agreed-upon iconography for the Data-Centric Digital Rights, The IO Foundation uses the following assets:
+
+
+## Description
+
+
+
+
+# Others
 ## TIOF Color
 
 

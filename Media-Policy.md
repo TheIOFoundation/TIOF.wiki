@@ -5,8 +5,25 @@
 This document describes the Media Policy of The IO Foundation.
 
 
+# General approach
+
+## Usage
+TIOF employs any outreach channel only to update its beneficiaries, partners and Members about the following:
+* The progress of its advocacy
+* Updates on its projects
+* Announcements (such as events organized by TIOF or in which TIOF participates)
+* Official statements
+* Exposing disinformation relative to its advocacy and technology in general
+
+Note on Comments and Reactions:
+TIOF will not engage in exchanges that users may initiate as a result of its media outreach campaigns and will, to the extend of the settings available per platform, undertake the necessary configuration measures to disable such options.
+
+
 # For media organizations
 This section provides guidance for media channels in their mention to The IO Foundation, its advocacy and the programs it implements on their channels.
+
+The IO Foundation encourages media organizations to actively participate in the dissemination of knowledge and news about the advocacy of Data-Centric Digital Rights.
+
 For any further clarifications, please send your inquires to Media@TheIOFoundation.org
 
 ## Media Kits
@@ -36,80 +53,61 @@ The IO Foundation has used your platform with the sole purpose of communicating 
 
 
 # For TIOF Members
-
-This policy provides guidance for those [Members](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#members) responsible for [sharing](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#share) content for outreach campaigns of projects under The IO Foundation. It applies to both the use of media on behalf of TIOF.
+This section provides guidance for those [Members](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#members) responsible for [sharing](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#share) content on behalf of The IO Foundation for the purpose of outreach campaigns for its advocacy and projects.
 For any further clarifications, please contact your Team Comms Coordinator.
-
-> as well as its personal use when referencing TIOF. 
-> use of all types of media, which should be broadly
-> understood for purposes of this policy to include blogs, wikis, microblogs, message boards, chat
-> rooms, electronic newsletters, online forums, social networking sites, and other sites and services
-> that permit users to share information with others in a contemporaneous manner. 
-
 
 @@@Create links to CRM Reports to extra the corresponding lists.
 @@@Create links to the specific handbooks for each of the Channels
 
-Note: Any additionally approved Channel must be trigger the creating of the corresponding #Tag.
-
 
 # Important considerations
-
 All media sharing, regardless of the channel, will involve the following 3 steps
 
 * Creating, approving and planning
+ All activities leading to the generation of the content.
 
 * Executing
+ All activities involved in the sharing of the content.
 
 * Reporting
-
+ All activities performed to evaluate the impact of the content.
 
 Note:
-Members are to be provided with the necessary tools to perform their tasks. Should they experience any difficulty, they are to notify it so that TIOF can find a suitable solution as soon as possible.
-
-
+Members are to be provided with the necessary tools to perform their tasks. Should they experience any difficulty, they are to notify to their Team Comms Coordinator so that TIOF can find a suitable solution as soon as possible.
 
 ## For Members tasked with creating, approving and planning media sharing
-
-Social media networks, blogs and other types of online content sometimes generate press and
-media attention or legal questions. Employees should refer these inquiries to authorized
-[Company] spokespersons. 
-
-Members should get appropriate permission before referring to or sharing contents post images of current or
-former employees, members, vendors or suppliers.
-
-* Members are to be mindful of using third party's copyrights, copyrighted material, trademarks, service marks or other intellectual property and get appropriate permission before creating any sharing materials.
-
-
-## For Members tasked with executing the media sharing
 
 * Members need to know and adhere to the applicable [policies](http://tiof.click/TIOFPolicies) from The IO Foundation.
 
 * Members should be aware of the effect their actions may have on their images, as well as TIOF's image and be mindful that information shared through the Channels may be public for a long time.
 
-* Members will be only share information previously approved by their corresponding Project Manager.
+Social media networks, blogs and other types of online content sometimes generate press and
+media attention or legal questions. Employees should refer these inquiries to authorized
+[Company] spokespersons. 
 
-* Members should not, under no circumstance, engage in sharing that does not correspond to the approved materials.
->? Can we imply this with the previous one directly?
-> Essentially "Comments" are not allowed.
+Members should get appropriate permission before referring to or sharing contents post images of current or former Members, partners or any other individual and organization.
 
-* Members 
+* Members are to be mindful of using third party's copyrights, copyrighted material, trademarks, service marks or other intellectual property and get appropriate permission before creating any content.
 
+* The Team Comms Coordinator is responsible to ensure the application of this Media Policy across their team.
 
+* The Project Manager has final approval on all content and sharing strategies.
+
+## For Members tasked with executing the media sharing
+
+* Members will only share content previously approved by their corresponding Team Comms Coordinator.
+
+* Members should not, under no circumstance, engage in sharing content that does not correspond to the approved materials.
 
 * Members should not, under no circumstance, share any information that is considered confidential or not public. If there are questions about what is considered confidential, Members should check with their corresponding Team Human Resources
-> and/or Relay. 
 
 * Members are encouraged to communicate to their Project Manager any relevant information they see on channels that relates or could affect TIOF or its advocacy.
 
-* Members are to report to their Relay Should they be engaged privately for matters concerning TIOF.
-
- 
+* Members are to report to their Team Comms Coordinator should they be engaged privately for matters concerning TIOF.
 
 ## For Members tasked with reporting
 
-Members are to generate the necessary reports in a scheduled manner. Tools are provided 
-
+* Members are to generate the necessary reports in a scheduled manner and make them accessible to their Team Comms Coordinator. Tools are provided 
 
 
 ## Applicable regulations for personal use of media
@@ -125,24 +123,10 @@ PROCEDURES
 # Media Archive
 A list of media appearances and references can be found here: @@@
 
+
+
 General rule: Datham House Rule
 
-
-
-
-General Use
-TIOF employs any outreach channel only to update its beneficiaries, partners and members about the following:
-- The progress of its advocacy
-- Updates on its projects
-- Announcements (Events, etc.)
-- Exposing disinformation relative to technology and its advocacy
-
-
-Comments
-TIOF will not engage in exchanges that users may initiate as a result of its media outreach campaigns.
-
-
-For requests for comments, please address your inquiry to Contact@TheIOFoundation.org
 
 
 Sharing policy
@@ -229,5 +213,6 @@ The following are the list of approved media [channels](https://github.com/TheIO
   * TIOF project Teams profile
 * 📢 Channel: Website
 
+Note: Any additionally approved Channel must be trigger the creating of the corresponding #Tag.
 
 

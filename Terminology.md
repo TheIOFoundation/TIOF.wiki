@@ -25,6 +25,10 @@ From publishing, posting online, forwarding 3rd party content, interacting with 
 ## Content
 Any sort of posts + Comments + Reactions
 
+
+## 3rd Party Content
+Any Content, Comment or Reaction shared by an organization other than The IO Foundation.
+
 ## #Tags
 
 There is a list of approved #Tags [here](https://TIOF.Click/Tags)

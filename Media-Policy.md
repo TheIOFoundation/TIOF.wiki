@@ -35,14 +35,18 @@ The following Media Kits are available:
 * [Project Lockdown](http://TIOF.Click/PLDMediaKit)
 * [BHR in Tech](http://TIOF.Click/BiTMediaKit)
 
+## Referencing content from The IO Foundation's own channels
+> Coming soon.
+
 ## Where do we stand on Social Media (and equivalent platforms)
 
-Simply put, TIOF won’t be using social networks for as long as they don’t ensure users’ Digital Rights properly.
+In order to enable meaningful impact for its advocacy, The IO Foundation needs to reach out to its beneficiaries and stakeholders. In an eminently connected and ever increasing digital world, it is inevitable to use the platforms in which they interact and from which they obtain their news. 
 
-In the current state of things, we cannot in good conscience support the use of mainstream social networks. They simply are not protecting people’s Digital Rights, merely following regulations.
-And reluctantly, at that.
+It is clear that most of these platforms do not embrace business models that are conducive to the observance of Human and Digital Rights; they simply are merely following regulations. And reluctantly, at that.
 
-We do have profiles there. They are empty and mostly there to protect the organization from identity theft. If you find us, please don’t “Like” us, don’t “Follow us” or anything alike. We don’t support generating metadata that may define who you are.
+Under the current circumstances, The IO Foundation is compelled to find a that a balance between achieving impact through outreach and minimize its participation in such practices so as to reduce both the extraction of users' data and the generation of metadata that may be used for [harmful outcomes].
+
+We do have profiles there. They are empty and mostly there to protect the organization from identity theft. If you find us, please don’t “Like” us, don’t “Follow us” or anything alike. We don’t support 
 
 The IO Foundation is actively researching alternative methods to reach out to its beneficiaries, stakeholders and partners that would be more aligned with the concept of Rights.
 If you'd like to participate in this research, visit our [discussion](https://github.com/TheIOFoundation/BiT/discussions/4).

@@ -1,6 +1,8 @@
 ![CC MYS logo-01](https://user-images.githubusercontent.com/9198668/109632966-8a3ab400-7b82-11eb-9210-b047852db91c.png)
 
 
+> # Quick link: Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
+
 # The CC Malaysia Chapter
 Welcome to the _Temporary Website_ for the CC Malaysia Chapter.
 
@@ -54,6 +56,9 @@ Before submitting your candidacy, please make sure to:
 - Read the position descriptions (above) and make sure that you understand them and comply with their requirements. 
 - Keep in mind that theses are NOT remunerated positions
 - Ensure that you will have enough time to properly fulfil your obligations and to help the Chapter solidify and grow
+
+
+Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
 
 ### Candidates
 

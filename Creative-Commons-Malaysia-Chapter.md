@@ -1,13 +1,14 @@
 ![CC MYS logo-01](https://user-images.githubusercontent.com/9198668/109632966-8a3ab400-7b82-11eb-9210-b047852db91c.png)
 
 
-Temp page until the Chapter gets its own web server.
-
-
 # The CC Malaysia Chapter
+Welcome to the _Temporary Website_ for the CC Malaysia Chapter.
 
-## Statuses
+> Please note that this website's sole purpose is to prepare for the First Meeting of the Chapter where the governance board and other positions will be elected. As the Chapter builds up it will have its own website and other management and outreach tools.
 
+
+## Statutes
+As the Chapter gets constituted 
 # Members
 
 ## Upcoming Election

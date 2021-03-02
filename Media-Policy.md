@@ -159,4 +159,4 @@ The following are the list of approved media [channels](https://github.com/TheIO
 Note: Any additionally approved Channel must be trigger the creating of the corresponding #Tag.
 
 
-![WikiFooter](http://TIOF.Click/WikiFooter)
+

@@ -4,8 +4,9 @@
 Temp page until the Chapter gets its own web server.
 
 
-# Website
+# The CC Malaysia Chapter
 
+## Statuses
 
 # Members
 
@@ -33,8 +34,10 @@ Temp page until the Chapter gets its own web server.
 
 # Calendar
 
+# Media Channels
 
+## Website
 
-# Media Policy
+## Media Policy
 
 

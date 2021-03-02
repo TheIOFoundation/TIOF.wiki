@@ -8,7 +8,8 @@ Welcome to the _Temporary Website_ for the CC Malaysia Chapter.
 
 
 ## Statutes
-As the Chapter gets constituted 
+As the Chapter gets constituted a clear Statue document must be implemented and observed for its functioning. This will be part of the [agenda](https://DoThe.Click/CCMYSAboutUs) during the First Meeting.
+
 # Members
 
 ## Upcoming Election

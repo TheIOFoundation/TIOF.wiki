@@ -6,6 +6,7 @@ Welcome to the _Temporary Website_ for the CC Malaysia Chapter.
 
 > Please note that this website's sole purpose is to prepare for the First Meeting of the Chapter where the governance board and other positions will be elected. As the Chapter builds up it will have its own website and other management and outreach tools.
 
+> You can safely ignore the side menu.
 
 ## Statutes
 As the Chapter gets constituted a clear Statue document must be implemented and observed for its functioning. This will be part of the [agenda](https://DoThe.Click/CCMYSAboutUs) during the First Meeting.

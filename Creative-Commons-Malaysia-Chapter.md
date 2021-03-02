@@ -9,7 +9,22 @@ Temp page until the Chapter gets its own web server.
 
 # Members
 
+## Upcoming Election
+
+### Timeline
+
+
+### Presentation of candidacies
+
+
+
+
+### Voting
+
+
 ## Join the Chapter
+
+
 
 # Activities
 

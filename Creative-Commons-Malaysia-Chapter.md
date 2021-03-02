@@ -27,43 +27,83 @@ The following timeline has been set to move forward with the constitution of the
   * Submission of candidacies [here](https://github.com/TheIOFoundation/TIOF/wiki/Creative-Commons-Malaysia-Chapter#presentation-of-candidacies)
 * Info uploaded to Temp CC Chapter website (this page) 
 * Preparation and publishing (this page) of candidacies on D-7 (Saturday 13h March)
-  * Candidacies will be published [here]()
+  * Candidacies will be published [here](https://github.com/TheIOFoundation/TIOF/wiki/Creative-Commons-Malaysia-Chapter#candidates)
 * First Meeting to be held online during TechUp event (Saturday 20th March).
   * See [agenda](https://DoThe.Click/CCMYSAboutUs).
+  * Vote for candidates [here](https://github.com/TheIOFoundation/TIOF/wiki/Creative-Commons-Malaysia-Chapter#voting)
 * Submission of results to CCGN
 * Formalization of the chapter and beginning of activities
 
 
 
 ### Presentation of candidacies
+The process of presentation of candidacies opens on the 1st of March 2021 and closes on the 14h of March 2021.
 
+There will be 2 main positions to be filled during the constitution of the CC Chapter, namely:
+
+**Chapter Lead**
+Description and responsibilities: See the [official CC documentation](https://github.com/creativecommons/global-network-strategy/blob/master/docs/Role_descriptions_GNC_rep_and_Chapter_lead.md#role-description-for-chapter-lead-or-chapter-coordinator).
+
+**GNC Representative**
+**IMPORTANT:** The GNC Representative can ONLY BY a registered GNC Member. Should you want to initiate that process, please [read this guide](https://network.creativecommons.org/sign-up/).
+
+Description and responsibilities: See the [official CC documentation](https://github.com/creativecommons/global-network-strategy/blob/master/docs/Role_descriptions_GNC_rep_and_Chapter_lead.md#role-description-for-the-global-network-council-representative).
+
+Before submitting your candidacy, please make sure to:
+- Read the position descriptions (above) and make sure that you understand them and comply with their requirements. 
+- Keep in mind that theses are NOT remunerated positions
+- Ensure that you will have enough time to properly fulfil your obligations and to help the Chapter solidify and grow
 
 ### Candidates
 
 **For Chapter Lead**
-
+THIS SECTION WILL BE POPULATED WITH THE CANDIDACIES STARTING 14th MARCH.
 
 **For GNC Representative**
+THIS SECTION WILL BE POPULATED WITH THE CANDIDACIES STARTING 14th MARCH.
 
 
 ### Voting
-
+THE LINK TO THE VOTING PLATFORM WILL BE PUBLISHED ON THE 20th MARCH.
 
 ## Join the Chapter
-
-### Available positions
+The CC Malaysia Chapter will need of your collaboration to create a strong team who can build the chapter, disseminate knowledge on the CC movement and organize events. A good number of skills are required and no help is small. During the First Meeting we will be analyzing the different needs and you will be able to evaluate if you can contribute with your expertise.
+So far, the expected (yet unconfirmed) roles would be along the lines of:
+- Chapter secretary
+- Website manager
+- Comms coordinator
+- Events coordinator
+- Partners coordinator
+- HR (including Membership) coordinator
 
 
 # Activities
+For the time being, the only scheduled event is the First Meeting, where the CC Malaysia Chapter is to be officially constituted. One of the items in the [agenda](https://DoThe.Click/CCMYSAboutUs) is to discuss what should be the next events for 2021. Come and propose!
 
 ## Proposing Activities
+See above.
 
 # Calendar
+One of the action items to be implemented by the CC Malaysia Chapter should be publishing its events through a publicly accessible calendar. 
 
 # Media Channels
+Currently, the following media channels are being considered:
+* Website (Wordpress - likely to be provided by CC GNC)
+* Twitter (currently unclear who is handling this - working on it - If you know, please reach out to us: CCMYS@TheIOFoundation.org)
+* LinkedIn (recently registered)
+
+All these will require proper management, for which the Chapter will need to source adequate tools.
 
 ## Website
+While we Chapter is constituted, the Temp Website will be a combination of:
+* [Wiki](https://github.com/TheIOFoundation/TIOF/wiki/Creative-Commons-Malaysia-Chapter) page
+  * To publish information on the ongoing processes
+* [Start.me](https://DoThe.Click/CCMYSAboutUs) page
+  * to publish a collection of relevant links
+
+Once the Chapter obtains its own website all this information will be migrated there.
 
 ## Media Policy
+Another relevant policy that the Chapter will need to establish will be its Media Policy.
 
 

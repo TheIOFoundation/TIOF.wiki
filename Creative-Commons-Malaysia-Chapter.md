@@ -38,6 +38,12 @@ The following timeline has been set to move forward with the constitution of the
 ### Presentation of candidacies
 
 
+### Candidates
+
+**For Chapter Lead**
+
+
+**For GNC Representative**
 
 
 ### Voting

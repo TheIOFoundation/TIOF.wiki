@@ -24,12 +24,15 @@ Temp page until the Chapter gets its own web server.
 
 ## Join the Chapter
 
+### Available positions
 
 
 # Activities
 
+## Proposing Activities
 
 # Calendar
+
 
 
 # Media Policy

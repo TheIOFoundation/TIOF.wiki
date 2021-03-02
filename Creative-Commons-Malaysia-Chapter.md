@@ -58,7 +58,7 @@ Before submitting your candidacy, please make sure to:
 - Ensure that you will have enough time to properly fulfil your obligations and to help the Chapter solidify and grow
 
 
-Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
+> # Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
 
 ### Candidates
 

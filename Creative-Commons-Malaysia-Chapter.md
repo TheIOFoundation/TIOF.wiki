@@ -3,6 +3,9 @@
 
 > # Quick link: Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
 
+> # Quick link: RSVP for the First Meeting [here](http://TIOF.Click/EventsRSVP) [20th March 20201 @ 13:00-15:00]
+
+
 # The CC Malaysia Chapter
 Welcome to the _Temporary Website_ for the CC Malaysia Chapter.
 

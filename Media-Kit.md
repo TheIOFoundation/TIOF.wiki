@@ -5,9 +5,6 @@
 
 
 
-
-
-
 ## Name
 The following forms are authorized when referring to The IO Foundation
 
@@ -135,6 +132,8 @@ List all projects + Link here
 ## Project Lockdown (PLD)
 
 
+# Fonts
+Montserrat
 
 
 
@@ -151,6 +150,33 @@ List all projects + Link here
 | **S** | 2.2 | 4.9 | 45.0 | 32.8 | 91.2 |
 | **L** | 54.7 | 32.2 | 58.6 | 46.7 | 64.5 |
 | **Hex** | #89898E | #4E5056 | #66B5C5 | #50919F | #F79552 |
+
+
+
+
+
+# Logos
+
+
+### Category: Organization 
+
+|  **Name**  | TIOF Full Logo |  |  |  |
+|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | 
+| **Format** | PNG | SVG | PNG | SVG | 
+|  **Code**  |  |  |  |  |
+| **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
+| **Usage** | | | | |
+
+
+|  **Name**  | TIOF Hex Logo |  |  |  |
+|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20NoT%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | 
+| **Format** | PNG | SVG | PNG | SVG | 
+|  **Code**  |  |  |  |  |
+| **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
+| **Usage** | | | | |
+
 
 
 

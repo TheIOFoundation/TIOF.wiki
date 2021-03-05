@@ -5,7 +5,8 @@
 This document defines all the necessary elements that conform TIOF's Project Identity at large. It is a reference document to which all produced media need to refer and adhere. For any doubts, please contact Team Comms.
 
 
-
+Some working content to be moved here:
+https://docs.google.com/document/d/1_BjdBtldAhO8seNjivXqKjnwzXRYCcVA-fc90h1Z2XM/edit#
 
 See reference document: https://github.com/TheIOFoundation/TIOF/blob/main/Project%20Identity/%5BTIOF%5D%20Comms%20%5BP%5D%20Branding%20Guidelines%20ENG%20v1.4.pdf
 

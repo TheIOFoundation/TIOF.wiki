@@ -1,4 +1,4 @@
-![CC MYS logo-01](https://user-images.githubusercontent.com/9198668/109632966-8a3ab400-7b82-11eb-9210-b047852db91c.png)
+![CC MYS logo-01](https://user-images.githubusercontent.com/9198668/110149475-0c440a80-7e19-11eb-9f22-a343b7bba30a.png)
 
 
 > # Quick link: Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
@@ -20,7 +20,7 @@ The final composition of the governance board and the rest of the Chapter member
 
 
 ## Upcoming Election
-The current election process is to take place on Saturday 20th March 2021. Exact time will be updated in the next few days.
+The current election process is to take place on Saturday 20th March 2021, from 13:00 to 15:00 (UTC+8 - Malaysia time).
 The event will be hosted by The IO Foundation under its TechUp initiative. It will include the First Meeting session and a booth for CC Malaysia Chapter where people can gather for more information during the weekend.
 
 ### Timeline
@@ -31,7 +31,7 @@ The following timeline has been set to move forward with the constitution of the
 * Info uploaded to Temp CC Chapter website (this page) 
 * Preparation and publishing (this page) of candidacies on D-7 (Saturday 13h March)
   * Candidacies will be published [here](https://github.com/TheIOFoundation/TIOF/wiki/Creative-Commons-Malaysia-Chapter#candidates)
-* First Meeting to be held online during TechUp event (Saturday 20th March).
+* First Meeting to be held online during TechUp event (Saturday 20th March - 13:00 to 15:00 UTC+8).
   * See [agenda](https://DoThe.Click/CCMYSAboutUs).
   * Vote for candidates [here](https://github.com/TheIOFoundation/TIOF/wiki/Creative-Commons-Malaysia-Chapter#voting)
 * Submission of results to CCGN
@@ -40,7 +40,7 @@ The following timeline has been set to move forward with the constitution of the
 
 
 ### Presentation of candidacies
-The process of presentation of candidacies opens on the 1st of March 2021 and closes on the 14h of March 2021.
+The process of presentation of candidacies opens on the 1st of March 2021 and closes on the 14h of March 2021 EoD UTC+8.
 
 There will be 2 main positions to be filled during the constitution of the CC Chapter, namely:
 

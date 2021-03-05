@@ -60,6 +60,17 @@ A list of media appearances and references can be found here: @@@
 
 Should you wish to notify The IO Foundation about your reporting, please do so by contacting us at Media@TheIOFoundation.org
 
+
+# For partner organizations
+
+## Exchanging Media Kits
+
+## Using the Partner's Media Kit
+
+* TIOF's own channels
+* Media Channel sharings
+
+
 # For TIOF Members
 This section provides guidance for those [Members](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#members) responsible for [sharing](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#share) content on behalf of The IO Foundation for the purpose of outreach campaigns for its advocacy and projects.
 For any further clarifications, please contact your Team Comms Coordinator.

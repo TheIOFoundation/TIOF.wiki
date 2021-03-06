@@ -1,4 +1,4 @@
-![CC MYS logo-01](https://user-images.githubusercontent.com/9198668/110149475-0c440a80-7e19-11eb-9f22-a343b7bba30a.png)
+![CC MYS logo-01](https://user-images.githubusercontent.com/9198668/110214442-74f5ba80-7edf-11eb-9a74-85737d1c1edd.png)
 
 
 > # Quick link: Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)

@@ -4,7 +4,8 @@
 ## NOTE: This page is a Work in Progress. Please stay tuned as it will be populated soon.
 
 
-The Media Kit is a subset of the Project Identity document targeted for the use on Media channels by TIOF members and external parties.
+# About
+The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity) document targeted for the use on Media channels by TIOF members and external parties.
 
 
 

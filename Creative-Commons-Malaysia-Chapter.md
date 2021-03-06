@@ -3,7 +3,7 @@
 
 > # Quick link: Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
 
-> # Quick link: RSVP for the First Meeting [here](http://TIOF.Click/EventsRSVP) [20th March 20201 @ 13:00-15:00]
+> # Quick link: RSVP for the First Meeting [here](http://TIOF.Click/EventsRSVP) [20th March 20201 @ 14:00-16:00]
 
 
 # The CC Malaysia Chapter
@@ -23,7 +23,7 @@ The final composition of the governance board and the rest of the Chapter member
 
 
 ## Upcoming Election
-The current election process is to take place on Saturday 20th March 2021, from 13:00 to 15:00 (UTC+8 - Malaysia time).
+The current election process is to take place on Saturday 20th March 2021, from 14:00 to 16:00 (UTC+8 - Malaysia time).
 The event will be hosted by The IO Foundation under its TechUp initiative. It will include the First Meeting session and a booth for CC Malaysia Chapter where people can gather for more information during the weekend.
 
 ### Timeline
@@ -34,7 +34,7 @@ The following timeline has been set to move forward with the constitution of the
 * Info uploaded to Temp CC Chapter website (this page) 
 * Preparation and publishing (this page) of candidacies on D-7 (Saturday 13h March)
   * Candidacies will be published [here](https://github.com/TheIOFoundation/TIOF/wiki/Creative-Commons-Malaysia-Chapter#candidates)
-* First Meeting to be held online during TechUp event (Saturday 20th March - 13:00 to 15:00 UTC+8).
+* First Meeting to be held online during TechUp event (Saturday 20th March - 14:00 to 16:00 UTC+8).
   * See [agenda](https://DoThe.Click/CCMYSAboutUs).
   * Vote for candidates [here](https://github.com/TheIOFoundation/TIOF/wiki/Creative-Commons-Malaysia-Chapter#voting)
 * Submission of results to CCGN

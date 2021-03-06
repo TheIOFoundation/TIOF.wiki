@@ -3,101 +3,126 @@
 ***
 ## NOTE: This page is a Work in Progress. Please stay tuned as it will be populated soon.
 
+# Table of Contents
+1. [About](#About)
+2. [Concepts](#Concepts)
+   - [Name](#Mission)
+   - [Mission & Vision](#Vision)
+   - [Values](#Values)
+   - [Values](#i-am-my-data)
+   - [The advocacy](#end-remedy)
+   - [TIOF's Principles](#rights-by-design)
+3. [Contents](#Contents)
+   - [Descriptions](#rights-by-design)
+   - [Logos](#rights-by-design)
+   - [Colors](#rights-by-design)
+   - [QR Codes](#rights-by-design)
+4. [TIOF's Projects](#Projects)
 
 # About
 The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity) document targeted for the use on Media channels by TIOF members and external parties.
 
-
-
+# Concepts
 
 ## Name
-The following forms are authorized when referring to The IO Foundation
-
+The following forms are authorized when referring to The IO Foundation:
 * The IO Foundation
 * TIOF
 
-
-
 ## Mission & Vision
+> Mission: To promote, protect and provide solutions for Digital Rights.
+> Vision: A world where Human Rights and Digital Rights are one and the same.
 
+## Values
+The IO Foundation delivers its mission through the observance of the following values:
 
+> **Community**: Because upholding Human and Digital Rights is a global endeavor that requires the active participation of everyone.
+> **Accountability:** 
+> **Impact:** Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
 
+## The advocacy
+The IO Foundation's advocacy is labelled as Data-Centric Digital Rights. The following forms are to be used internally in TIOF and highly encouraged when referring to the advocacy:
+* Data-Centric Digital Rights
+* DCDR
 
-## Logos, Descriptions and other materials
-
-
-
-
-
-# Descriptions
-
-## Full version
-The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, _protect and provide solutions for Digital Rights_, thus aiming to bridge technological and humanitarian perspectives. As data becomes an increasingly powerful economic, political, and social force, _programmers are emerging as the next generation of human rights defenders_. There remains, however, a limited international understanding of the impact of technology on Human and Digital Rights. Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with all stakeholders, from civil society, programmer communities, bodies of governance and corporate.
-
-
-## Mini 1
-TIOF is a nonprofit advocating for Data-Centric Digital Rights (DCDR) aiming to ensure a more transparent and solid approach to Rights from a technical standards perspective.
-
-## Mini 2
-The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights to establish a more solid approach from a technical standards perspective and to raise awareness on the critical role of programmers as the next generation of Human and Digital Rights defenders.
-
-## Mini 3
-The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective and seek to prevent misuse of user data in our digital societies.
-
-## Mini 4
-The IO Foundation (TIOF) is a global nonprofit advocating for Data-Centric Digital Rights, born out of a fundamental concern on the future of digital communities, both in their governance and implementation, and the critical role of programmers as digital architects.
-
-## X < 160 characters
-The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective.
-
-## Micro
-The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCDR).
-
-
-Through the **I am my data**, **End Remedy** and **Rights By Design** principles.
-TIOF aims to provide platforms to raise awareness on Digital Rights as well as effective solutions to ensure that Digital Rights are observed.
-
-TIOF 
-
-
-TIOF Team: See Canva folders for edits.
-
-
-
-# Logos
-
-
-
-
-
-
-# The IO Foundation's advocacy Data-Centric Digital Rights
-
-## Name
-The recommended names would be:
-Data-Centric Digital Rights
-DCDR
-
-
-
-## Logo
+### Iconography
 While there is currently no agreed-upon iconography for the Data-Centric Digital Rights, The IO Foundation uses the following assets:
 
 
-## Description
+## TIOF's Principles
+
+> I Am My Data: 
+> End Remedy: 
+> Rights By Design: 
+
+### Iconography
+
+
+
+# Contents
+
+## Descriptions
+The following are the official definitions to be used when describing or referencing The IO Foundation and its advocacy. A number of variations are provided in an attempt to fit different character limitations.
+
+### Full version
+The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, _protect and provide solutions for Digital Rights_, thus aiming to bridge technological and humanitarian perspectives. As data becomes an increasingly powerful economic, political, and social force, _programmers are emerging as the next generation of human rights defenders_. There remains, however, a limited international understanding of the impact of technology on Human and Digital Rights. Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with all stakeholders, from civil society, programmer communities, bodies of governance and corporate.
+
+### Mini 1
+TIOF is a nonprofit advocating for Data-Centric Digital Rights (DCDR) aiming to ensure a more transparent and solid approach to Rights from a technical standards perspective.
+
+### Mini 2
+The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights to establish a more solid approach from a technical standards perspective and to raise awareness on the critical role of programmers as the next generation of Human and Digital Rights defenders.
+
+### Mini 3
+The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective and seek to prevent misuse of user data in our digital societies.
+
+### Mini 4
+The IO Foundation (TIOF) is a global nonprofit advocating for Data-Centric Digital Rights, born out of a fundamental concern on the future of digital communities, both in their governance and implementation, and the critical role of programmers as digital architects.
+
+### X < 160 characters
+The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective.
+
+### Micro
+The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCDR).
+
+
+## Logos
+
+### Category: Organization 
+
+|  **Name**  | TIOF Full Logo |  |  |  |
+|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | 
+| **Format** | PNG | SVG | PNG | SVG | 
+|  **Code**  |  |  |  |  |
+| **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
+| **Usage** | | | | |
+
+
+|  **Name**  | TIOF Hex Logo |  |  |  |
+|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20NoT%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | 
+| **Format** | PNG | SVG | PNG | SVG | 
+|  **Code**  |  |  |  |  |
+| **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
+| **Usage** | | | | |
 
 
 
 
-# Others
-## TIOF Color
+## Color palette
 
-
-
-
-## TIOF B&W
-
-
+|        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|
+|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|-------------------------------|
+|  **Code**  | LG | DG | LB | DB | O |
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Light%20gray.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Dark%20gray.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Light%20blue.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Dark%20blue.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Orange.png" width ="50px" /> |
+| **R** | 137 | 78 | 102 | 80 | 247 |
+| **G** | 137 | 80 | 181 | 145 | 149 |
+| **B** | 142 | 86 | 197 | 158 | 82 |
+| **H** | 240 | 225 | 190 | 190 | 24 |
+| **S** | 2.2 | 4.9 | 45.0 | 32.8 | 91.2 |
+| **L** | 54.7 | 32.2 | 58.6 | 46.7 | 64.5 |
+| **Hex** | #89898E | #4E5056 | #66B5C5 | #50919F | #F79552 |
 
 
 ## QR Codes
@@ -142,46 +167,19 @@ Montserrat
 
 
 
-# Official Colors
-
-|        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|
-|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|-------------------------------|
-|  **Code**  | LG | DG | LB | DB | O |
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Light%20gray.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Dark%20gray.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Light%20blue.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Dark%20blue.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Colors/Orange.png" width ="50px" /> |
-| **R** | 137 | 78 | 102 | 80 | 247 |
-| **G** | 137 | 80 | 181 | 145 | 149 |
-| **B** | 142 | 86 | 197 | 158 | 82 |
-| **H** | 240 | 225 | 190 | 190 | 24 |
-| **S** | 2.2 | 4.9 | 45.0 | 32.8 | 91.2 |
-| **L** | 54.7 | 32.2 | 58.6 | 46.7 | 64.5 |
-| **Hex** | #89898E | #4E5056 | #66B5C5 | #50919F | #F79552 |
 
 
 
 
 
-# Logos
+
+Through the **I am my data**, **End Remedy** and **Rights By Design** principles.
+TIOF aims to provide platforms to raise awareness on Digital Rights as well as effective solutions to ensure that Digital Rights are observed.
+
+TIOF 
 
 
-### Category: Organization 
-
-|  **Name**  | TIOF Full Logo |  |  |  |
-|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | 
-| **Format** | PNG | SVG | PNG | SVG | 
-|  **Code**  |  |  |  |  |
-| **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
-| **Usage** | | | | |
-
-
-|  **Name**  | TIOF Hex Logo |  |  |  |
-|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20NoT%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | 
-| **Format** | PNG | SVG | PNG | SVG | 
-|  **Code**  |  |  |  |  |
-| **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
-| **Usage** | | | | |
-
+TIOF Team: See Canva folders for edits.
 
 
 

@@ -108,8 +108,6 @@ The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCD
 | **Usage** | | | | |
 
 
-
-
 ## Color palette
 
 |        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|
@@ -131,44 +129,22 @@ The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCD
 To generate any new QR Codes, please refer to the [QR Codes Reference](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity#qr-codes)
 
 
-## TIOF Principles
+## Tags
 
-
-
-
-# Tags
-
-
-## TIOF
+### TIOF
 #TIOF #DCDR #DigitalRights #IamMyData #EndRemedy #RightsByDesign
 
 
 
-List all projects + Link here
-
-
+# TIOF's Projects
 
 ## Universal Declaration of Digital Rights (UDDR)
 
-
-
 ## TechUp (TU)
-
-
-## BHR in Tech (BiT)
-
-
 
 ## Project Lockdown (PLD)
 
-
-# Fonts
-Montserrat
-
-
-
-
-
+## BHR in Tech (BiT)
 
 
 

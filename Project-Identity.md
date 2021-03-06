@@ -2,7 +2,9 @@
 # Project Identity
 
 
-This document defines all the necessary elements that conform TIOF's Project Identity at large. It is a reference document to which all produced media need to refer and adhere. For any doubts, please contact Team Comms.
+This document defines all the necessary elements that conform TIOF's Project Identity at large. It is a reference document to which all TIOF productions, internal and external, need to refer and adhere. For any doubts, please contact Team Comms.
+
+Note: The [Media Kit](https://github.com/TheIOFoundation/TIOF/wiki/Media-Kit) is a subset of the Project Identity, focusing on productions that are generated for external outreach.
 
 
 Some working content to be moved here:

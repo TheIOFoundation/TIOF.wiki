@@ -20,7 +20,9 @@
 4. [TIOF Projects](#tiof-projects)
 
 # About
-The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity) document targeted for the use on Media channels by TIOF members and external parties.
+This document defines all the necessary elements that conform The IO Foundation's Project Identity (Branding Guidelines), and their use on Media Channels, by either TIOF members or external parties. It is a reference document to which all TIOF productions, either for internal or external use, must refer and adhere. For any doubts, please contact Team Comms.
+
+A document summarizing The IO Foundation's [Branding Guidelines](https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/%5BTIOF%5D%20Comms%20%5BP%5D%20Branding%20Guidelines%20ENG%20v1.4.pdf) is also available.
 
 <a href="#top">Back to top</a>
 

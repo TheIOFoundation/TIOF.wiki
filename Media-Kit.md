@@ -192,17 +192,10 @@ Note: Each TIOF project has its own set of #Tags. Please refer to the correspond
 # TIOF Projects
 The following is a list of TIOF's projects and a quick link to their corresponding Media Kit.
 
-## Universal Declaration of Digital Rights (UDDR)
-[Media Kit](https://github.com/TheIOFoundation/UDDR/wiki/Media-Kit/)
-
-## TechUp (TU)
-[Media Kit](https://github.com/TheIOFoundation/TechUp/wiki/Media-Kit/)
-
-## Project Lockdown (PLD)
-[Media Kit](https://github.com/TheIOFoundation/ProjectLockdown/wiki/Media-Kit/)
-
-## BHR in Tech (BiT)
-[Media Kit](https://github.com/TheIOFoundation/BiT/wiki/Media-Kit/)
+| UDDR | TechUp | Project Lockdown | BHR in Tech |
+|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
+| <img src="https://github.com/TheIOFoundation/UDDR/raw/main/Project%20Identity/Logos/%5BTIOF%20UDDR%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/TechUp/raw/main/Project%20Identity/Logos/%5BTIOF%20TU%5D%20Comms%20%5BP%5D%20U%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Logos/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Lock%20Logo%20LM%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/BiT/raw/main/Project%20Identity/Logos/%5BTIOF%20BiT%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | 
+| [Media Kit](https://github.com/TheIOFoundation/UDDR/wiki/Media-Kit) | [Media Kit](https://github.com/TheIOFoundation/TechUp/wiki/Media-Kit) | [Media Kit](https://github.com/TheIOFoundation/ProjectLockdown/wiki/Media-Kit) |  [Media Kit](https://github.com/TheIOFoundation/BiT/wiki/Media-Kit) | 
 
 <a href="#top">Back to top</a>
 

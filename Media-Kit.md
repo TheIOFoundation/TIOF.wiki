@@ -4,7 +4,7 @@
 ## Please note that this page is a Work in Progress. Sections that are being completed are marked with **[WIP]**. 
 
 # Table of Contents
-1. [About](#sbout)
+1. [About](#about)
 2. [Concepts](#concepts)
    - [Name](#name)
    - [Mission & Vision](#mission--vision)

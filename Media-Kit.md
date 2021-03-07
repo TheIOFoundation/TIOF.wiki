@@ -17,7 +17,7 @@
    - [Color palette](#color-palette)
    - [QR Codes](#qr-codes)
    - [#Tags](#tags)
-4. [TIOF Projects](#Projects)
+4. [TIOF Projects](#tiof-projects)
 
 # About
 The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity) document targeted for the use on Media channels by TIOF members and external parties.
@@ -189,7 +189,7 @@ Note: Each TIOF project has its own set of #Tags. Please refer to the correspond
 
 
 
-# TIOF's Projects
+# TIOF Projects
 The following is a list of TIOF's projects and a quick link to their corresponding Media Kit.
 
 ## Universal Declaration of Digital Rights (UDDR)

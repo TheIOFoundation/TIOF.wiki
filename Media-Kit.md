@@ -204,4 +204,6 @@ The following is a list of TIOF's projects and a quick link to their correspondi
 ## BHR in Tech (BiT)
 [Media Kit](https://github.com/TheIOFoundation/BiT/wiki/Media-Kit/)
 
+<a href="#top">Back to top</a>
+
 ---

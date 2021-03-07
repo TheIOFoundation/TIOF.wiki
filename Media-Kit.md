@@ -154,7 +154,7 @@ The following are the official logos of The IO Foundation:
 
 
 ## Color palette
-The following are the official colors composiong The IO Foundation's color palette:
+The following are the official colors composing The IO Foundation's color palette:
 
 
 |        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|

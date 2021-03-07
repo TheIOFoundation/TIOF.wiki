@@ -16,7 +16,7 @@
    - [Logos](#logos)
    - [Color palette](#color-palette)
    - [QR Codes](#qr-codes)
-   - [#Tags(#tags)
+   - [#Tags](#tags)
 4. [TIOF's Projects](#Projects)
 
 # About

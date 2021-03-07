@@ -16,10 +16,13 @@
    - [Logos](#logos)
    - [Color palette](#color-palette)
    - [QR Codes](#qr-codes)
+   - [#Tags(#tags)
 4. [TIOF's Projects](#Projects)
 
 # About
 The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity) document targeted for the use on Media channels by TIOF members and external parties.
+
+<a href="#top">Back to top</a>
 
 # Concepts
 
@@ -28,9 +31,13 @@ The following forms are authorized when referring to The IO Foundation:
 * The IO Foundation
 * TIOF
 
+<a href="#top">Back to top</a>
+
 ## Mission & Vision
 > Mission: To promote, protect and provide solutions for Digital Rights.
 > Vision: A world where Human Rights and Digital Rights are one and the same.
+
+<a href="#top">Back to top</a>
 
 ## Values
 The IO Foundation delivers its mission through the observance of the following values:
@@ -39,14 +46,20 @@ The IO Foundation delivers its mission through the observance of the following v
 > **Accountability:** 
 > **Impact:** Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
 
+<a href="#top">Back to top</a>
+
 ## The advocacy
 The IO Foundation's advocacy is labelled as Data-Centric Digital Rights. The following forms are to be used internally in TIOF and highly encouraged when referring to the advocacy:
 * Data-Centric Digital Rights
 * DCDR
 
+<a href="#top">Back to top</a>
+
 ### Iconography
 While there is currently no agreed-upon iconography for the Data-Centric Digital Rights, The IO Foundation uses the following assets:
+[WIP]
 
+<a href="#top">Back to top</a>
 
 ## TIOF's Principles
 
@@ -54,8 +67,11 @@ While there is currently no agreed-upon iconography for the Data-Centric Digital
 > End Remedy: 
 > Rights By Design: 
 
-### Iconography
+<a href="#top">Back to top</a>
 
+### Iconography
+[WIP]
+<a href="#top">Back to top</a>
 
 
 # Contents
@@ -63,27 +79,42 @@ While there is currently no agreed-upon iconography for the Data-Centric Digital
 ## Descriptions
 The following are the official definitions to be used when describing or referencing The IO Foundation and its advocacy. A number of variations are provided in an attempt to fit different character limitations.
 
+<a href="#top">Back to top</a>
+
 ### Full version
 The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, _protect and provide solutions for Digital Rights_, thus aiming to bridge technological and humanitarian perspectives. As data becomes an increasingly powerful economic, political, and social force, _programmers are emerging as the next generation of human rights defenders_. There remains, however, a limited international understanding of the impact of technology on Human and Digital Rights. Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with all stakeholders, from civil society, programmer communities, bodies of governance and corporate.
+
+<a href="#top">Back to top</a>
 
 ### Mini 1
 TIOF is a nonprofit advocating for Data-Centric Digital Rights (DCDR) aiming to ensure a more transparent and solid approach to Rights from a technical standards perspective.
 
+<a href="#top">Back to top</a>
+
 ### Mini 2
 The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights to establish a more solid approach from a technical standards perspective and to raise awareness on the critical role of programmers as the next generation of Human and Digital Rights defenders.
+
+<a href="#top">Back to top</a>
 
 ### Mini 3
 The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective and seek to prevent misuse of user data in our digital societies.
 
+<a href="#top">Back to top</a>
+
 ### Mini 4
 The IO Foundation (TIOF) is a global nonprofit advocating for Data-Centric Digital Rights, born out of a fundamental concern on the future of digital communities, both in their governance and implementation, and the critical role of programmers as digital architects.
+
+<a href="#top">Back to top</a>
 
 ### X < 160 characters
 The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective.
 
+<a href="#top">Back to top</a>
+
 ### Micro
 The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCDR).
 
+<a href="#top">Back to top</a>
 
 ## Logos
 
@@ -106,6 +137,8 @@ The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCD
 | **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
 | **Usage** | | | | |
 
+<a href="#top">Back to top</a>
+
 
 ## Color palette
 
@@ -121,17 +154,23 @@ The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCD
 | **L** | 54.7 | 32.2 | 58.6 | 46.7 | 64.5 |
 | **Hex** | #89898E | #4E5056 | #66B5C5 | #50919F | #F79552 |
 
+<a href="#top">Back to top</a>
 
 ## QR Codes
 
 
 To generate any new QR Codes, please refer to the [QR Codes Reference](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity#qr-codes)
 
+<a href="#top">Back to top</a>
 
 ## Tags
 
-### TIOF
 #TIOF #DCDR #DigitalRights #IamMyData #EndRemedy #RightsByDesign
+
+
+Note: Each TIOF project has its own set of #Tags. Please refer to the corresponding project's Media Kit for their #Tags list.
+
+<a href="#top">Back to top</a>
 
 
 
@@ -144,19 +183,6 @@ To generate any new QR Codes, please refer to the [QR Codes Reference](https://g
 ## Project Lockdown (PLD)
 
 ## BHR in Tech (BiT)
-
-
-
-
-Through the **I am my data**, **End Remedy** and **Rights By Design** principles.
-TIOF aims to provide platforms to raise awareness on Digital Rights as well as effective solutions to ensure that Digital Rights are observed.
-
-TIOF 
-
-
-TIOF Team: See Canva folders for edits.
-
-
 
 
 ---

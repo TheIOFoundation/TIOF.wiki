@@ -196,7 +196,7 @@ The following is a list of TIOF's projects and a quick link to their correspondi
 [Media Kit](https://github.com/TheIOFoundation/UDDR/wiki/Media-Kit/)
 
 ## TechUp (TU)
-[Media Kit](https://github.com/TheIOFoundation/TU/wiki/Media-Kit/)
+[Media Kit](https://github.com/TheIOFoundation/TechUp/wiki/Media-Kit/)
 
 ## Project Lockdown (PLD)
 [Media Kit](https://github.com/TheIOFoundation/ProjectLockdown/wiki/Media-Kit/)

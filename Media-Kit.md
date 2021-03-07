@@ -35,6 +35,7 @@ The following forms are authorized when referring to The IO Foundation:
 
 ## Mission & Vision
 > Mission: To promote, protect and provide solutions for Digital Rights.
+
 > Vision: A world where Human Rights and Digital Rights are one and the same.
 
 <a href="#top">Back to top</a>

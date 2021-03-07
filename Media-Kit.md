@@ -28,12 +28,15 @@ The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoun
 
 ## Name
 The following forms are authorized when referring to The IO Foundation:
+
 * The IO Foundation
 * TIOF
 
 <a href="#top">Back to top</a>
 
 ## Mission & Vision
+The following are the official formulations of The IO Foundation's Mission & Vision:
+
 > Mission: To promote, protect and provide solutions for Digital Rights.
 
 > Vision: A world where Human Rights and Digital Rights are one and the same.
@@ -63,6 +66,7 @@ While there is currently no agreed-upon iconography for the Data-Centric Digital
 <a href="#top">Back to top</a>
 
 ## TIOF's Principles
+The following are the official formulations of 3 Principles that The IO Foundation puts forward to guide technologist in their role as NextGen Rights defenders.
 
 > I Am My Data: 
 
@@ -123,6 +127,7 @@ The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCD
 <a href="#top">Back to top</a>
 
 ## Logos
+The following are the official logos of The IO Foundation:
 
 ### Category: Organization 
 
@@ -147,6 +152,8 @@ The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCD
 
 
 ## Color palette
+The following are the official colors composiong The IO Foundation's color palette:
+
 
 |        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|
 |----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|-------------------------------|
@@ -163,16 +170,18 @@ The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCD
 <a href="#top">Back to top</a>
 
 ## QR Codes
+The following are the official QR Codes to link The IO Foundation's online resources:
 
+**[WTI]**
 
 To generate any new QR Codes, please refer to the [QR Codes Reference](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity#qr-codes)
 
 <a href="#top">Back to top</a>
 
 ## Tags
+The following are the official #Tags used by The IO Foundation in all of its Media Channels (as well as internally):
 
-#TIOF #DCDR #DigitalRights #IamMyData #EndRemedy #RightsByDesign
-
+#TIOF #TheIOFoundation #DCDR #DigitalHarms #DigitalRights #IamMyData #EndRemedy #RightsByDesign
 
 Note: Each TIOF project has its own set of #Tags. Please refer to the corresponding project's Media Kit for their #Tags list.
 
@@ -181,14 +190,18 @@ Note: Each TIOF project has its own set of #Tags. Please refer to the correspond
 
 
 # TIOF's Projects
+The following is a list of TIOF's projects and a quick link to their corresponding Media Kit.
 
 ## Universal Declaration of Digital Rights (UDDR)
+[Media Kit](https://github.com/TheIOFoundation/UDDR/wiki/Media-Kit/)
 
 ## TechUp (TU)
+[Media Kit](https://github.com/TheIOFoundation/TU/wiki/Media-Kit/)
 
 ## Project Lockdown (PLD)
+[Media Kit](https://github.com/TheIOFoundation/ProjectLockdown/wiki/Media-Kit/)
 
 ## BHR in Tech (BiT)
-
+[Media Kit](https://github.com/TheIOFoundation/BiT/wiki/Media-Kit/)
 
 ---

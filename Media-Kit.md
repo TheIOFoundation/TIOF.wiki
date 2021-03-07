@@ -1,7 +1,7 @@
 <a id="top"></a>
 ![logo](https://user-images.githubusercontent.com/9198668/103214045-6c668e00-494a-11eb-94bb-4246857b8380.png)
 ***
-## NOTE: This page is a Work in Progress. Please stay tuned as it will be populated soon.
+## Please note that this page is a Work in Progress. Sections that are being completed are marked with **[WIP]**. 
 
 # Table of Contents
 1. [About](#sbout)
@@ -57,7 +57,7 @@ The IO Foundation's advocacy is labelled as Data-Centric Digital Rights. The fol
 
 ### Iconography
 While there is currently no agreed-upon iconography for the Data-Centric Digital Rights, The IO Foundation uses the following assets:
-[WIP]
+**[WIP]**
 
 <a href="#top">Back to top</a>
 
@@ -70,7 +70,8 @@ While there is currently no agreed-upon iconography for the Data-Centric Digital
 <a href="#top">Back to top</a>
 
 ### Iconography
-[WIP]
+**[WIP]**
+
 <a href="#top">Back to top</a>
 
 

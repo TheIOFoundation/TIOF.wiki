@@ -65,8 +65,12 @@ While there is currently no agreed-upon iconography for the Data-Centric Digital
 ## TIOF's Principles
 
 > I Am My Data: 
+
 > End Remedy: 
+
 > Rights By Design: 
+
+**[WIP]**
 
 <a href="#top">Back to top</a>
 

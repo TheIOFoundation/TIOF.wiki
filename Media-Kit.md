@@ -4,19 +4,18 @@
 ## NOTE: This page is a Work in Progress. Please stay tuned as it will be populated soon.
 
 # Table of Contents
-1. [About](#About)
-2. [Concepts](#Concepts)
-   - [Name](#Mission)
-   - [Mission & Vision](#Vision)
-   - [Values](#Values)
-   - [Values](#i-am-my-data)
-   - [The advocacy](#end-remedy)
-   - [TIOF's Principles](#rights-by-design)
-3. [Contents](#Contents)
-   - [Descriptions](#rights-by-design)
-   - [Logos](#rights-by-design)
-   - [Colors](#rights-by-design)
-   - [QR Codes](#rights-by-design)
+1. [About](#sbout)
+2. [Concepts](#concepts)
+   - [Name](#name)
+   - [Mission & Vision](#mission--vision)
+   - [Values](#values)
+   - [The advocacy](#the-advocacy)
+   - [TIOF's Principles](#tiofs-principles)
+3. [Contents](#contents)
+   - [Descriptions](#descriptions)
+   - [Logos](#logos)
+   - [Color palette](#color-palette)
+   - [QR Codes](#qr-codes)
 4. [TIOF's Projects](#Projects)
 
 # About

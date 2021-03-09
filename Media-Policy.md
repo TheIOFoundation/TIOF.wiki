@@ -51,6 +51,17 @@ We do have profiles there. They are empty and mostly there to protect the organi
 The IO Foundation is actively researching alternative methods to reach out to its beneficiaries, stakeholders and partners that would be more aligned with the concept of Rights.
 If you'd like to participate in this research, visit our [discussion](https://github.com/TheIOFoundation/BiT/discussions/4).
 
+TIOF discourages the use of mainstream social media platform for a number of reasons:
+* Data extraction from its users
+  This happens at several levels: Direct Data Collection + Inferred Data Collection + Human Sensor Collection
+* Segmentation of users, fostering the creation of echo chambers
+* Application of behavior modification algorithms 
+
+If you wish to know more about these effects, we encourage you to observe the following information:
+[WIP]
+
+
+
 ## Declaration
 The IO Foundation has used your platform with the sole purpose of communicating information related to its advocacies and events. We do not endorse in any way possible malpractices on collecting users' data as a result of their interaction with it.
 

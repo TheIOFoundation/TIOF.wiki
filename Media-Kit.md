@@ -31,6 +31,7 @@ A document summarizing The IO Foundation's [Branding Guidelines](https://github.
 
 ## Name
 The following forms are authorized when referring to The IO Foundation:
+> Please note the capitalization
 
 * The IO Foundation
 * TIOF
@@ -57,6 +58,8 @@ The IO Foundation delivers its mission through the observance of the following v
 
 ## The advocacy
 The IO Foundation's advocacy is labelled as Data-Centric Digital Rights. The following forms are to be used internally in TIOF and highly encouraged when referring to the advocacy:
+> Please note the capitalization
+
 * Data-Centric Digital Rights
 * DCDR
 
@@ -252,13 +255,50 @@ The following are the official public email addresses that The IO Foundation:
 The following are the official project repositories used by The IO Foundation:
 
 
+|  **Type**  | [TIOF Profile on GH ](http://TIOF.Click/TIOFGitHub) | [TIOF Repository on GH ](http://TIOF.Click/TIOFRepo) | 
+|----------------|-------------------------------|-------------------------------|
+| **Alternative URLs** | None | None |
+| **Short URL** | http://TIOF.Click/TIOFGitHub| http://TIOF.Click/TIOFRepo|
+| **Full URL** | https://github.com/TheIOFoundation/ | https://github.com/TheIOFoundation/TIOF |
+| **Status**  | Active | WIP |
+| **Content**  | Official profile of TIOF in GitHub | Public repository showcasing TIOF's advocacy work |
+| **Usage** | Consolidation of all GH presence for TIOF | Project Management + Community Collaboration + Transparency platform  | 
 
 
 ## Social Media
+The following are the official social media platforms where The IO Foundation has some sort of presence.
+For a full list of all social media (and other platforms) where The IO Foundation has presence, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
+
+> Note: For more information on TIOF's position respective to mainstream social media, please consult our [Media Policy](https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy#about-social-media).
+
+|  **Platform**  | LinkedIn | Twitter | Facebook |  Instagram |
+|----------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
+| **Short URL** | http://TIOF.Click/TIOFLinkedIn| https://TIOF.Click/TIOFTwitter | http://tiof.click/TIOFFacebook | http://tiof.click/TIOFInstagram |
+| **Full URL** | https://www.linkedin.com/company/the-io-foundation | https://github.com/TheIOFoundation/TIOF | https://twitter.com/TheIOFoundation | https://www.facebook.com/TheI0Foundation/ | https://www.instagram.com/theiofoundation/ |
+| **Status**  | Active | Active | Dormant | Dormant |
+| **Content**  | Updates on Advocacy + Events | PUpdates on Advocacy + Events / Comments not responded | None | None |
+| **Usage** | Postings - Comments not responded | Postings - Comments not responded | Impersonation protection | Impersonation protection | 
 
 
-## Crowdfunding
 
+## Events
+The following are the official links through which The IO Foundation manages events (organized by TIOF + those it may participate in + recommended):
+
+|  **Platform**  | Events | Public Calendar | Live Events |  Events RSVP|
+|----------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
+| **Short URL** | http://TIOF.Click/Events| http://TIOF.Click/EventsCal | https://TIOF.Click/EventsLive | https://TIOF.Click/EventsRSVP |
+| **Status**  | Active | Active | Active | Active |
+| **Content**  | Events listing | Events calendar | Events access | TIOF Events RSVP |
+| **Usage** | Communicate events from TIOF and those it participates in | Public events calendar that can be added | Access to the current running event | RSVP for TIOF events | 
+
+
+
+
+## Donations & Crowdfunding
+The following are some of the platforms where The IO Foundation has official presence.
+For a full list of all social media (and other platforms) where The IO Foundation has presence, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
+
+Currently, The IO Foundation accepts financial donations on both Fiat and Cryptocurrencies.
 
 
 

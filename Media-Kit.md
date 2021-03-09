@@ -195,25 +195,62 @@ Note: Each TIOF project has its own set of #Tags. Please refer to the correspond
 The following are the official, sanctioned, Media Channels for The IO Foundation. Any other Media Channel not listed here is to be considered not affiliated with TIOF and any opinions expressed are not to be associated with TIOF.
 
 
-## Website
+## Official Website
+The following is the official website for The IO Foundation:
 
-URL
-Alternative URLs
-ShortURL
-Status
-Usage
+|  **URL**  | [https://TheIOFoundation.org](https://TheIOFoundation.org) | 
+|----------------|-------------------------------|
+| **Alternative URLs** | [.com](https://TheIOFoundation.com) [.net](https://TheIOFoundation.net) [.eu](https://TheIOFoundation.eu) [.asia](https://TheIOFoundation.asia) |
+| **Short URL** | https://TIOF.Click/TIOFWeb |
+| **Status**  | Active - Planning for a major overhaul | 
+| **Contents** | Publishing of general information about TIOF and its advocacy + Projects Presentation + Publications + Events | 
+| **Usage** | Primary reference to The IO Foundation | 
 
 
 ## Summary of links
+The following is the official summary of links page:
 
+|  **URL**  | [https://TIOF.Click/TIOFAboutUs](https://TIOF.Click/TIOFAboutUs) | 
+|----------------|-------------------------------|
+| **Alternative URLs** | None |
+| **Full URL** | [https://theiofoundation.start.me/aboutus](https://theiofoundation.start.me/aboutus) |
+| **Status**  | Active | 
+| **Contents** | Collection of principal links of information about The IO Foundation such as advocacy, events, Media Kit, Media Channels and others. | 
+| **Usage** | Provide quick access to condensed information in scenarios where quick access to information is relevant. Example: Media quick introduction, Event booths  | 
+
+
+## URL Shorteners
+The following are the official URL shortener domains used by The IO Foundation:
+
+|  **URL**  | [http://TIOF.Click](http://TIOF.Click) | [http://DoThe.Click](http://DoThe.Click) | 
+|----------------|-------------------------------|-------------------------------|
+| **Alternative URLs** | None | None |
+| **Short URL** | None | None |
+| **Full URL** | None | None |
+| **Status**  | Active | Active |
+| **Usage** | Shorten URLs related to TIOF and its projects | Shorten URLs related to other organizations or projects that TIOF supports | 
 
 ## Email
+The following are the official email domains used by The IO Foundation:
+Note: Only email received from these domains are to be considered originated by TIOF or its members.
 
-Domains
+|  **Domains**  | @TheIOFoundation.org | 
+|----------------|-------------------------------|
+| **Alternative Domains** | None |
+| **Status**  | Active | 
+| **Usage** | Official communications from TIOF members both internally and externally | 
 
-Official public emails
-Contact
-Media
+
+The following are the official public email addresses that The IO Foundation:
+
+|  **Email**  | [Contact@TheIOFoundation.org](mailto://Contact@TheIOFoundation.org) | [Media@TheIOFoundation.org](mailto://Media@TheIOFoundation.org) | 
+|----------------|-------------------------------|-------------------------------|
+| **Status**  | Active | Active |
+| **Usage** | Official communications and inquiries | Media related communications and inquiries | 
+
+## Project Repositories
+The following are the official project repositories used by The IO Foundation:
+
 
 
 

@@ -209,6 +209,7 @@ The following is the official website for The IO Foundation:
 | **Contents** | Publishing of general information about TIOF and its advocacy + Projects Presentation + Publications + Events | 
 | **Usage** | Primary reference to The IO Foundation | 
 
+<a href="#top">Back to top</a>
 
 ## Summary of links
 The following is the official summary of links page:
@@ -221,6 +222,7 @@ The following is the official summary of links page:
 | **Contents** | Collection of principal links of information about The IO Foundation such as advocacy, events, Media Kit, Media Channels and others. | 
 | **Usage** | Provide quick access to condensed information in scenarios where quick access to information is relevant. Example: Media quick introduction, Event booths  | 
 
+<a href="#top">Back to top</a>
 
 ## URL Shorteners
 The following are the official URL shortener domains used by The IO Foundation:
@@ -232,6 +234,8 @@ The following are the official URL shortener domains used by The IO Foundation:
 | **Full URL** | None | None |
 | **Status**  | Active | Active |
 | **Usage** | Shorten URLs related to TIOF and its projects | Shorten URLs related to other organizations or projects that TIOF supports | 
+
+<a href="#top">Back to top</a>
 
 ## Email
 The following are the official email domains used by The IO Foundation:
@@ -251,6 +255,8 @@ The following are the official public email addresses that The IO Foundation:
 | **Status**  | Active | Active |
 | **Usage** | Official communications and inquiries | Media related communications and inquiries | 
 
+<a href="#top">Back to top</a>
+
 ## Project Repositories
 The following are the official project repositories used by The IO Foundation:
 
@@ -264,6 +270,7 @@ The following are the official project repositories used by The IO Foundation:
 | **Content**  | Official profile of TIOF in GitHub | Public repository showcasing TIOF's advocacy work |
 | **Usage** | Consolidation of all GH presence for TIOF | Project Management + Community Collaboration + Transparency platform  | 
 
+<a href="#top">Back to top</a>
 
 ## Social Media
 The following are the official social media platforms where The IO Foundation has some sort of presence.
@@ -279,6 +286,7 @@ For a full list of all social media (and other platforms) where The IO Foundatio
 | **Content**  | Updates on Advocacy + Events | PUpdates on Advocacy + Events / Comments not responded | None | None |
 | **Usage** | Postings - Comments not responded | Postings - Comments not responded | Impersonation protection | Impersonation protection | 
 
+<a href="#top">Back to top</a>
 
 
 ## Events
@@ -291,22 +299,24 @@ The following are the official links through which The IO Foundation manages eve
 | **Content**  | Events listing | Events calendar | Events access | TIOF Events RSVP |
 | **Usage** | Communicate events from TIOF and those it participates in | Public events calendar that can be added | Access to the current running event | RSVP for TIOF events | 
 
-
+<a href="#top">Back to top</a>
 
 
 ## Donations & Crowdfunding
-The following are some of the platforms where The IO Foundation has official presence.
-For a full list of all social media (and other platforms) where The IO Foundation has presence, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
+The following are some of the platforms where The IO Foundation has official presence. A selected list of Goals is made available to invite the broader community to participate and support. For more information, explore TIOF's [CrowdShape] initiative. [WIP]
+For a full list of all crowdfunding platforms where The IO Foundation has presence, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
 
 Currently, The IO Foundation accepts financial donations on both Fiat and Cryptocurrencies.
 
-
-
-
-
+|  **Platform**  | TIOF Donation Page | GitHub Sponsors | Open Collective |  Patreon |
+|----------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
+| **Short URL** | https://TIOF.Click/Donate | http://TIOF.Click/TIOFGHSponsors | http://TIOF.Click/TIOFOpenCollective | http://TIOF.Click/TIOFPatreon |
+| **Full URL** | https://www.TheIOFoundation.org/Donate/ | https://GitHub.com/TheIOFoundation/TIOF | https://OpenCollective.com/TheIOFoundation | https://www.Patreon.com/TheIOFoundation | 
+| **Status**  | Active | Active | WIP | WIP |
+| **Content**  | General Donations | Goals | Goals | Goals |
+| **Usage** | Facilitate donations to TIOF global | List Goals for support | List Goals for support | List Goals for support | 
 
 <a href="#top">Back to top</a>
-
 
 # TIOF Projects
 The following is a list of TIOF's projects and a quick link to their corresponding Media Kit.

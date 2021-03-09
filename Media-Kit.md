@@ -11,6 +11,7 @@
    - [Values](#values)
    - [The advocacy](#the-advocacy)
    - [TIOF's Principles](#tiofs-principles)
+   - [TIOF Members](#tiof-members)
 3. [Contents](#contents)
    - [Descriptions](#descriptions)
    - [Logos](#logos)
@@ -89,6 +90,11 @@ The following are the official formulations of 3 Principles that The IO Foundati
 
 <a href="#top">Back to top</a>
 
+## TIOF Members
+The following is the official information about [the Humans](http://TIOF.Click/Profiles) composing The IO Foundation.
+For all other relevant information on this subject, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
+
+<a href="#top">Back to top</a>
 
 # Contents
 

@@ -303,7 +303,8 @@ The following are the official links through which The IO Foundation manages eve
 
 
 ## Donations & Crowdfunding
-The following are some of the platforms where The IO Foundation has official presence. A selected list of Goals is made available to invite the broader community to participate and support. For more information, explore TIOF's [CrowdShape] initiative. [WIP]
+The following are some of the platforms where The IO Foundation has official presence. A selected list of Goals is made available to invite the broader community to participate and support. For more information, explore TIOF's [CrowdShape](https://github.com/TheIOFoundation/CrowdShape) initiative. [WIP]
+
 For a full list of all crowdfunding platforms where The IO Foundation has presence, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
 
 Currently, The IO Foundation accepts financial donations on both Fiat and Cryptocurrencies.

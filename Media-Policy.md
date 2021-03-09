@@ -38,7 +38,9 @@ The following Media Kits are available:
 ## Referencing content from The IO Foundation's own channels
 > Coming soon.
 
-## Where do we stand on Social Media (and equivalent platforms)
+## About Social Media
+
+Where do we stand on Social Media (and equivalent platforms)
 
 In order to enable meaningful impact for its advocacy, The IO Foundation needs to reach out to its beneficiaries and stakeholders. In an eminently connected and ever increasing digital world, it is inevitable to use the platforms in which they interact and from which they obtain their news. 
 

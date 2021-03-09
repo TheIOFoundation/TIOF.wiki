@@ -17,7 +17,8 @@
    - [Color palette](#color-palette)
    - [QR Codes](#qr-codes)
    - [#Tags](#tags)
-4. [TIOF Projects](#tiof-projects)
+4. [Official Channels](#official-channels)
+5. [TIOF Projects](#tiof-projects)
 
 # About
 This document defines all the necessary elements that conform The IO Foundation's Project Identity (Branding Guidelines), and their use on Media Channels, by either TIOF members or external parties. It is a reference document to which all TIOF productions, either for internal or external use, must refer and adhere. For any doubts, please contact Team Comms.
@@ -189,6 +190,45 @@ Note: Each TIOF project has its own set of #Tags. Please refer to the correspond
 
 <a href="#top">Back to top</a>
 
+
+# Official Channels
+The following are the official, sanctioned, Media Channels for The IO Foundation. Any other Media Channel not listed here is to be considered not affiliated with TIOF and any opinions expressed are not to be associated with TIOF.
+
+
+## Website
+
+URL
+Alternative URLs
+ShortURL
+Status
+Usage
+
+
+## Summary of links
+
+
+## Email
+
+Domains
+
+Official public emails
+Contact
+Media
+
+
+
+## Social Media
+
+
+## Crowdfunding
+
+
+
+
+
+
+
+<a href="#top">Back to top</a>
 
 
 # TIOF Projects

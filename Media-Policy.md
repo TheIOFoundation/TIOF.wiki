@@ -19,6 +19,22 @@ Note on Comments and Reactions:
 TIOF will not engage in exchanges that users may initiate as a result of its media outreach campaigns and will, to the extend of the settings available per platform, undertake the necessary configuration measures to disable such options.
 
 
+## Types of Media Channel
+The IO Foundation categorizes their media Media Channels under several dimensions, one of them being the [Update Mode](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#update-mode), and accordingly adopts a different strategy in order to maximize the adoption of its advocacy while finding ways to reach out to its beneficiaries. For more details on the [Update Mode](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#update-mode) please refer to each Media Channel definition below.
+
+Update Mode:
+* Cast::XXX
+TIOF owns/controls this Media Channel. TIOF will publish content in accordance to its own schedule.
+Content customization will not be the norm.
+[WTI]
+
+* Targeted::XXX
+TIOF has some endpoint ID with the beneficiary. TIOF will approach beneficiaries using there endpoint ID and customizing the contents whenever possible.
+[WTI]
+
+
+
+
 # For media organizations
 This section provides guidance for media channels in their mention to The IO Foundation, its advocacy and the programs it implements on their channels.
 

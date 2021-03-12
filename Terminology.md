@@ -40,7 +40,13 @@ Any harmful action, be it Physical (PHA) or Digital (DHA).
 ## Harmful Outcome
 Any harmful outcome, be it Physical (PHO) or Digital (DHO).
 
-
+## Endpoint ID
+A unique identifier that allows an emitter A to send a message to a receptor B unequivocally.
+Examples:
+* Email address
+* Telegram username
+* Mobile number
+* Physical address
 
 ## Member
 Any person officially involved in the implementation of projects under The IO Foundation.

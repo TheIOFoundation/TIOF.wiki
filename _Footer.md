@@ -1,4 +1,5 @@
-<a target="_blank" href="https://TIOF.Click/TIOFCCLicense"><img src="http://TIOF.Click/WikiFooter" alt="Creative Commons License" title="Creative Commons License" width="100" xheight="15" /></a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a target="_blank" href="https://TIOF.Click/TIOFCCLicense"><img src="http://TIOF.Click/WikiFooter" alt="Creative Commons License" title="Creative Commons License" width="100" xheight="15" /></a> &nbsp;&nbsp;&nbsp;&nbsp; This is a live document that is updated regularly.
+
 [Main](https://TIOF.Click/TIOFWiki) | [Policies](https://TIOF.Click/TIOFPolicies) | [Projects Reference](https://TIOF.Click/TIOFDocsTech) | [Join The IO Foundation](https://TIOF.Click/TIOFJoin)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a valign="bottom" target="_blank" href="https://TheIOFoundation.org"><img src="https://user-images.githubusercontent.com/9198668/84599139-61627980-aea2-11ea-8525-96194a9436d6.png" alt="Visit TIOF's Website" title="Visit TIOF's Website" width="15" height="15" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a target="_blank" href="mailto:Contact@TheIOFoundation.org"><img src="https://user-images.githubusercontent.com/9198668/78952798-4e7da280-7b09-11ea-938d-89b89f53ba63.png" alt="Contact TIOF via Email" title="Contact TIOF via Email" width="15" height="15" /></a>

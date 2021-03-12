@@ -50,7 +50,7 @@ This includes from staff to volunteers.
 ## Partner
 
 
-## Channel
+## Media Channel
 
 ## Share
 Any action that involves disseminating information.
@@ -68,7 +68,11 @@ Any Content, Comment or Reaction shared by an organization other than The IO Fou
 
 There is a list of approved #Tags [here](https://TIOF.Click/Tags)
 
-
+## Update Mode
+### Targeted::Crowd 
+### Targeted::101
+### Cast::Global
+### Cast::Segment
 
 
 # Other

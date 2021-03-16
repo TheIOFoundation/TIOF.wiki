@@ -1,7 +1,8 @@
 ![CC MYS logo-01](https://user-images.githubusercontent.com/9198668/110214442-74f5ba80-7edf-11eb-9a74-85737d1c1edd.png)
 
 
-> # Quick link: Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
+
+> # NOTICE: CANDIDACIES HAVE BEEN CLOSED. LIST OF CANDIDATES IS PUBLISHED [HERE](http://DoThe.Click/CCMYSCandidates)
 
 > # Quick link: RSVP for the First Meeting [here](http://TIOF.Click/EventsRSVP) [20th March 20201 @ 14:00-16:00]
 
@@ -61,7 +62,7 @@ Before submitting your candidacy, please make sure to:
 - Ensure that you will have enough time to properly fulfil your obligations and to help the Chapter solidify and grow
 
 
-> # Submit your candidacies using [this form](http://DoThe.Click/CCMYSCandidateSubmission)
+> # NOTICE: CANDIDACIES HAVE BEEN CLOSED. LIST OF CANDIDATES IS PUBLISHED [HERE](http://DoThe.Click/CCMYSCandidates)
 
 ### Candidates
 

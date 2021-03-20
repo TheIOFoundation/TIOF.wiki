@@ -6,6 +6,7 @@
 
 > # Quick link: RSVP for the First Meeting [here](http://TIOF.Click/EventsRSVP) [20th March 20201 @ 14:00-16:00]
 
+> # NOTICE: To be able to vote you must attend the [First Meeting](http://TIOF.Click/EventsRSVP)
 
 # The CC Malaysia Chapter
 Welcome to the _Temporary Website_ for the CC Malaysia Chapter.

@@ -122,12 +122,54 @@ The elected candidate is Suma Suma Parahakaran, who will exercise his term from 
 The participants proceed to vote the GNC Representative. And option of Abstention is offered to ensure proper expression of vote.
 The elected candidate is Jean F. Queralt, who will exercise his term from April 2021 to December 2022.
 
+* Vote results
+![download](https://user-images.githubusercontent.com/9198668/112044029-4a189100-8b84-11eb-955e-ccf2037a9364.png)
+
+NOTE: The Chapter expresses its intention on identifying a more suitable platform for voting other than Google Forms.
 
 
 * Identify other org needs & positions
+The participants agree to work on developing and establishing the following positions:
+- Coordinator (Secretary?)
+- Events Coordinator
+- Partners Coordinator
+- Community manager
+- Social media manager
+- HR Coordinator
+- Website/Media manager
+
+
 ### Chapter processes and coordination
-  * Chapter Statutes
-  * How to communicate
-  * Website + Channels coordination
-  * Setting a Media Policy
+* Chapter Statutes
+The participants agree to work on the following processes:
+- Establish a draft Chapter Charter 
+- Define clearly the elections system and its terms
+- Define a Media Policy
+- Reflect procedures to ensure Meetings & Notes/Recording made available
+- Establish a proper Onboarding procedure
+
+* How to communicate
+The participants agree to work in establishing the following communication channels:
+* Website + Twitter + LinkedIn + Facebook
+  * Work with the GNC to reclaim the existing SocMed channels
+  * Work with the GNC to set the Chapter website (Wordpress)
+* Email address >> Domain?
+  * Determine with the GNC what are the available options
+* Slack: CCMalaysia > Channel >> Request the GNC if our Chapter could have a dedicated channel otherwise set our own workspace 
+
+* Setting a Media Policy
+The participants agree to create a proposal for Media Policy based on TIOF's Media Policy to be reviewed next meeting.
+
 ### Next steps
+* Submit these Minutes to the GNC
+* Collaborate with the GNC to any next steps, including website and SocMed accounts
+* Work on above described items and prepare them for the April Chapter Meeting session
+
+
+
+Kuala Lumpur
+23 March 2021
+Jean F. Queralt
+
+
+

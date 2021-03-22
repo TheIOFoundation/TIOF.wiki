@@ -8,7 +8,7 @@ The following are the Minutes taken during the First Meeting of the newly offici
 
 # Minutes
 
- Welcome
+#### Welcome
 The First Meeting starts at 14:00 as scheduled.
 Presents are 
 - Isaac Adams
@@ -24,10 +24,10 @@ The participants consider that is noteworthy that, for instance, 33 people confi
 Agenda is reviewed as previously published.
 
 ### Housekeeping
-* Code of Conduct + Dhatham House Rule
+#### Code of Conduct + Dhatham House Rule
 The temporary Code of Conduct is mentioned as well as Dhatam House Rule to foster a participative yet secure environment.
 
-* Designate a note taker
+#### Designate a note taker
 Jean F. Queralt is designated note taker, who will also conduct the session.
 It is hoped that for following chapter meetings a Secretary and a Note Taker be appointed.
 Consent is given by all participants to record the session. It is the intention of the Chapter to record all official sessions to ensure transparency in its processes.
@@ -103,7 +103,7 @@ Contacts will be initiated by the Chapter Lead once we have all the necessary co
 
 
 ### Elections
-* Setting the terms
+#### Setting the terms
 All participants agree to the following:
 * Elected members of the Chapter will have terms of 2 years
 * The Charter will include some form of annual evaluation 
@@ -114,21 +114,21 @@ The following idea is to be discussed/refined and, if approved, incorporated in 
 * To ensure smooth transitions, both groups will always overlap during one full year (12) months
 * Therefore Management would run elections every X+2 years while Administration + Production would run elections the year after
 
-* Chapter Lead
+#### Chapter Lead
 The participants proceed to vote the Chapter Lead. And option of Abstention is offered to ensure proper expression of vote.
 The elected candidate is Suma Suma Parahakaran, who will exercise his term from April 2021 to December 2022.
 
-* GNC Representative
+#### GNC Representative
 The participants proceed to vote the GNC Representative. And option of Abstention is offered to ensure proper expression of vote.
 The elected candidate is Jean F. Queralt, who will exercise his term from April 2021 to December 2022.
 
-* Vote results
+#### Vote results
 ![download](https://user-images.githubusercontent.com/9198668/112044029-4a189100-8b84-11eb-955e-ccf2037a9364.png)
 
 NOTE: The Chapter expresses its intention on identifying a more suitable platform for voting other than Google Forms.
 
 
-* Identify other org needs & positions
+#### Identify other org needs & positions
 The participants agree to work on developing and establishing the following positions:
 - Coordinator (Secretary?)
 - Events Coordinator
@@ -140,7 +140,7 @@ The participants agree to work on developing and establishing the following posi
 
 
 ### Chapter processes and coordination
-* Chapter Statutes
+#### Chapter Statutes
 The participants agree to work on the following processes:
 - Establish a draft Chapter Charter 
 - Define clearly the elections system and its terms
@@ -148,7 +148,7 @@ The participants agree to work on the following processes:
 - Reflect procedures to ensure Meetings & Notes/Recording made available
 - Establish a proper Onboarding procedure
 
-* How to communicate
+#### How to communicate
 The participants agree to work in establishing the following communication channels:
 * Website + Twitter + LinkedIn + Facebook
   * Work with the GNC to reclaim the existing SocMed channels
@@ -157,7 +157,7 @@ The participants agree to work in establishing the following communication chann
   * Determine with the GNC what are the available options
 * Slack: CCMalaysia > Channel >> Request the GNC if our Chapter could have a dedicated channel otherwise set our own workspace 
 
-* Setting a Media Policy
+#### Setting a Media Policy
 The participants agree to create a proposal for Media Policy based on TIOF's Media Policy to be reviewed next meeting.
 
 ### Next steps

@@ -6,6 +6,7 @@
 
 # Table of Contents
 1. [About TIOF](#About-TIOF)
+   - [Advocacy](#Advocacy)
    - [Mission](#Mission)
    - [Vision](#Vision)
    - [Values](#Values)
@@ -31,11 +32,20 @@ The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric 
 
 <a href="#top">Back to top</a>
 
+## Advocacy
+The IO Foundation's advocacy is Data-Centric Digital Rights.
+
+<a href="#top">Back to top</a>
+
 ## Mission
 To promote, protect and provide solutions for Digital Rights.
 
+<a href="#top">Back to top</a>
+
 ## Vision
 A world where Human Rights and Digital Rights are one and the same.
+
+<a href="#top">Back to top</a>
 
 ## Values
 The IO Foundation delivers its mission through the observance of the following values:
@@ -57,7 +67,7 @@ Because we recognize the importance of preserving and protecting our own Rights 
 ## Rights By Design
 
 
-
+<a href="#top">Back to top</a>
 
 
 

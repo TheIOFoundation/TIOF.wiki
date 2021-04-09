@@ -3,7 +3,7 @@
 ***
 
 # Contributor Covenant Code of Conduct for The IO Foundation
-## Our Pledge
+## Our Personal Pledge
 
 We as members, contributors, and leaders pledge to make participation in our
 community a harassment-free experience for everyone, regardless of age, body
@@ -15,6 +15,16 @@ and orientation or any other dimension that essentially amplifies differences am
 By participating in this project, we pledge to act and interact in ways that contribute to an open, welcoming and healthy community.
 
 We likewise pledge to strive to achieve TIOF's [mission](https://github.com/TheIOFoundation/TIOF/wiki#mission) and [vision](https://github.com/TheIOFoundation/TIOF/wiki#vision) by embracing its [values](https://github.com/TheIOFoundation/TIOF/wiki#values), which will inform our decisions at all times. Finally, we will be observant of the [Dhatham House Rule](http://TIOF.Click/Dhatam) in all of our digital interactions.
+
+
+## The Organization's Pledge
+As an international organization that heavily relies in the free exchange of ideas, we pledge that:
+
+* We will never discipline or fire members of staff, dismiss volunteers or any other member associated with TIOF on the basis of pressure from online activists or other shapes of public & private pressure and/or shaming. We respect and adhere to the principle of presumption of innocence and will always proceed with due diligence to investigate and resolve conflict under the framework provided by the Law.
+* We have no interest in our members' political opinions and how they choose to express themselves outside the workplace is by no means up to TIOF to judge or act upon.
+* We will not probe into our employees' thoughts with “unconscious bias training” (or any such similar initiatives) or force them to undertake workshops that _presuppose_ the existence of “systemic injustice” in any form or shape.
+* TIOF will always circumscribe its statements and work strictly to its advocacy of [Data-Centric Digital Rights](http://TIOF.Click/Advocacy), unburdened by fealty to any other causes, political or ideological, or claim to promote certain “values”. Our aim is to make a positive impact to promote better and safer technology under the guidance of the [Rights by Design Principle](http://TIOF.Click/Principles).
+* While we won't engage and waste time and resources in such public debates, we will not tolerate the public shaming of members if they cause offence (even perceived), either through a joke or poor phrasing, and will instead seek to resolve internally the disputes that naturally occur when human beings work together. We recognize that absolutely everyone is a person in constant evolution and change and we care about intentions just as much as consequences.
 
 ## Our Standards
 
@@ -124,6 +134,10 @@ version 2.0, available at
 
 Community Impact Guidelines were inspired by 
 [Mozilla's code of conduct enforcement ladder][Mozilla CoC].
+
+Other sources of inspiration are:
+Suggested pledge for business owners by Andrew Doyle
+https://twitter.com/andrewdoyle_com/status/1303991339009400832?lang=en
 
 For answers to common questions about this code of conduct, see the FAQ at
 [https://www.contributor-covenant.org/faq][FAQ]. Translations are available 

@@ -135,6 +135,8 @@ Other sources of inspiration are:
 Suggested pledge for business owners by Andrew Doyle
 https://twitter.com/andrewdoyle_com/status/1303991339009400832?lang=en
 
+This document employs terms related to the [DCDR Advocacy](http://TIOF.Click/Advocacy) that can be found in the [TIOF terminology](http://TIOF.Click/Terminology).
+
 [@@@PENDING REVIEW]
 For answers to common questions about this code of conduct, see the FAQ at
 [https://www.contributor-covenant.org/faq][FAQ]. Translations are available 

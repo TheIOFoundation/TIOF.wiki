@@ -5,6 +5,8 @@
 # PLEASE NOTE THAT THIS IS A WORK IN PROGRESS DOCUMENT
 ---
 
+# Equal Opportunities Policy
+
 ## Definitions
 This document employs terms related to the [DCDR Advocacy](http://tiof.click/Advocacy) that can be found in the [TIOF terminology](http://tiof.click/Terminology).
 

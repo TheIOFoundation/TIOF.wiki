@@ -23,18 +23,16 @@ This Policy complements TIOF's [Code of Conduct](http://TIOF.Click/TIOFPolicyCoC
 
 This Policy does not form part of any Engagement Document and we may amend it at any time.
 
-@@@They do not form part of the terms of your contract with us, which are provided to you separately.
-
 ## Scope
-This Handbook directly applies to:
+This document directly applies to:
 * All [TIOF Members] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#member)
 
-This Handbook indirectly applies to:
+This document indirectly applies to:
 * All [TIOF Contributors] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors)
 
-The policies and procedures set out in this Policy apply to all TIOF Members unless otherwise indicated. They therefore apply to Directors, Advisers, Counselors, Staff, Volunteers and Interns; this is irrespective of their part-time, fixed-term or casual status. They equally apply to all [Contributors](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors) and will be used as part of the selection criteria when engaging with them.
+The policies and procedures set out in this document apply to all TIOF Members unless otherwise indicated. They therefore apply to Directors, Advisers, Counselors, Staff, Volunteers and Interns; this is irrespective of their part-time, fixed-term or casual status. They equally apply to all [Contributors](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors) and will be used as part of the selection criteria when engaging with them.
 
-This Policy applies within all TIOF spaces, including (although not limited to) management activities, project contributions or events, and also applies when an individual is officially representing the broader community in public spaces. Examples of representing our community include (although not limited to) using an official e-mail address, posting via an official social media account or acting as an appointed representative at an event (online or offline).
+This document applies within all TIOF spaces, including (although not limited to) management activities, project contributions or events, and also applies when an individual is officially representing the broader community in public spaces. Examples of representing our community include (although not limited to) using an official e-mail address, posting via an official social media account or acting as an appointed representative at an event (online or offline).
 
 
 ## Equal opportunities statement

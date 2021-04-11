@@ -17,7 +17,7 @@ For a structure of The IO Foundation, please visit
 ## About this Handbook
 This Members' Handbook sets out the main policies and procedures that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team HR Coordinator.
 
-@@@They do not form part of the terms of your contract with us, which are provided to you separately.
+This Handbook does not form part of any Engagement Document and we may amend it at any time.
 
 ## Scope
 This Handbook directly applies to:

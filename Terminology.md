@@ -97,6 +97,9 @@ Ex GPD.
 
 ## Media Channel
 
+
+A list of Channels & their usage per Team can be found here: @@@ 
+
 ## Share
 Any action that involves disseminating information.
 From publishing, posting online, forwarding 3rd party content, interacting with 3rd party content (likes, etc.), participating through Comments, 
@@ -118,6 +121,9 @@ There is a list of approved #Tags [here](https://TIOF.Click/Tags)
 ### Targeted::101
 ### Cast::Global
 ### Cast::Segment
+
+
+
 
 
 # Other

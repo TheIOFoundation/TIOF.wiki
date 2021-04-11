@@ -24,7 +24,7 @@ We likewise pledge to strive to achieve TIOF's [mission](https://github.com/TheI
 ## The Organization's Pledge
 As an international organization that heavily relies in the free exchange of ideas, we pledge that:
 
-* We will never discipline or fire members of staff, dismiss volunteers or any other member associated with TIOF on the basis of pressure from online activism or other shapes of public & private pressure and/or shaming. We respect and adhere to the principle of presumption of innocence and will always proceed with due diligence to investigate and resolve conflict under the framework provided by the Law.
+* We will never discipline or fire members of staff, dismiss volunteers or any other member associated with TIOF on the basis of pressure from online activism or other shapes of public & private pressure and/or shaming. We respect and adhere to both the principles of intent and of presumption of innocence and will always proceed with due diligence to investigate and resolve conflict under the framework provided by the Law.
 
 * We have no interest in our members' political opinions and how they choose to express themselves outside the workplace is by no means up to TIOF to judge or act upon.
 

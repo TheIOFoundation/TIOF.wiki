@@ -80,7 +80,7 @@ Once the investigation is complete, we will inform you of our decision. If we co
 
 
 ### Protection and support for those involved
-Staff who make complaints or who participate in good faith in any investigation must not suffer any form of retaliation or victimization as a result. Anyone found to have retaliated against or victimised someone in this way, or made accusations under this policy in bad faith, will be subject to disciplinary action under our Disciplinary Procedure.
+Staff who make complaints or who participate in good faith in any investigation must not suffer any form of retaliation or victimization as a result. Anyone found to have retaliated against or victimized someone in this way, or made accusations under this policy in bad faith, will be subject to disciplinary action under our Disciplinary Procedure.
 
 ### False accusations
 We take false accusations just as seriously as the alleged misconduct. Should the investigation conclude that the accusation was false, the matter will be dealt with under the [Disciplinary Procedures](http://TIOF.Click/ProcedureDisciplinary) as a case of possible misconduct or gross misconduct.

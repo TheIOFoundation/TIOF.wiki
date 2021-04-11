@@ -1,9 +1,45 @@
+<a id="top"></a>
+![logo](https://user-images.githubusercontent.com/9198668/103223358-02a5ae80-4961-11eb-9a78-c6ebc20d7691.png)
+***
+
+# PLEASE NOTE THAT THIS IS A WORK IN PROGRESS DOCUMENT
+---
+
+# Sickness Absence Policy
+
+## Definitions
+This document employs terms related to the [DCDR Advocacy](http://tiof.click/Advocacy) that can be found in the [TIOF terminology](http://tiof.click/Terminology).
+
+For a structure of The IO Foundation, please visit
+* The IO Foundation's [Organizational Chart](http://TIOF.Click/TIOFOrgChart)
+* The IO Foundation's [Organizational Nomenclature](http://TIOF.Click/OrgNomenclature)
+
+## About this Policy
+This Policy sets out the necessary arrangements for ensuring we meet our health and safety obligations to Members and anyone visiting our premises or affected by our advocacy that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team HR Coordinator.
+
+This Policy complements TIOF's [Code of Conduct](http://TIOF.Click/TIOFPolicyCoC)
+
+This Policy does not form part of any Engagement Document and we may amend it at any time.
+
+## Scope
+This document directly applies to:
+* All [TIOF Members] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#member)
+
+This document does not apply to:
+* All [TIOF Contributors] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors)
+
+The policies and procedures set out in this document apply to all TIOF Members unless otherwise indicated. They therefore apply to Directors, Advisers, Counselors, Staff, Volunteers and Interns; this is irrespective of their part-time, fixed-term or casual status. They equally apply to all [Contributors](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors) and will be used as part of the selection criteria when engaging with them.
+
+This document applies within all TIOF spaces, including (although not limited to) management activities, project contributions or events, and also applies when an individual is officially representing the broader community in public spaces. Examples of representing our community include (although not limited to) using an official e-mail address, posting via an official social media account or acting as an appointed representative at an event (online or offline).
+
+
+# Core Statement
+The IO Foundation values, above anything, the wellbeing of its Members. Health is a critical matter and we will always strive to ensure a healthy and safe environment for our Members and Contributors. Likewise, the organization expects its Members to actively participate in such commitment. The organization will not tolerate deliberate actions   make use of their absences in a judicious manner and will not tolerate abuses.
+
+# Health and Safety Officer
 
 
 
-About this policy
-This policy sets out our arrangements for ensuring we meet our health and safety obligations to staff and anyone visiting our premises or affected by our work.
-[insert name] has overall responsibility for health and safety and the operation of this policy.
 This policy does not form part of any employee's contract of employment and we may amend it at any time. We will continue to review this policy to ensure it is achieving its aims.
 All staff share responsibility for achieving safe working conditions. You must take care of your own health and safety and that of others, observe applicable safety rules and follow instructions for the safe use of equipment.
 You should report any health and safety concerns immediately to [insert name].

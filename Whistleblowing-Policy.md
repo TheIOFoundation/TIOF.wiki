@@ -17,8 +17,6 @@ For a structure of The IO Foundation, please visit
 ## About this Policy
 This Policy sets out the position maintained by TIOF in matters of Whistleblowing that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team HR Coordinator.
 
-We are committed to conducting our business 
-
 The IO Foundation is committed to conducting its advocacy and all of its business in an honest and ethical manner and we expect all Members to maintain high standards. Any suspected wrongdoing should be reported as soon as possible.
 
 This Policy complements TIOF's [Code of Conduct](http://TIOF.Click/TIOFPolicyCoC)

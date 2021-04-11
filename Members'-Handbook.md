@@ -33,35 +33,48 @@ This Handbook applies within all TIOF spaces, including (although not limited to
 ## About The IO Foundation
 @@@[Insert introduction e.g. details about the business]
 
-@@@Pledges?
-3.  ### We are an equal opportunities employer and do not discriminate on the grounds of gender, sexual orientation, marital or civil partner status, pregnancy or maternity, gender reassignment, race, colour, nationality, ethnic or national origin, religion or belief, disability or age.
+The IO Foundation and its members adhere to the following [Code of Conduct](http://TIOF.Click/TIOFPolicyCoC)
 
-4.  ## Responsibility for the Staff Handbook
+## Responsibility for the Members' Handbook
 
-[TIOF] Team Human Resources has overall responsibility for this Members Handbook and for ensuring that its policies and procedures comply with our legal obligations with the assistance of all the other 
+[TIOF] Team Human Resources has overall responsibility for this Handbook and for ensuring that its policies and procedures comply with TIOF's legal obligations. This is carried out by:
+- Guidance of the Board of Directors
+- Advisory provided by the Board of Advisers and the Board of Counselors of each project
+- Supervision of [TIOF] Team Management
+- Assistance by [TIOF] Team Legal
+- Application by all [TIOF XXX] Team Human Resources
 
-The Members Handbook is reviewed regularly to ensure that its provisions continue to meet our legal obligations and reflect best practices.
+The Members' Handbook is reviewed regularly to ensure that its provisions continue to meet our legal obligations and reflect best practices.
     
 All Members should ensure that they take the time to read and understand the content of this Handbook and act in accordance with its aims and objectives. Managers and Coordinators must ensure all Members understand the standards of behavior expected of them and to take action when behavior falls below those requirements.
 
 
-Personal data
+## Personal data
 Whenever we process personal data about you in connection with our policies, we will process it in accordance with our @@@Data Protection Policy. We will only process your personal data if we have a lawful basis for doing so. We will notify you of the purpose or purposes for which we use it. Please see the Privacy Notice for further information.
 
 
-Emergency contact details
-We retain details of your home address and the emergency contact telephone numbers of the person or persons you would like us to contact in the event of an emergency, for example if you have an accident. This information will be requested when you start work and you should advise us of any changes straight away. This information is held in confidence and will only be used when needed.
+## Emergency contact details
+We retain details of your home address and the emergency contact telephone numbers of the person or persons you would like us to contact in the event of an emergency, for example if you have an accident. This information will be requested when you become and active TIOF Member and you should advise us of any changes straight away. This information is held in confidence and will only be used when needed.
+
+This information is mandatory for:
+* Directors
+* Advisers
+* Staff
+* Interns
+
+This information is optional for:
+* Counselors
+* Volunteers
 
 @@@Define Emergencies
 
+## Changes and application
+This Members' Handbook enters in effect at the time of publication.
+
+We reserve the right to revise, modify, delete or add to any and all policies, procedures, work rules or benefits stated in this handbook or in any other document.
+
+Any written changes to this Handbook will be made available to all Members to make them aware of the new policies or procedures. No verbal statements or representations can in any way alter the provisions of the Members Handbook.
 
 
-Changes and application
-This Members Handbook contains the staff policies and practices of The IO Foundation in effect at the time of publication.
-
-We reserve the right to revise, modify, delete, or add to any and all policies, procedures, work rules, or benefits stated in this handbook or in any other document.
-
-Any written changes to this Handbook will be made available to all employees to make them aware of the new policies or procedures. No verbal statements or representations can in any way alter the provisions of the Members Handbook.
-    
 This handbook was last reviewed in @@@Should be date of last PR.
 

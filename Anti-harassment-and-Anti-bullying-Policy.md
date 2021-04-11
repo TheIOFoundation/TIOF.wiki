@@ -1,0 +1,74 @@
+<a id="top"></a>
+![logo](https://user-images.githubusercontent.com/9198668/103223358-02a5ae80-4961-11eb-9a78-c6ebc20d7691.png)
+***
+
+# PLEASE NOTE THAT THIS IS A WORK IN PROGRESS DOCUMENT
+---
+
+# Anti-harassment and Anti-bullying Policy
+
+## Definitions
+This document employs terms related to the [DCDR Advocacy](http://tiof.click/Advocacy) that can be found in the [TIOF terminology](http://tiof.click/Terminology).
+
+For a structure of The IO Foundation, please visit
+* The IO Foundation's [Organizational Chart](http://TIOF.Click/TIOFOrgChart)
+* The IO Foundation's [Organizational Nomenclature](http://TIOF.Click/OrgNomenclature)
+
+## About this Policy
+This Policy sets out the position maintained by TIOF in matters of Equality of Opportunities that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team HR Coordinator.
+
+This policy sets out our approach to equal opportunities and the avoidance of discrimination at work. It applies to all aspects of employment with us, including recruitment, pay and conditions, training, appraisals, promotion, conduct at work, disciplinary and grievance procedures, and termination of employment.
+
+This Policy complements TIOF's [Code of Conduct](http://TIOF.Click/TIOFPolicyCoC)
+
+This Policy does not form part of any Engagement Document and we may amend it at any time.
+
+@@@They do not form part of the terms of your contract with us, which are provided to you separately.
+
+## Scope
+This Handbook directly applies to:
+* All [TIOF Members] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#member)
+
+This Handbook indirectly applies to:
+* All [TIOF Contributors] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors)
+
+The policies and procedures set out in this Policy apply to all TIOF Members unless otherwise indicated. They therefore apply to Directors, Advisers, Counselors, Staff, Volunteers and Interns; this is irrespective of their part-time, fixed-term or casual status. They equally apply to all [Contributors](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors) and will be used as part of the selection criteria when engaging with them.
+
+This Policy applies within all TIOF spaces, including (although not limited to) management activities, project contributions or events, and also applies when an individual is officially representing the broader community in public spaces. Examples of representing our community include (although not limited to) using an official e-mail address, posting via an official social media account or acting as an appointed representative at an event (online or offline).
+
+
+
+
+
+About this policy
+The IO Foundation is committed to providing a working environment free from harassment and bullying and ensuring all staff are treated, and treat others, with dignity and respect.
+This policy covers harassment or bullying which occurs at work and out of the workplace, including at work-related events or social functions. It covers bullying and harassment by staff and also by third parties such as customers, suppliers or visitors to our premises.
+This policy does not form part of any employee's contract of employment and we may amend it at any time.
+What is harassment?
+Harassment is any unwanted physical, verbal or non-verbal conduct that has the purpose or effect of violating a person's dignity or creating an intimidating, hostile, degrading, humiliating or offensive environment for them. A single incident can amount to harassment.
+It also includes treating someone less favourably because they have submitted or refused to submit to such behaviour in the past.
+Unlawful harassment may involve conduct of a sexual nature (sexual harassment), or it may be related to age, disability, gender reassignment, marital or civil partner status, pregnancy or maternity, race, colour, nationality, ethnic or national origin, religion or belief, sex or sexual orientation. Harassment is unacceptable even if it does not fall within any of these categories.
+Harassment may include, for example:
+unwanted physical conduct or "horseplay", including assault, touching, pinching, pushing, grabbing and intentionally blocking normal movement or interfering with work;
+unwelcome sexual advances, suggestive behaviour, invitations or comments (which the harasser may perceive as harmless);
+offensive e-mails, text messages or social media content;
+mocking, mimicking or belittling a person's disability;
+verbal conduct such as epithets, derogatory jokes or comments or slurs;
+visual displays such as derogatory or sexually-oriented posters, photography, cartoons, drawings or gestures.
+A person may be harassed even if they were not the intended "target". For example, a person may be harassed by racist jokes about a different ethnic group if the jokes create an offensive environment.
+What is bullying?
+Bullying is offensive, intimidating, malicious or insulting behaviour involving the misuse of power that can make a person feel vulnerable, upset, humiliated, undermined or threatened. Power does not always mean being in a position of authority, but can include both personal strength and the power to coerce through fear or intimidation.
+Bullying can take the form of physical, verbal and non-verbal conduct. Bullying may include, by way of example:
+physical or psychological threats;
+overbearing and intimidating levels of supervision;
+inappropriate derogatory remarks about someone's performance;
+Legitimate, reasonable and constructive criticism of a worker's performance or behaviour, or reasonable instructions given to workers in the course of their employment, will not amount to bullying on their own.
+If you are being harassed or bullied
+If you are being harassed or bullied, consider whether you feel able to raise the problem informally with the person responsible. You should explain clearly to them that their behaviour is not welcome or makes you uncomfortable. If this is too difficult or embarrassing, you should report their behaviour as soon as possible, who can provide confidential advice and assistance in resolving the issue formally or informally.
+If informal steps are not appropriate, or have not been successful, you should raise the matter formally under our Grievance Procedure.
+We will investigate complaints in a timely and confidential manner. The investigation will be conducted by someone with appropriate experience and no prior involvement in the complaint, where possible. Details of the investigation and the names of the person making the complaint and the person accused must only be disclosed on a "need to know" basis. We will consider whether any steps are necessary to manage any ongoing relationship between you and the person accused during the investigation.
+Once the investigation is complete, we will inform you of our decision. If we consider you have been harassed or bullied by an employee the matter will be dealt with under the Disciplinary Procedure as a case of possible misconduct or gross misconduct. If the harasser or bully is a third party such as a customer or other visitor, we will consider what action would be appropriate to deal with the problem. Whether or not your complaint is upheld, we will consider how best to manage any ongoing working relationship between you and the person concerned.
+Protection and support for those involved
+Staff who make complaints or who participate in good faith in any investigation must not suffer any form of retaliation or victimisation as a result. Anyone found to have retaliated against or victimised someone in this way, or made accusations under this policy in bad faith, will be subject to disciplinary action under our Disciplinary Procedure.
+Record-keeping
+Information about a complaint by or about an employee may be placed on the employee's personnel file, along with a record of the outcome and of any notes or other documents compiled during the process. These will be processed in accordance with our Data Protection Policy.

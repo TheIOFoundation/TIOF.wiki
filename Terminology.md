@@ -48,12 +48,47 @@ Examples:
 * Mobile number
 * Physical address
 
-## Member
+## Members
 Any person officially involved in the implementation of projects under The IO Foundation.
 This includes from staff to volunteers.
 
+### Staff
 
-## Partner
+
+### volunteer
+
+
+### Director
+
+### Adviser
+
+### Counselor
+
+
+
+
+
+## Contributors
+
+### Individuals
+
+#### Event Participants
+
+
+#### Project Contributors
+
+
+### Organizations
+
+#### Partner
+
+
+#### Project "contractuals"
+Ex GPD.
+
+#### Media
+
+
 
 
 ## Media Channel

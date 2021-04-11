@@ -37,30 +37,47 @@ This document applies within all TIOF spaces, including (although not limited to
 The IO Foundation values, above anything, the wellbeing of its Members. Health is a critical matter and we will always strive to ensure a healthy and safe environment for our Members and Contributors. Likewise, the organization expects its Members to actively participate in such commitment. The organization will not tolerate deliberate actions   make use of their absences in a judicious manner and will not tolerate abuses.
 
 # Health and Safety Officer
+You should report any health and safety concerns immediately to the [TIOF] Team Human Resources Coordinator.
+
+# Health and Safety is a collective effort
+All Members share responsibility for achieving safe working conditions. You must take care of your own health and safety and that of others, observe applicable safety rules and follow instructions for the safe use of equipment.
+You must co-operate with Management on health and safety matters, including the investigation of any incident.
+
+Failure to comply with this policy may be treated as misconduct and dealt with under our [Disciplinary Procedure](http://TIOF.Click/ProcedureDisciplinary).
 
 
+# Information and consultation
+We will inform and consult the Health and Safety Officer or directly with all staff regarding health and safety matters.
 
-This policy does not form part of any employee's contract of employment and we may amend it at any time. We will continue to review this policy to ensure it is achieving its aims.
-All staff share responsibility for achieving safe working conditions. You must take care of your own health and safety and that of others, observe applicable safety rules and follow instructions for the safe use of equipment.
-You should report any health and safety concerns immediately to [insert name].
-You must co-operate with managers on health and safety matters, including the investigation of any incident.
-Failure to comply with this policy may be treated as misconduct and dealt with under our Disciplinary Procedure.
-Information and consultation
-We will inform and consult your elected workplace safety representatives or directly with all staff regarding health and safety matters.
-Training
-We will ensure that you are given adequate training and supervision to perform your work competently and safely.
-Staff will be given a health and safety induction and provided with appropriate safety training.
-Equipment
-You must use equipment in accordance with any instructions given to you. Any equipment fault or damage must immediately be reported to your line manager. Do not attempt to repair equipment unless trained to do so.
-Accidents and first aid
-Details of first aid facilities and the names of trained first aiders are displayed on the notice boards.
-All accidents and injuries at work, however minor, should be reported to [insert name] and recorded in the Accident Book which is kept in [insert location].
-Fire safety
-All staff should familiarise themselves with the fire safety instructions, which are displayed on notice boards and near fire exits in the workplace.
-If you hear a fire alarm, leave the building immediately by the nearest fire exit and go to the fire assembly point at [shown on the fire safety notices OR at [insert location]].
-Fire drills will be held at least every [12 OR [insert number]] months and must be taken seriously. We also carry out regular fire risk assessments and regular checks of fire extinguishers, fire alarms, escape routes and emergency lighting.
-Risk assessments and measures to control risk
+# Training
+We will ensure that you are given adequate training and supervision to perform your responsibilities competently and safely.
+Members will be given a Health and Safety Induction and provided with appropriate safety training.
+
+# Equipment
+You must use equipment in accordance with any instructions given to you. Any equipment fault or damage must immediately be reported to the Health and Safety Officer. Do not attempt to repair equipment unless trained to do so.
+
+# Accidents and first aid
+Details of first aid facilities and the names of trained first aiders are made available on our TIOF internal communication Channels.
+
+All accidents and injuries at work, however minor, should be reported to
+* the Health and Safety Officer or,
+* your corresponding Team Coordinator or,
+* your corresponding Team Human Resources Coordinator.
+
+All incidents are to be recorded in the Accident Book which is kept in [insert location] @@@DETERMINE.
+
+# Fire safety
+All Members should familiarize themselves with the fire safety instructions, which are displayed on notice boards and near fire exits in the workplace.
+If you hear a fire alarm, leave the building immediately by the nearest fire exit and go to the fire assembly point outside of the premises.
+
+Fire drills will be held at least every 12 months and must be taken seriously. We also carry out regular fire risk assessments and regular checks of fire extinguishers, fire alarms, escape routes and emergency lighting.
+
+# Risk assessments and measures to control risk
 We carry out general workplace risk assessments periodically. The purpose is to assess the risks to health and safety of employees, visitors and other third parties as a result of our activities, and to identify any measures that need to be taken to control those risks.
-Computers and display screen equipment
-If you use a computer screen or other display screen equipment (DSE) as a significant part of your work, you are entitled to a workstation assessment and regular eyesight tests by an optician at our expense.
-Further information on workstation assessments, eye tests and the use of DSE can be obtained from [insert name].
+
+# Computers and display screen equipment @@@REVIEW
+If you use a computer screen or other display screen equipment (DSE) as a significant part of your responsibilities, you are entitled to a workstation assessment and regular eyesight tests by an optician at our expense.
+
+Further information on workstation assessments, eye tests and the use of DSE can be obtained from
+* the Health and Safety Officer or,
+* your corresponding Team Human Resources Coordinator.

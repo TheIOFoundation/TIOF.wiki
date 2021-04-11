@@ -65,8 +65,12 @@ Promotional gifts of low value such as branded stationery may be given to or acc
 
 ## Record-keeping
 You must declare and keep a written record of all hospitality or gifts given or received. You must also submit all expenses claims relating to hospitality, gifts or payments to third parties in accordance with our [Financial Procedures](http://TIOF.Click/ProceduresFinancial) and record the reason for expenditure.
+
 All accounts, invoices, and other records relating to dealings with third parties including suppliers and customers should be prepared with strict accuracy and completeness. Accounts must not be kept "off-book" to facilitate or conceal improper payments.
-How to raise a concern
-If you are offered a bribe, or are asked to make one, or if you suspect that any bribery, corruption or other breach of this policy has occurred or may occur, you must report it in accordance with our Whistleblowing Policy as soon as possible.
-Conduct outside of Work
-We do not seek to interfere with the personal lives or conduct of our staff. However, some times of conduct outside of work can interfere with our legitimate business interests. You are expected to conduct your personal affairs in a manner that doesn't adversely affect the integrity, reputation or credibility of yourself of The IO Foundation. Illegal or immoral conduct outside of work by any member of staff that adversely affects our legitimate business interests, or the member of staff's ability to perform his or her job, will not be tolerated.
+
+## How to raise a concern
+If you are offered a bribe, or are asked to make one, or if you suspect that any bribery, corruption or other breach of this policy has occurred or may occur, you must report it in accordance with our [Whistleblowing Policy](http://TIOF.Click/PolicyWhisteblowing) as soon as possible.
+
+
+## Conduct outside of Work
+We do not seek to interfere with the personal lives or conduct of our Members. However, some times certain conducts outside of work can interfere with our legitimate advocacy and/or business interests. You are expected to conduct your personal affairs in a manner that doesn't adversely affect the integrity, reputation or credibility of yourself and/or The IO Foundation. Illegal or immoral conduct outside of work by any Member that adversely affects our legitimate advocacy and/or business interests, or other TIOF Member's ability to perform their responsibilities, will not be tolerated.

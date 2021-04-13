@@ -11,6 +11,14 @@ Working environment is: BASAAS
 
 
 
+
+Email & Responsibility
+DISCLAIMER
+The content of this message, which may contain personal or sensitive data, is confidential. If you have received it by mistake, please inform the sender by replying to the email and then permanently delete the message, including any attachments. It is forbidden to copy, forward or in any way reveal the content of this message to anyone. The integrity and security of this email cannot be guaranteed over the Internet and, therefore, the sender will not be held liable for any damage caused by the message.
+
+
+
+
 -->
 
 

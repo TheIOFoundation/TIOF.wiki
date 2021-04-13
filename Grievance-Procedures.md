@@ -60,7 +60,7 @@ We will write to you as soon as reasonably practicable after the last grievance 
 
 
 ## Appeals
-If the grievance has not been resolved to your satisfaction you may appeal in writing to your corresponding Team Human Resources Coordinator, stating your full grounds of appeal, within one week of the date on which the decision was sent or given to you.
+If the grievance has not been resolved to your satisfaction you may appeal in writing to [TIOF] Team Human Resources Coordinator, stating your full grounds of appeal, within one week of the date on which the decision was sent or given to you.
 
 We will hold an appeal meeting, normally within two weeks of receiving the appeal. This will be dealt with impartially by someone who has not previously been involved in the case.
 

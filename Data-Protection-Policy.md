@@ -6,7 +6,7 @@
 ---
 
 
-# WAWRNING: OC comment: A copy of this policy should be extracted and provided to your volunteers to sign.
+# WARNING: OC comment: A copy of this policy should be extracted and provided to your volunteers to sign.
 
 
 # Data Protection Policy

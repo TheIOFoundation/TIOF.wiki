@@ -5,6 +5,32 @@
 This document describes the Media Policy of The IO Foundation.
 
 
+<!--
+From Len's doc:
+
+[COVER PAGE]
+
+INTRODUCTION
+NAME
+BRANDING 
+LOGO
+STYLE
+MEASURE
+LOGO PLACEMENT
+COLORS AND PATTERNS
+FONTS
+STYLE BOOK
+MEDIA
+RESTRICTIONS
+CONTACT
+
+
+
+-->
+
+
+
+
 # General approach
 
 ## Usage

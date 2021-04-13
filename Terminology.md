@@ -18,6 +18,10 @@ The advocacy bringing forward the observance of the Human Rights that are confer
 ## Physical Harmful Outcome (PHO)
 
 ## Human Rights (HR)
+Human Rights:
+Always use “Human Rights” and not “human rights”.
+
+
 
 
 ## Data-Centric Digital Rights (DCDR) advocacy
@@ -34,6 +38,11 @@ The resulting damaging outcome, be it over the Representational Entity or its So
 
 ## Digital Right (DR)
 An algorithmic action that proactively prevents the occurrence of a Digital Harm on a given data point.
+
+
+Digital Rights:
+Always use “Digital Rights” and not “digital rights”.
+
 
 ## Harm
 Any harm applied, be it Physical (PH) or Digital (DH).

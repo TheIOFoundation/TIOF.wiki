@@ -5,6 +5,15 @@
 # PLEASE NOTE THAT THIS IS A WORK IN PROGRESS DOCUMENT
 ---
 
+<!--
+
+Working environment is: BASAAS
+
+
+
+-->
+
+
 # IT and Communications Systems Policy
 
 ## Definitions

@@ -5,6 +5,16 @@
 # PLEASE NOTE THAT THIS IS A WORK IN PROGRESS DOCUMENT
 ---
 
+
+<!--
+
+
+Should we have some considerations on the fact that the organization is likely to function in a remote set up?
+
+
+-->
+
+
 # Health and Safety Policy
 
 ## Definitions

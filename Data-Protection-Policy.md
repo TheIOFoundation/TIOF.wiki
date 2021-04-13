@@ -5,6 +5,10 @@
 # PLEASE NOTE THAT THIS IS A WORK IN PROGRESS DOCUMENT
 ---
 
+
+# WAWRNING: OC comment: A copy of this policy should be extracted and provided to your volunteers to sign.
+
+
 # Data Protection Policy
 
 ## Definitions

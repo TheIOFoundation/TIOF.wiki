@@ -59,6 +59,21 @@ This document applies within all TIOF spaces, including (although not limited to
 ## MFA/2FA @@@REVIEW
 
 
+# Organization infrastructure and services
+
+
+## Requirements
+This is the current list of requirements for any service or platform adopted by The IO Foundation.
+
+
+Mandatory
+- [] GDPR Compliant
+
+Desirable
+- [] Open Source
+
+
+
 # Equipment security and passwords
 You are responsible for the security of the equipment allocated to or used by you, and you must not allow it to be used by anyone other than in accordance with this Policy. You should use [Digital Credentials](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#digital-credentials) on all IT equipment, particularly items that you take out of the office. You should keep your  [Digital Credentials](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#digital-credentials) confidential and update them regularly. @@@POLICY
 

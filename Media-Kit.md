@@ -42,18 +42,22 @@ The following forms are authorized when referring to The IO Foundation:
 ## Mission & Vision
 The following are the official formulations of The IO Foundation's Mission & Vision:
 
-> Mission: To promote, protect and provide solutions for Digital Rights.
+> **Mission:** To promote, protect and provide solutions for Digital Rights.
 
-> Vision: A world where Human Rights and Digital Rights are one and the same.
+> **Vision:** A world where Human Rights and Digital Rights are one and the same.
 
 <a href="#top">Back to top</a>
 
 ## Values
 The IO Foundation delivers its mission through the observance of the following values:
 
-> **Community**: Because upholding Human and Digital Rights is a global endeavor that requires the active participation of everyone.
-> **Accountability:** 
-> **Impact:** Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
+> **Community:** Digital Rights is a global endeavor that requires the active participation of everyone, from policy makers to users, businesses and the people who will architect and build digital societies.
+
+> **Accountability:** We recognize the critical importance of operating under procedures and methodologies that are transparent in order to generate the necessary trust in our DCDR principles and the advocacy at large.
+
+> **Impact:** Our programs and projects are designed and implemented only to serve the broader advocacy and to help, step by step, generate practical outcomes that make technology better and safer transparently for digital citizens.
+
+
 
 <a href="#top">Back to top</a>
 

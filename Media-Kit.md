@@ -64,6 +64,10 @@ The IO Foundation's advocacy is labelled as Data-Centric Digital Rights. The fol
 * Data-Centric Digital Rights
 * DCDR
 
+Data-Centric Digital Rights advocates to establish the necessary technical standards to transparently implement Digital Rights and enable technologists to create better and safer digital societies by embracing their role as Rights defenders.
+
+The IO Foundation focuses its efforts towards programmers and in the proclamation of a Universal Declaration of Digital Rights.
+
 <a href="#top">Back to top</a>
 
 ### Iconography

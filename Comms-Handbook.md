@@ -5,6 +5,27 @@
 
 
 
+Abstract
+
+A note on localization
+Each document may have been translated into different languages.
+Check the Language Marker in the file name.
+Structure
+
+This is the general document, which establishes the global guidelines of Comms in the whole organization.
+
+Project-Specific SOP
+Each Project has its own guidelines/SOP that are to be followed on top of the Global Guidelines and establish particular parameters that only apply to that Project.
+
+Adding new presence platforms
+Update the corresponding document (section “List of platforms”)
+
+
+
+
+
+# Tone & Voice
+
 
 
 

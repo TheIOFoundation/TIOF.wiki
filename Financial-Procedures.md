@@ -1,5 +1,7 @@
 
 
+To add: Cryptocurrencies
+
 
 FROM LEN TEMPLATE:
 

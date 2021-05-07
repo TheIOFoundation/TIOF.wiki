@@ -227,6 +227,14 @@ Members are to understand, and agree, that their sharing is to be considered sol
 ## Relaying of 3rd party content
 TIOF will review carefully the information it shares from 3rd party sources. Only 3rd party content approved by the Team Comms Coordinator may be relayed by TIOF.
 
+## Criteria to be followed when deciding to repost/forward 3rd party content
+In order to repost/forward 3rd party content, the following criteria must all be met:
+
+- Does the content relate to the project's objectives or area of advocacy?
+- Does the content comply with TIOF's CoC?
+
+
+Should any of these criteria be doubtful, please reach out to your Team Comms Coordinator for final approval.
 
 # List of approved channels
 The following are the list of approved media [channels](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#channel).

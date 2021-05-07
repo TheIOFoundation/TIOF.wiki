@@ -14,7 +14,7 @@ For a structure of The IO Foundation, please visit
 * The IO Foundation's [Organizational Chart](http://TIOF.Click/TIOFOrgChart)
 * The IO Foundation's [Organizational Nomenclature](http://TIOF.Click/OrgNomenclature)
 
-## About this Policy
+## About this document
 This Policy sets out the position maintained by TIOF in matters of Equality of Opportunities that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team HR Coordinator.
 
 This policy sets out our approach to equal opportunities and the avoidance of discrimination at work. It applies to all aspects of employment with us, including recruitment, pay and conditions, training, appraisals, promotion, conduct at work, disciplinary and grievance procedures, and termination of employment.

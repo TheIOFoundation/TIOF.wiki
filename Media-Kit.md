@@ -29,6 +29,8 @@
 ## Definitions
 This document employs terms related to the [DCDR Advocacy](http://tiof.click/Advocacy) that can be found in the [TIOF terminology](http://tiof.click/Terminology).
 
+<a href="#top">Back to top</a>
+
 ## About this document
 This document defines all the necessary elements that conform The IO Foundation's Project Identity (Branding Guidelines) and their usage rules on Media Channels, by either TIOF members or external parties. It is a reference document to which all TIOF productions, either for internal or external use, must refer and adhere. You should familiarize yourself with this it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to the corresponding project's Team Comms.
 
@@ -49,6 +51,7 @@ The policies and procedures set out in this document apply to all TIOF Members u
 
 This document applies within all TIOF spaces, including (although not limited to) management activities, project contributions or events, and also applies when an individual is officially representing the broader community in public spaces. Examples of representing our community include (although not limited to) using an official e-mail address, posting via an official social media account or acting as an appointed representative at an event (online or offline).
 
+<a href="#top">Back to top</a>
 
 # Concepts
 
@@ -79,8 +82,6 @@ The IO Foundation delivers its mission through the observance of the following v
 
 > **Impact:** Our programs and projects are designed and implemented only to serve the broader advocacy and to help, step by step, generate practical outcomes that make technology better and safer transparently for digital citizens.
 
-
-
 <a href="#top">Back to top</a>
 
 ## The advocacy
@@ -105,13 +106,23 @@ While there is currently no agreed-upon iconography for the Data-Centric Digital
 ## TIOF's Principles
 The following are the official formulations of 3 Principles that The IO Foundation puts forward to guide technologist in their role as NextGen Rights defenders.
 
-> I Am My Data: 
+> I Am My Data: _Treat their data as you'd want to be treated._
+<img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PI%20T%20XXX%20v1.0.png" width ="75x" />
 
-> End Remedy: 
+<br/><br/>
 
-> Rights By Design: 
+> End Remedy: _Adopt designs that minimize grievances._
+<img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PII%20T%20XXX%20v1.0.png" width ="75x" />
 
-**[WIP]**
+<br/><br/>
+
+> Rights By Design: _No policy uncoded behind._
+<img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PIII%20T%20XXX%20v1.0.png" width ="75x" />
+
+
+<br/><br/>
+
+For more information on the DCDR Principles please visit the [DCDR Principles page](https://TIOF.Click/DCDRPrinciples).
 
 <a href="#top">Back to top</a>
 
@@ -223,9 +234,16 @@ To generate any new QR Codes, please refer to the [QR Codes Reference](https://g
 ## Tags
 The following are the official #Tags used by The IO Foundation in all of its Media Channels (as well as internally):
 
-#TIOF #TheIOFoundation #DCDR #DigitalHarms #DigitalRights #IamMyData #EndRemedy #RightsByDesign
+* #TIOF
+* #TheIOFoundation
+* #DCDR
+* #DigitalHarms 
+* #DigitalRights
+* #IamMyData
+* #EndRemedy
+* #RightsByDesign
 
-Note: Each TIOF project has its own set of #Tags. Please refer to the corresponding project's Media Kit for their #Tags list.
+Note: Each TIOF project has its own set of #Tags. Please refer to the corresponding [project's Media Kit](#tiof-projects) for their #Tags list.
 
 <a href="#top">Back to top</a>
 
@@ -284,7 +302,7 @@ Note: Only email received from these domains are to be considered originated by 
 | **Usage** | Official communications from TIOF members both internally and externally | 
 
 
-The following are the official public email addresses that The IO Foundation:
+The following are the official public email domains used by The IO Foundation:
 
 |  **Email**  | [Contact@TheIOFoundation.org](mailto://Contact@TheIOFoundation.org) | [Media@TheIOFoundation.org](mailto://Media@TheIOFoundation.org) | 
 |----------------|-------------------------------|-------------------------------|

@@ -41,7 +41,7 @@ Examples of behavior that contributes to a positive environment for our communit
 * Acting rationally
 * Demonstrating empathy and kindness towards other people
 * Being respectful of differing opinions, viewpoints and experiences
-* Giving and gracefully accepting _constructive _feedback
+* Giving and gracefully accepting _constructive_ feedback
 * Accepting responsibility and apologizing to those affected by our mistakes and learning from the experience
 * Refusing to weaponize others' mistakes 
 * Focusing on what is best, not just for us as individuals but for the overall community and project

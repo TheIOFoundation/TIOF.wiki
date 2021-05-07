@@ -4,7 +4,10 @@
 ## Please note that this page is a Work in Progress. Sections that are being completed are marked with **[WIP]**. 
 
 # Table of Contents
-1. [About](#about)
+1. [Introduction](#introduction)
+   - [Definitions](#definitions)
+   - [About this document](#about-this-document)
+   - [Scope](#scope)
 2. [Concepts](#concepts)
    - [Name](#name)
    - [Mission & Vision](#mission--vision)
@@ -21,6 +24,7 @@
 4. [Official Channels](#official-channels)
 5. [TIOF Projects](#tiof-projects)
 
+# Introduction
 
 ## Definitions
 This document employs terms related to the [DCDR Advocacy](http://tiof.click/Advocacy) that can be found in the [TIOF terminology](http://tiof.click/Terminology).

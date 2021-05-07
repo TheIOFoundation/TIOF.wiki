@@ -124,8 +124,8 @@ the community.
 
 ## Attributions
 
-This Code of Conduct is adapted from the [Contributor Covenant][https://www.contributor-covenant.org/],
-version 2.0, available at [https://www.contributor-covenant.org/version/2/0/code_of_conduct.html][https://www.contributor-covenant.org/version/2/0/code_of_conduct.html].
+This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/),
+version 2.0, available at [https://www.contributor-covenant.org/version/2/0/code_of_conduct.html](https://www.contributor-covenant.org/version/2/0/code_of_conduct.html).
 
 Other sources of inspiration are:
 Suggested pledge for business owners by Andrew Doyle

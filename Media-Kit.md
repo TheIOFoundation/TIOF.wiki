@@ -1,7 +1,6 @@
 <a id="top"></a>
 ![logo](https://user-images.githubusercontent.com/9198668/103214045-6c668e00-494a-11eb-94bb-4246857b8380.png)
 ***
-## Please note that this page is a Work in Progress. Sections that are being completed are marked with **[WIP]**. 
 
 # Table of Contents
 1. [Introduction](#introduction)
@@ -123,11 +122,6 @@ The following are the official formulations of 3 Principles that The IO Foundati
 <br/><br/>
 
 For more information on the DCDR Principles please visit the [DCDR Principles page](https://TIOF.Click/DCDRPrinciples).
-
-<a href="#top">Back to top</a>
-
-### Iconography
-**[WIP]**
 
 <a href="#top">Back to top</a>
 

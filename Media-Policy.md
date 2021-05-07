@@ -65,6 +65,14 @@ You may be required to remove any social media content that we consider to const
 
 # General approach
 
+## Scope
+This Code of Conduct applies to:
+* All [TIOF Members] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#member)
+
+This Code of Conduct applies within all TIOF spaces, including (although not limited to) management activities, project contributions or events, and also applies when an individual is officially representing the broader community in public spaces.
+Examples of representing our community include (although not limited to) using an official e-mail address,
+posting via an official social media account or acting as an appointed representative at an event (online or offline).
+
 ## Usage
 TIOF employs any outreach channel only to update its beneficiaries, partners and Members about the following:
 * The progress of its advocacy

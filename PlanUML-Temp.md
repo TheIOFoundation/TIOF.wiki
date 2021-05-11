@@ -7,7 +7,7 @@
 !include osaPuml/Server/all.puml
 !include osaPuml/Site/all.puml
 
-' Devices
+' Infrastructure Funnels
 together {
 osa_desktop(GSuite, "GSuite", "SAAS", "Google")
 osa_desktop(GSuiteAdmin, "GSuite Admin", "SAAS", "Google")
@@ -116,43 +116,66 @@ osa_desktop(Hosted, "", "Hosted", "")
 osa_desktop(GlobalDataEntry, "Global Data Entry", "SAAS", "Google")
 osa_desktop(PlanUMLLibrary, "PlanUML Library", "SAAS", "GitHub(?)")
 
+
+}
+
+'GH as project core
+together {
+osa_desktop(OPERATIONS, "", "OPERATIONS", "OPERATIONS")
+osa_desktop(REPOSITORY, "", "Repository", "1 Source of Truth")
+osa_desktop(EDITORS, "", "EDITORS", "EDITORS")
+osa_desktop(VIEWERS, "", "VIEWERS", "VIEWERS")
+
 }
 
 
-GSuiteAdmin --> GSuite: TIOF Members manual management
+'Leads Lifecycle
+together {
+osa_desktop(LeadsFunnels, "", "Funnels", "Several")
+osa_desktop(LeadsNotReady, "", "Salesforce", "Salesforce")
+osa_desktop(LeadsCleanUp, "", "Salesforce", "Salesforce")
+osa_desktop(LeadsReady, "", "Salesforce", "Salesforce")
+osa_desktop(LeadsUse, "", "APPS", "Several")
 
+
+}
+
+' Infrastructure Funnels
+GSuiteAdmin --> GSuite: TIOF Members manual management
 GSuite --> Salesforce: TIOF Members sync
 Salesforce --> GSuite: TIOF Members sync
 Salesforce --> Airmeet: TIOF Members, Audience, OSS Projects, Organizations sync
 Salesforce --> PlanUMLLibrary: Update TIOF's PlanUML library
-
-
 GSuite --> Slack: TIOF Members sync
 GSuite --> Github: TIOF Members sync
 GSuite --> Basaas: TIOF Members sync
 GSuite --> hotjar: TIOF Members sync
-
 GSuite --> GoogleCalendar: TIOF Calendar assigment
-
 GoogleDrive --> Github: Sync Files
 Github --> GoogleDrive: Sync Files
-
 Encharge.io --> Salesforce: Contacts & Segments sync
 Salesforce --> Encharge.io: Contacts & Segments sync
-
 Qpage --> Salesforce: TIOF Members sync
-
 QpageOrg--> Qpage : EoI Submission
-
-
-
 GlobalDataEntry --> Salesforce: Leads sync
-
-
 DomainNameProvider1 --> Cloudflare: Transfer NS Servers + Config
 DomainNameProvider2 --> Cloudflare: Transfer NS Servers + Config
-
 WebHosting--> Wordpress: Hosting
+
+
+'GH as project core
+OPERATIONS --> REPOSITORY: Tasks sync
+REPOSITORY--> OPERATIONS : Tasks sync
+EDITORS --> REPOSITORY: Edit Repository data
+REPOSITORY--> VIEWERS: View Repository information
+
+' Leads Lifecycle
+LeadsFunnels --> LeadsNotReady: Sync Leads In
+LeadsNotReady --> LeadsCleanUp: Clean up Leads
+LeadsCleanUp --> LeadsReady: Set Leads as Ready
+LeadsUse --> LeadsUse: Sync Leads Out
+
+
 
 
 

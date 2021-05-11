@@ -115,6 +115,12 @@ osa_desktop(Fleeq, "Fleeq", "SAAS", "Fleeq")
 osa_desktop(Invideo, "Invideo", "SAAS", "Invideo")
 
 
+
+osa_desktop(Stoplight.io, "Stoplight.io", "SAAS", "Stoplight.io(?)")
+osa_desktop(StackEdit, "StackEdit", "SAAS", "StackEdit(?)")
+osa_desktop(HackMD.io, "HackMD.io", "SAAS", "HackMD.io(?)")
+
+
 osa_desktop(SonarCloud, "Sonar Cloud", "SAAS", "Sonar Cloud (?)")
 
 ' Channels
@@ -190,4 +196,3 @@ WebHosting--> Wordpress: Hosting
 
 footer %filename() rendered with PlantUML version %version()\nThe Hitchhiker’s Guide to PlantUML
 @enduml
-

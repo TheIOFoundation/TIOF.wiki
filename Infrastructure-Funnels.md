@@ -7,6 +7,8 @@
 
 ## 20 Google Calendar >> Slack
 - When a meeting is rescheduled send notification to corresponding Slack Team channel or to involved users.
+Issues: #
+Status: Manual / Automatic
 
 
 ## 30 MEC >> Google Calendar
@@ -41,6 +43,10 @@
 
 ## 70.2 QPage >> Salesforce
 - Consolidate candidates to Salesforce
+
+
+## 80 Calendar.com >> Google Calendar
+- When slot is booked, ensure settings are as per SOP (Name, Meeting link, Time zone)
 
 
 

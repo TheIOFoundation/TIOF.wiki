@@ -21,6 +21,16 @@ Status: Manual / Automatic
 - Update Crowdfunding channels
 - Update Community channels
 
+## 40.2 Gitghub >> Github
+- Action: Convert folder-based wiki pages to Repo Wiki
+https://github.com/marketplace?query=wiki
+
+- Action: Convert PlanUML diagrams
+https://github.com/marketplace/actions/render-plantuml-to-wiki
+https://github.com/marketplace/actions/generate-plantuml
+
+- Action: Auto generate Quickbar based on settings file
+
 
 
 ## 50 LinkedIn >> Salesforce

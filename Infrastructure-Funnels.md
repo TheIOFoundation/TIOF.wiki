@@ -31,6 +31,7 @@ https://github.com/marketplace/actions/generate-plantuml
 
 - Action: Auto generate Quickbar based on settings file
 
+- Action: Auto generate Wiki Table of Contents
 
 
 ## 50 LinkedIn >> Salesforce
@@ -41,10 +42,21 @@ https://github.com/marketplace/actions/generate-plantuml
 
 ## 51 Global Data Entry >> Salesforce
 
+
+
 ## 52 Encharge.io >> Salesforce
+- Sync Contacts
 
 
 ## 60 Salesforce >> Encharge.io
+- Sync Contacts
+- Sync Segments
+
+
+## 60.1 Salesforce >> Salesforce
+- For every Account generate a Linked Contact
+  * Duplicate all basic information (Name, Channels, Address, etc.) to Linked Contact
+  * Make Linked Contact as Primary Contact for the Account
 
 
 ## 70.1 QPage >> Github
@@ -59,5 +71,19 @@ https://github.com/marketplace/actions/generate-plantuml
 - When slot is booked, ensure settings are as per SOP (Name, Meeting link, Time zone)
 
 
+## 90 ??? >> APITemplate.io
+- Generate banners for TechUp
+  * General Monthly event
+  * Speakers banners
+  * Orgs banners
+  * OSS banners
+
+## 90.1 Salesforce >> APITemplate.io >> Google Drive
+- Generate Profile Pictures
+
+# 1000 Legal
+- When address changes
+  * Notify Accounts + Contacts
+  * Update Channels
 
 

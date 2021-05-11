@@ -127,8 +127,15 @@ osa_desktop(Invideo, "Invideo", "SAAS", "Invideo")
 
 
 osa_desktop(Stoplight.io, "Stoplight.io", "SAAS", "Stoplight.io(?)")
+osa_desktop(Postman, "Postman", "SAAS", "Postman(?)")
+osa_desktop(BrowserStack, "BrowserStack", "SAAS", "BrowserStack(?)")
+
 osa_desktop(StackEdit, "StackEdit", "SAAS", "StackEdit(?)")
+osa_desktop(GitBook, "GitBook", "SAAS", "GitBook(?)")
 osa_desktop(HackMD.io, "HackMD.io", "SAAS", "HackMD.io(?)")
+
+osa_desktop(Matomo, "Matomo", "SAAS", "Matomo(?)")
+
 
 
 osa_desktop(SonarCloud, "Sonar Cloud", "SAAS", "Sonar Cloud (?)")
@@ -141,9 +148,20 @@ osa_desktop(Facebook, "Facebook", "SAAS", "Facebook")
 osa_desktop(Instagram, "Instagram", "SAAS", "Facebook")
 osa_desktop(Start.me, "Start.me", "SAAS", "Start.me")
 osa_desktop(RSS, "RSS", "SAAS", "Wordpres(?)")
+osa_desktop(Eventbrite, "Eventbrite", "SAAS", "Eventbrite")
+osa_desktop(Meetup, "Meetup", "SAAS", "Meetup")
+osa_desktop(Gitcoin, "Gitcoin", "SAAS", "Gitcoin")
 
 
+osa_desktop(DonorBox, "DonorBox", "SAAS", "DonorBox")
+osa_desktop(BuyMeACoffee, "Buy Me A Coffee", "SAAS", "BuyMeACoffee(?)")
 
+' Finance
+osa_desktop(Stripe, "Stripe", "SAAS", "Stripe")
+osa_desktop(Wise, "Wise", "SAAS", "Wise")
+osa_desktop(UOB, "UOB", "SAAS", "UOB")
+osa_desktop(Coinbase, "Coinbase", "SAAS", "Coinbase")
+osa_desktop(GithubSponsors, "Github Sponsors", "SAAS", "Microsoft")
 
   
 osa_desktop(hotjar, "hotjar", "SAAS", "hotjar")
@@ -162,6 +180,7 @@ osa_desktop(Hosted, "", "Hosted", "")
   
 
 osa_desktop(GlobalDataEntry, "Global Data Entry", "SAAS", "Google")
+osa_desktop(PlanUMLLibrary, "PlanUML Library", "SAAS", "GitHub(?)")
 
 }
 
@@ -171,6 +190,7 @@ GSuiteAdmin --> GSuite: TIOF Members manual management
 GSuite --> Salesforce: TIOF Members sync
 Salesforce --> GSuite: TIOF Members sync
 Salesforce --> Airmeet: TIOF Members, Audience, OSS Projects, Organizations sync
+Salesforce --> PlanUMLLibrary: Update TIOF's PlanUML library
 
 
 GSuite --> Slack: TIOF Members sync

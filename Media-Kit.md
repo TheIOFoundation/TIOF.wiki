@@ -3,6 +3,10 @@
 ***
 
 # Table of Contents
+<details>
+  <summary>Expand / Collapse </summary>
+
+&nbsp; 
 1. [Introduction](#introduction)
    - [Definitions](#definitions)
    - [About this document](#about-this-document)
@@ -22,6 +26,11 @@
    - [#Tags](#tags)
 4. [Official Channels](#official-channels)
 5. [TIOF Projects](#tiof-projects)
+
+
+</details>
+
+
 
 # Introduction
 

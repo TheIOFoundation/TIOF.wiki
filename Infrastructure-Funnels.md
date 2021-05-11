@@ -115,12 +115,26 @@ osa_desktop(Fleeq, "Fleeq", "SAAS", "Fleeq")
 osa_desktop(Invideo, "Invideo", "SAAS", "Invideo")
 
 
+osa_desktop(SonarCloud, "Sonar Cloud", "SAAS", "Sonar Cloud (?)")
+
+' Channels
+osa_desktop(LinkedIn, "LinkedIn", "SAAS", "Microsoft")
+osa_desktop(Twitter, "Twitter", "SAAS", "Twitter")
+osa_desktop(Telegram, "Telegram", "SAAS", "Telegram")
+osa_desktop(Facebook, "Facebook", "SAAS", "Facebook")
+osa_desktop(Instagram, "Instagram", "SAAS", "Facebook")
+osa_desktop(Start.me, "Start.me", "SAAS", "Start.me")
+osa_desktop(RSS, "RSS", "SAAS", "Wordpres(?)")
+
+
 
 
   
 osa_desktop(hotjar, "hotjar", "SAAS", "hotjar")
 
 osa_desktop(Cloudflare, "Cloudflare", "SAAS", "Cloudflare")
+osa_desktop(Azure, "Azure", "SAAS", "Microsoft")
+osa_desktop(AWS, "AWS", "SAAS", "Amazon")
 osa_desktop(WebHosting, "Web Hosting", "SAAS", "Kualo")
 
 osa_desktop(DomainNameProvider1, "Domain Name Provider", "SAAS", "Namecheap")
@@ -176,6 +190,4 @@ WebHosting--> Wordpress: Hosting
 
 footer %filename() rendered with PlantUML version %version()\nThe Hitchhiker’s Guide to PlantUML
 @enduml
-
-
 

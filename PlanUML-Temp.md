@@ -60,6 +60,7 @@ osa_desktop(GitBook, "GitBook", "SAAS", "GitBook(?)")
 osa_desktop(HackMD.io, "HackMD.io", "SAAS", "HackMD.io(?)")
 osa_desktop(Matomo, "Matomo", "SAAS", "Matomo(?)")
 osa_desktop(SonarCloud, "Sonar Cloud", "SAAS", "Sonar Cloud (?)")
+osa_desktop(APITemplate.io, "APITemplate.io", "SAAS", "APITemplate.io (?)")
 
 ' Channels
 osa_desktop(LinkedIn, "LinkedIn", "SAAS", "Microsoft")
@@ -110,6 +111,7 @@ GSuite --> Github: TIOF Members sync
 GSuite --> Basaas: TIOF Members sync
 GSuite --> hotjar: TIOF Members sync
 GSuite --> GoogleCalendar: TIOF Calendar assigment
+GSuite --> Azure: TIOF Members sync
 GoogleDrive --> Github: Sync Files
 Github --> GoogleDrive: Sync Files
 Encharge.io --> Salesforce: Contacts & Segments sync

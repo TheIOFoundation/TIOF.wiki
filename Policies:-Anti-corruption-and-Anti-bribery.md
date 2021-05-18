@@ -35,7 +35,7 @@ Any Member who breaches this Policy will face disciplinary action, which could r
 
 This document complements TIOF's [Code of Conduct](http://TIOF.Click/TIOFPolicyCoC)
 
-This document does not form part of any Engagement Document and we may amend it at any time.
+This document does not form part of any [Engagement Document](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#engagement-document) and we may amend it at any time.
 
 <a href="#top">Back to top</a>
 

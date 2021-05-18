@@ -11,7 +11,7 @@
    - [About this document](#about-this-document)
    - [Scope](#scope)
 2. [Policy details](#policy-details)
-   - [Equal opportunities statement?](#Equal-opportunities-statement)
+   - [Equal opportunities statement](#Equal-opportunities-statement)
    - [Discrimination](#Discrimination)
    - [Recruitment and selection](#Recruitment-and-selection)
    - [Disabilities](#Disabilities)

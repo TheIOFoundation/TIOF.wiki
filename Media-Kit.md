@@ -25,15 +25,16 @@
    - [QR Codes](#qr-codes)
    - [#Tags](#tags)
 4. [Official Channels](#official-channels)
-   - [#Official Website](#Official-Website)
-   - [#Summary of links](#Summary-of-links)
-   - [#URL Shorteners](#URL-Shorteners)
-   - [#Email](#Email)
-   - [#Project Repositories](#Project-Repositories)
-   - [#Social Media](#Social-Media)
-   - [#Events](#Events)
-   - [#Donations & Crowdfunding](#Donations--Crowdfunding)
-   - [#Human Resources](#Human-Resources)
+   - [Official Website](#Official-Website)
+   - [Summary of links](#Summary-of-links)
+   - [URL Shorteners](#URL-Shorteners)
+   - [Email](#Email)
+   - [Internal Communications](#Internal-Communications)
+   - [Project Repositories](#Project-Repositories)
+   - [Social Media](#Social-Media)
+   - [Events](#Events)
+   - [Donations & Crowdfunding](#Donations--Crowdfunding)
+   - [Human Resources](#Human-Resources)
 
 5. [TIOF Projects](#tiof-projects)
 
@@ -321,6 +322,13 @@ The following are the official public email domains used by The IO Foundation:
 |----------------|-------------------------------|-------------------------------|
 | **Status**  | Active | Active |
 | **Usage** | Official communications and inquiries | Media related communications and inquiries | 
+
+<a href="#top">Back to top</a>
+
+## Internal Communications
+WIP
+- Email
+- Slack
 
 <a href="#top">Back to top</a>
 

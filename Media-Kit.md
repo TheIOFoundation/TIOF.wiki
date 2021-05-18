@@ -25,6 +25,16 @@
    - [QR Codes](#qr-codes)
    - [#Tags](#tags)
 4. [Official Channels](#official-channels)
+   - [#Official Website](#Official-Website)
+   - [#Summary of links](#Summary-of-links)
+   - [#URL Shorteners](#URL-Shorteners)
+   - [#Email](#Email)
+   - [#Project Repositories](#Project-Repositories)
+   - [#Social Media](#Social-Media)
+   - [#Events](#Events)
+   - [#Donations & Crowdfunding](#Donations--Crowdfunding)
+   - [#Human Resources](#Human-Resources)
+
 5. [TIOF Projects](#tiof-projects)
 
 

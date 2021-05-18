@@ -61,6 +61,8 @@ This document applies within all TIOF spaces, including (although not limited to
 ## Anti corruption and Anti bribery statement
 The IO Foundation is committed to conducting its advocacy and all of its business in an honest and ethical manner. We take a zero-tolerance approach to bribery and corruption and are committed to acting professionally, fairly, with integrity and under the observance of the law in all our operations, business dealings and relationships.
 
+<a href="#top">Back to top</a>
+
 ## What is bribery?
 "Bribe" means a financial or other inducement or reward for action which is illegal, unethical, a breach of trust or improper in any way. Bribes can take the form of (although not limited to) money, gifts, loans, fees, hospitality, services, discounts, the award of a contract or any other advantage or benefit.
 

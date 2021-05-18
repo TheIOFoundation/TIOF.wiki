@@ -31,7 +31,7 @@ For a structure of The IO Foundation, please visit
 <a href="#top">Back to top</a>
 
 ## About this document
-This document sets out the position maintained by TIOF in matters of Anti-corruption and Anti-bribery that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team HR Coordinator.
+This document sets out the position maintained by TIOF in matters of Anti-corruption and Anti-bribery that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team Human Resources Coordinator.
 
 The IO Foundation is committed to conducting its advocacy and all of its business in an honest and ethical manner. We take a zero-tolerance approach to bribery and corruption and are committed to acting professionally, fairly, with integrity and under the observance of the law in all our operations, business dealings and relationships.
 

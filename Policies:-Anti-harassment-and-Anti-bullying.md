@@ -32,7 +32,7 @@ For a structure of The IO Foundation, please visit
 <a href="#top">Back to top</a>
 
 ## About this document
-This document sets out the position maintained by TIOF in matters of Anti-harassment and Anti-bullying that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team HR Coordinator.
+This document sets out the position maintained by TIOF in matters of Anti-harassment and Anti-bullying that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team Human Resources Coordinator.
 
 The IO Foundation is committed to providing a working environment free from harassment and bullying and ensuring all Members are treated, and treat others, with dignity and respect.
 

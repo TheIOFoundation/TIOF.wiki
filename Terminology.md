@@ -145,9 +145,6 @@ There is a list of approved #Tags [here](https://TIOF.Click/Tags)
 ## Digital Credentials
 
 
-# Legal & Human Resources
-
-## Engagement Document
 
 # Other
 

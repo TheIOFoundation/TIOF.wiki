@@ -73,6 +73,8 @@ Specifically, you must not:
 
 You must not threaten or retaliate against another person who has refused to offer or accept a bribe or who has raised concerns about possible bribery or corruption.
 
+<a href="#top">Back to top</a>
+
 ## Gifts and hospitality
 This Policy does not prohibit the giving or accepting of reasonable and appropriate hospitality for legitimate purposes such as building relationships, maintaining our image or reputation or marketing our products and services.
 
@@ -82,13 +84,19 @@ Gifts must be of an appropriate type and value depending on the circumstances an
 
 Promotional gifts of low value such as branded stationery may be given to or accepted from existing customers, suppliers and business partners.
 
+<a href="#top">Back to top</a>
+
 ## Record-keeping
 You must declare and keep a written record of all hospitality or gifts given or received. You must also submit all expenses claims relating to hospitality, gifts or payments to third parties in accordance with our [Financial Procedures](http://TIOF.Click/ProceduresFinancial) and record the reason for expenditure.
 
 All accounts, invoices, and other records relating to dealings with third parties including suppliers and customers should be prepared with strict accuracy and completeness. Accounts must not be kept "off-book" to facilitate or conceal improper payments.
 
+<a href="#top">Back to top</a>
+
 ## How to raise a concern
 If you are offered a bribe, or are asked to make one, or if you suspect that any bribery, corruption or other breach of this policy has occurred or may occur, you must report it in accordance with our [Whistleblowing Policy](http://TIOF.Click/PolicyWhisteblowing) as soon as possible.
+
+<a href="#top">Back to top</a>
 
 ## Conduct outside of Work
 We do not seek to interfere with the personal lives or conduct of our Members. However, some times certain conducts outside of work can interfere with our legitimate advocacy and/or business interests. You are expected to conduct your personal affairs in a manner that doesn't adversely affect the integrity, reputation or credibility of yourself and/or The IO Foundation. Illegal or immoral conduct outside of work by any Member that adversely affects our legitimate advocacy and/or business interests, or other TIOF Member's ability to perform their responsibilities, will not be tolerated.

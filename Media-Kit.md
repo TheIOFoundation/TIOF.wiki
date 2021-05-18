@@ -376,6 +376,12 @@ Currently, The IO Foundation accepts financial donations on both Fiat and Crypto
 
 <a href="#top">Back to top</a>
 
+## Human Resources
+
+WIP
+
+<a href="#top">Back to top</a>
+
 # TIOF Projects
 The following is a list of TIOF's projects and a quick link to their corresponding Media Kit.
 

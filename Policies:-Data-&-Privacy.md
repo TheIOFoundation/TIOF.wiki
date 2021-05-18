@@ -59,7 +59,11 @@ This document applies within all TIOF spaces, including (although not limited to
 
 # Policy details
 
-# Data & Privacy
+## Data & Privacy statement
+
+
+
+# 
 
 
 ## Cookies Policy

@@ -24,6 +24,10 @@
 ## Definitions
 This document employs terms related to the [DCDR Advocacy](http://tiof.click/Advocacy) that can be found in the [TIOF terminology](http://tiof.click/Terminology).
 
+For a structure of The IO Foundation, please visit
+* The IO Foundation's [Organizational Chart](http://TIOF.Click/TIOFOrgChart)
+* The IO Foundation's [Organizational Nomenclature](http://TIOF.Click/OrgNomenclature)
+
 <a href="#top">Back to top</a>
 
 ## About this document

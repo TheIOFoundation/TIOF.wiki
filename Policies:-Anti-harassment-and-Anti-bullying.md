@@ -63,6 +63,8 @@ This document applies within all TIOF spaces, including (although not limited to
 ## Anti harassment and Anti bullying statement
 The IO Foundation is committed to providing a working environment free from harassment and bullying and ensuring all Members are treated, and treat others, with dignity and respect.
 
+<a href="#top">Back to top</a>
+
 ## What is harassment?
 Harassment is any unwanted physical, verbal or non-verbal conduct that has the purpose of violating a person's dignity or creating an intimidating, hostile, degrading, humiliating or otherwise offensive environment for them. A single incident can amount to harassment.
 

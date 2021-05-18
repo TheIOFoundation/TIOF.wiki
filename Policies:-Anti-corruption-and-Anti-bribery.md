@@ -31,7 +31,7 @@ This document sets out the position maintained by TIOF in matters of Anti-corrup
 
 The IO Foundation is committed to conducting its advocacy and all of its business in an honest and ethical manner. We take a zero-tolerance approach to bribery and corruption and are committed to acting professionally, fairly, with integrity and under the observance of the law in all our operations, business dealings and relationships.
 
-Any Member who breaches this Policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-employee who breaches this policy may have their contract (or equivalent official relationship with TIOF) terminated with immediate effect.
+Any Member who breaches this Policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-employee who breaches this Policy may have their contract (or equivalent official relationship with TIOF) terminated with immediate effect.
 
 This document complements TIOF's [Code of Conduct](http://TIOF.Click/TIOFPolicyCoC)
 

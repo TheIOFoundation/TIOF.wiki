@@ -94,10 +94,10 @@ To facilitate remote collaboration, most of this infrastructure is built around 
 This is the current list of requirements for any service or platform adopted by The IO Foundation:
 
 Mandatory
-- [] GDPR Compliant
+- [X] GDPR Compliant
 
 Desirable
-- [] Open Source
+- [X] Open Source
 
 <a href="#top">Back to top</a>
 

@@ -11,6 +11,7 @@
    - [About this document](#about-this-document)
    - [Scope](#scope)
 2. [Policy details](#policy-details)
+   - [Anti harassment and Anti bullying statement](#anti-harassment-and-anti-bullying-statement)
    - [What is harassment?](#what-is-harassment)
    - [What is bullying](#what-is-bullying)
    - [If you are being harassed or bullied](#If-you-are-being-harassed-or-bullied)
@@ -33,8 +34,6 @@ For a structure of The IO Foundation, please visit
 
 ## About this document
 This document sets out the position maintained by TIOF in matters of Anti-harassment and Anti-bullying that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team Human Resources Coordinator.
-
-The IO Foundation is committed to providing a working environment free from harassment and bullying and ensuring all Members are treated, and treat others, with dignity and respect.
 
 This policy covers harassment or bullying which occurs at work and out of the workplace, including at work-related events or social functions. It covers bullying and harassment by Members and also by third parties such as customers, suppliers or visitors to our premises.
 
@@ -60,6 +59,9 @@ This document applies within all TIOF spaces, including (although not limited to
 <a href="#top">Back to top</a>
 
 # Policy details
+
+## Anti harassment and Anti bullying statement
+The IO Foundation is committed to providing a working environment free from harassment and bullying and ensuring all Members are treated, and treat others, with dignity and respect.
 
 ## What is harassment?
 Harassment is any unwanted physical, verbal or non-verbal conduct that has the purpose of violating a person's dignity or creating an intimidating, hostile, degrading, humiliating or otherwise offensive environment for them. A single incident can amount to harassment.

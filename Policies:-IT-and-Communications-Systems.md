@@ -84,12 +84,13 @@ The IO Foundation's IT and communications systems are intended to promote effect
 <a href="#top">Back to top</a>
 
 ## Organization infrastructure and services
-WPI 
+The IO Foundation has designed and implemented an infrastructure that enables the organization, its Members and Contributors, to perform their assigned responsibilities and move forward TIOF's advocacy.
+
+To facilitate remote collaboration, most of this infrastructure is built around online platforms that are made available through a single working interface.
 
 <a href="#top">Back to top</a>
 
 ### Platform Requirements
-WIP
 This is the current list of requirements for any service or platform adopted by The IO Foundation:
 
 Mandatory

@@ -41,10 +41,10 @@ This document does not form part of any [Engagement Document](https://github.com
 
 ## Scope
 This document directly applies to:
-* All [TIOF Members] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#member)
+* All [TIOF Members](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#member)
 
 This document indirectly applies to:
-* All [TIOF Contributors] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors)
+* All [TIOF Contributors](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors)
 
 The policies and procedures set out in this document apply to all TIOF Members unless otherwise indicated. They therefore apply to Directors, Advisers, Counselors, Staff, Volunteers and Interns; this is irrespective of their part-time, fixed-term or casual status. They equally apply to all [Contributors](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors) and will be used as part of the selection criteria when engaging with them.
 

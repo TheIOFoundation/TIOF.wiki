@@ -11,6 +11,7 @@
    - [About this document](#about-this-document)
    - [Scope](#scope)
 2. [Policy details](#policy-details)
+   - [Anti corruption and Anti bribery statement](#anti-corruption-and-Anti-bribery-statement)
    - [What is bribery?](#What-is-bribery)
    - [Gifts and hospitality](#gifts-and-hospitality)
    - [Record keeping](#record-keeping)
@@ -32,8 +33,6 @@ For a structure of The IO Foundation, please visit
 
 ## About this document
 This document sets out the position maintained by TIOF in matters of Anti-corruption and Anti-bribery that you will need to be aware of while being a Member for TIOF. You should familiarize yourself with it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team Human Resources Coordinator.
-
-The IO Foundation is committed to conducting its advocacy and all of its business in an honest and ethical manner. We take a zero-tolerance approach to bribery and corruption and are committed to acting professionally, fairly, with integrity and under the observance of the law in all our operations, business dealings and relationships.
 
 Any Member who breaches this Policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-employee who breaches this Policy may have their contract (or equivalent official relationship with TIOF) terminated with immediate effect.
 
@@ -58,6 +57,9 @@ This document applies within all TIOF spaces, including (although not limited to
 
 
 # Policy details
+
+## Anti corruption and Anti bribery statement
+The IO Foundation is committed to conducting its advocacy and all of its business in an honest and ethical manner. We take a zero-tolerance approach to bribery and corruption and are committed to acting professionally, fairly, with integrity and under the observance of the law in all our operations, business dealings and relationships.
 
 ## What is bribery?
 "Bribe" means a financial or other inducement or reward for action which is illegal, unethical, a breach of trust or improper in any way. Bribes can take the form of (although not limited to) money, gifts, loans, fees, hospitality, services, discounts, the award of a contract or any other advantage or benefit.

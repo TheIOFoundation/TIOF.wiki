@@ -207,7 +207,16 @@ If you wish to know more about these effects, we encourage you to observe the fo
 
 
 ## Declaration
-The IO Foundation has used your platform with the sole purpose of communicating information related to its advocacies and events. We do not endorse in any way possible malpractices on collecting users' data as a result of their interaction with it.
+To the citizen:
+The IO Foundation has used this platform with the sole purpose of communicating information related to its advocacy and events. We understand that its usage may have become fundamental in your daily activities and needs. This makes the need
+We nevertheless encourage you to stop using this platform and move towards alternatives 
+
+To the channel:
+The IO Foundation has used your platform with the sole purpose of communicating information related to its advocacy and events. We do not endorse in any way possible malpractices on collecting users' data as a result of their interaction with it and invite you to revisit your business model accordingly.
+
+
+About general use of channels:
+The IO Foundation believes that free, open communication is key to face and solve the challenges that digital societies are facing and therefore any technological means of communication should enable the discovery of solutions. We deplore "Cancel culture" and invite citizens and platforms to be more open and acceptant of both scientific facts and opinions that may not conform to mainstream ideologies.
 
 
 ## Media Archive

@@ -7,6 +7,12 @@
 !include osaPuml/Server/all.puml
 !include osaPuml/Site/all.puml
 
+
+!Add:
+! Slack Apps + Bots
+! Google Docs Addons
+! WP Plugins
+
 '------------------------------------------------
 ' Infrastructure Funnels
 together {

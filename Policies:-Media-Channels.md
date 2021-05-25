@@ -311,6 +311,15 @@ In order to repost/forward 3rd party content, the following criteria must all be
 
 Should any of these criteria be doubtful, please reach out to your Team Comms Coordinator for final approval.
 
+
+# Publishing of Content from TIOF Members
+
+## Corrections
+<Only in the context of correcting errata and other grammatical & syntactical mistakes WITHOUT changing the content or its meaning.>
+
+## 
+
+
 # List of approved channels
 The following are the list of approved media [channels](https://github.com/TheIOFoundation/TIOF/wiki/Terminology#channel).
 

@@ -316,6 +316,8 @@ Should any of these criteria be doubtful, please reach out to your Team Comms Co
 
 ## Corrections
 <Only in the context of correcting errata and other grammatical & syntactical mistakes WITHOUT changing the content or its meaning.>
+- To add links where appropriate
+
 
 ## 
 

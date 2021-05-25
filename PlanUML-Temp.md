@@ -1,4 +1,7 @@
 @startuml
+scale 1024 width
+scale 768 height
+
 !define osaPuml https://raw.githubusercontent.com/Crashedmind/PlantUML-opensecurityarchitecture2-icons/master
 !include osaPuml/Common.puml
 !include osaPuml/User/all.puml

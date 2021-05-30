@@ -39,26 +39,26 @@ https://github.com/marketplace/actions/generate-plantuml
 - Action: Auto generate Wiki Table of Contents
 
 
-## 50 LinkedIn >> Salesforce
+## 50 LinkedIn >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate LinkedIn followers + connections to Salesforce
 
-## 51 Email >> Salesforce
+## 51 Email >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate leads to Salesforce
 
-## 51 Global Data Entry >> Salesforce
+## 51 Global Data Entry >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 
 
 
-## 52 Encharge.io >> Salesforce
+## 52 Encharge.io >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Sync Contacts
 
 
-## 60 Salesforce >> Encharge.io
+## 60 [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce) >> Encharge.io
 - Sync Contacts
 - Sync Segments
 
 
-## 60.1 Salesforce >> Salesforce
+## 60.1 [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce) >> Salesforce
 - For every Account generate a Linked Contact
   * Duplicate all basic information (Name, Channels, Address, etc.) to Linked Contact
   * Make Linked Contact as Primary Contact for the Account
@@ -68,7 +68,7 @@ https://github.com/marketplace/actions/generate-plantuml
 - Publish on Github the Jobs defined in QPage
 
 
-## 70.2 QPage >> Salesforce
+## 70.2 QPage >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate candidates to Salesforce
 
 
@@ -83,7 +83,7 @@ https://github.com/marketplace/actions/generate-plantuml
   * Orgs banners
   * OSS banners
 
-## 90.1 Salesforce >> APITemplate.io >> Google Drive
+## 90.1 [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce) >> APITemplate.io >> Google Drive
 - Generate Profile Pictures
 
 # 1000 Legal

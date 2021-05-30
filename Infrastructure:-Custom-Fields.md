@@ -17,6 +17,17 @@ In other words, 2 Apps won't be synchronizing data between themselves. Any sync 
 
 ## Contacts
 
+### Time Zones
+
+Time Zones
+Source: https://msdn.microsoft.com/en-us/library/ms912391(v=winembedded.11).aspx
+Customization:
+* Joined fields
+* Added GMT >> UTC/GMT
+
+Time Zone Area
+
+
 ### Segments
 
 

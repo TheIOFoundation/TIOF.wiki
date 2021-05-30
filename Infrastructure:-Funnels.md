@@ -10,13 +10,14 @@ http://www.plantuml.com/plantuml/png/fLdXSjku4VxFfy1bvdhEN6DVqavxun_jqR9igsT7gca
 
 
 
-## 20 Google Calendar >> Slack
+## 20 [Google Calendar](http://TIOF.Click/DocsInfrastructureGCalendar) >> [Slack](http://TIOF.Click/DocsInfrastructureSlack
+)
 - When a meeting is rescheduled send notification to corresponding Slack Team channel or to involved users.
 Issues: #
 Status: Manual / Automatic
 
 
-## 30 MEC >> Google Calendar
+## 30 MEC >> [Google Calendar](http://TIOF.Click/DocsInfrastructureGCalendar)
 - Create events as per sessions
 - Add all attendees & Speakers & Organizations
 
@@ -42,7 +43,7 @@ https://github.com/marketplace/actions/generate-plantuml
 ## 50 [LinkedIn](http://TIOF.Click/DocsInfrastructureLinkedIn) >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate LinkedIn followers + connections to Salesforce
 
-## 51 Email >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
+## 51 Google Email >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate leads to Salesforce
 
 ## 51 Global Data Entry >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
@@ -63,15 +64,15 @@ https://github.com/marketplace/actions/generate-plantuml
   * Make Linked Contact as Primary Contact for the Account
 
 
-## 70.1 QPage >> [Github](http://TIOF.Click/DocsInfrastructureGithub)
+## 70.1 [QPage](http://TIOF.Click/DocsInfrastructureQPage) >> [Github](http://TIOF.Click/DocsInfrastructureGithub)
 - Publish on Github the Jobs defined in QPage
 
 
-## 70.2 QPage >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
+## 70.2 [QPage](http://TIOF.Click/DocsInfrastructureQPage) >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate candidates to Salesforce
 
 
-## 80 Calendar.com >> Google Calendar
+## 80 [Calendar.com](http://TIOF.Click/DocsInfrastructureCalendarCOM) >> [Google Calendar](http://TIOF.Click/DocsInfrastructureGCalendar)
 - When slot is booked, ensure settings are as per SOP (Name, Meeting link, Time zone)
 
 

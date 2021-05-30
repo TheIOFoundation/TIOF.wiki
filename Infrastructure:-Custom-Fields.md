@@ -1,6 +1,13 @@
 
 
 
+# IMPORTANT
+All field syncs follow the route
+
+App A >> SF >> App B
+
+In other words, 2 Apps won't be synchronizing data between themselves. Any sync MUST involve App A pushing the data to Salesforce and pulling it from it towards App B. 
+
 
 # Salesforce
 

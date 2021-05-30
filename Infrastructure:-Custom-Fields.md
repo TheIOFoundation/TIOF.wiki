@@ -22,9 +22,12 @@ etc.
 
 Inside each Folder are stored the corresponding Project's Custom Fields.
 
+Custom fields take the sane name as in Salesforce.
+
+
 ## Segments
 
-Segment fields start with the prefix "Segment_".
+
 
 
 

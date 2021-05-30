@@ -21,12 +21,12 @@ Status: Manual / Automatic
 - Add all attendees & Speakers & Organizations
 
 
-## 40.1 Github >> Reporting Channels
+## 40.1 [Github](http://TIOF.Click/DocsInfrastructureGithub) >> Reporting Channels
 - Central report (> Issues) (Weekly / Quarterly / Yearly)
 - Update Crowdfunding channels
 - Update Community channels
 
-## 40.2 Gitghub >> Github
+## 40.2 [Github](http://TIOF.Click/DocsInfrastructureGithub) >> [Github](http://TIOF.Click/DocsInfrastructureGithub)
 - Action: Convert folder-based wiki pages to Repo Wiki
 https://github.com/marketplace?query=wiki
 
@@ -39,7 +39,7 @@ https://github.com/marketplace/actions/generate-plantuml
 - Action: Auto generate Wiki Table of Contents
 
 
-## 50 LinkedIn >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
+## 50 [LinkedIn](http://TIOF.Click/DocsInfrastructureLinkedIn) >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate LinkedIn followers + connections to Salesforce
 
 ## 51 Email >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
@@ -63,7 +63,7 @@ https://github.com/marketplace/actions/generate-plantuml
   * Make Linked Contact as Primary Contact for the Account
 
 
-## 70.1 QPage >> Github
+## 70.1 QPage >> [Github](http://TIOF.Click/DocsInfrastructureGithub)
 - Publish on Github the Jobs defined in QPage
 
 

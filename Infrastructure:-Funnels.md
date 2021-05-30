@@ -49,11 +49,10 @@ https://github.com/marketplace/actions/generate-plantuml
 
 
 
-## 52 Encharge.io >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
+## 52 [Encharge.io](http://TIOF.Click/DocsInfrastructureEnchargeIO) >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Sync Contacts
 
-
-## 60 [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce) >> Encharge.io
+## 60 [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce) >> [Encharge.io](http://TIOF.Click/DocsInfrastructureEnchargeIO)
 - Sync Contacts
 - Sync Segments
 

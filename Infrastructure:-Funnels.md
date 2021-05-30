@@ -58,7 +58,7 @@ https://github.com/marketplace/actions/generate-plantuml
 - Sync Segments
 
 
-## 60.1 [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce) >> Salesforce
+## 60.1 [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce) >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - For every Account generate a Linked Contact
   * Duplicate all basic information (Name, Channels, Address, etc.) to Linked Contact
   * Make Linked Contact as Primary Contact for the Account

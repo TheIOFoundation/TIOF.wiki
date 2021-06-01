@@ -42,6 +42,7 @@ https://github.com/marketplace/actions/generate-plantuml
 
 ## 50 [LinkedIn](http://TIOF.Click/DocsInfrastructureLinkedIn) >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate LinkedIn followers + connections to Salesforce
+- Update LinkedIn info to SF Contacts & Accounts
 
 ## 51 Google Email >> [Salesforce](https://TIOF.Click/DocsInfrastructureSalesforce)
 - Consolidate leads to Salesforce

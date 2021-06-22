@@ -53,7 +53,7 @@ This document employs terms related to the [DCDR Advocacy](http://tiof.click/Adv
 ## About this document
 This document defines all the necessary elements that conform The IO Foundation's Project Identity (Branding Guidelines) and their usage rules on Media Channels, by either TIOF members or external parties. It is a reference document to which all TIOF productions, either for internal or external use, must refer and adhere. You should familiarize yourself with this it and comply with it at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to the corresponding project's Team Comms.
 
-A document summarizing The IO Foundation's [Branding Guidelines](https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/%5BTIOF%5D%20Comms%20%5BP%5D%20Branding%20Guidelines%20ENG%20v1.4.pdf) is also available.
+A document summarizing The IO Foundation's [Branding Guidelines](https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/%5BTIOF%5D%20Comms%20%5BP%5D%20Branding%20Guidelines%20ENG%20v1.4.pdf) is also available.
 
 This document does not form part of any Engagement Document and we may amend it at any time.
 
@@ -126,17 +126,17 @@ While there is currently no agreed-upon iconography for the Data-Centric Digital
 The following are the official formulations of 3 Principles that The IO Foundation puts forward to guide technologist in their role as NextGen Rights defenders.
 
 > I Am My Data: _Treat their data as you'd want to be treated._
-<img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PI%20T%20XXX%20v1.0.png" width ="75x" />
+<img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PI%20T%20XXX%20v1.0.png" width ="75x" />
 
 <br/><br/>
 
 > End Remedy: _Adopt designs that minimize grievances._
-<img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PII%20T%20XXX%20v1.0.png" width ="75x" />
+<img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PII%20T%20XXX%20v1.0.png" width ="75x" />
 
 <br/><br/>
 
 > Rights By Design: _No policy uncoded behind._
-<img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PIII%20T%20XXX%20v1.0.png" width ="75x" />
+<img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PIII%20T%20XXX%20v1.0.png" width ="75x" />
 
 
 <br/><br/>
@@ -200,7 +200,7 @@ The following are the official logos of The IO Foundation:
 
 |  **Name**  | TIOF Full Logo |  |  |  |
 |----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | 
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | 
 | **Format** | PNG | SVG | PNG | SVG | 
 |  **Code**  |  |  |  |  |
 | **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
@@ -209,7 +209,7 @@ The following are the official logos of The IO Foundation:
 
 |  **Name**  | TIOF Hex Logo |  |  |  |
 |----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20NoT%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | 
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20NoT%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | 
 | **Format** | PNG | SVG | PNG | SVG | 
 |  **Code**  |  |  |  |  |
 | **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
@@ -225,7 +225,7 @@ The following are the official colors composing The IO Foundation's color palett
 |        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|
 |----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|-------------------------------|
 |  **Code**  | LG | DG | LB | DB | O |
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Orange%20XXX%20v1.0.png" width ="50px" /> |
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Orange%20XXX%20v1.0.png" width ="50px" /> |
 | **R** | 137 | 78 | 102 | 80 | 247 |
 | **G** | 137 | 80 | 181 | 145 | 149 |
 | **B** | 142 | 86 | 197 | 158 | 82 |
@@ -405,7 +405,7 @@ The following is a list of TIOF's projects and a quick link to their correspondi
 
 | UDDR | TechUp | Project Lockdown | BHR in Tech |
 |----------------|-------------------------------|-----------------------------|-------------------------------|
-| <img src="https://github.com/TheIOFoundation/UDDR/raw/main/Project%20Identity/Logos/%5BTIOF%20UDDR%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/TechUp/raw/main/Project%20Identity/Logos/%5BTIOF%20TU%5D%20Comms%20%5BP%5D%20U%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Logos/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Lock%20Logo%20LM%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/BiT/raw/main/Project%20Identity/Logos/%5BTIOF%20BiT%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | 
+| <img src="https://github.com/TheIOFoundation/UDDR/raw/master/Project%20Identity/Logos/%5BTIOF%20UDDR%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/TechUp/raw/master/Project%20Identity/Logos/%5BTIOF%20TU%5D%20Comms%20%5BP%5D%20U%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Logos/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Lock%20Logo%20LM%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/BiT/raw/master/Project%20Identity/Logos/%5BTIOF%20BiT%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | 
 | [Media Kit](https://github.com/TheIOFoundation/UDDR/wiki/Media-Kit) | [Media Kit](https://github.com/TheIOFoundation/TechUp/wiki/Media-Kit) | [Media Kit](https://github.com/TheIOFoundation/ProjectLockdown/wiki/Media-Kit) |  [Media Kit](https://github.com/TheIOFoundation/BiT/wiki/Media-Kit) | 
 
 

@@ -234,6 +234,9 @@ The following are the official colors composing The IO Foundation's color palett
 | **L** | 54.7 | 32.2 | 58.6 | 46.7 | 64.5 |
 | **Hex** | #89898E | #4E5056 | #66B5C5 | #50919F | #F79552 |
 
+**Note:**
+Due to Google Calendar limitations, the [[TIOF] Public Calendar](https://TIOF.Click/EventsCal) uses their _Graphite_ color coding.
+
 <a href="#top">Back to top</a>
 
 ## QR Codes

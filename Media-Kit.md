@@ -389,7 +389,7 @@ Currently, The IO Foundation accepts financial donations on both Fiat and Crypto
 |  **Platform**  | TIOF Donation Page | GitHub Sponsors | Open Collective |  Patreon |
 |----------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
 | **Short URL** | https://TIOF.Click/Donate | http://TIOF.Click/TIOFGHSponsors | http://TIOF.Click/TIOFOpenCollective | http://TIOF.Click/TIOFPatreon |
-| **Full URL** | https://www.TheIOFoundation.org/Donate/ | https://GitHub.com/TheIOFoundation/TIOF | https://OpenCollective.com/TheIOFoundation | https://www.Patreon.com/TheIOFoundation | 
+| **Full URL** | https://TheIOFoundation.org/Donate/ | https://GitHub.com/TheIOFoundation/TIOF | https://OpenCollective.com/TheIOFoundation | https://www.Patreon.com/TheIOFoundation | 
 | **Status**  | Active | Active | WIP | WIP |
 | **Content**  | General Donations | Goals | Goals | Goals |
 | **Usage** | Facilitate donations to TIOF global | List Goals for support | List Goals for support | List Goals for support | 

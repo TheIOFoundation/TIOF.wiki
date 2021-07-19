@@ -1,6 +1,5 @@
 <a id="top"></a>
 ![logo](http://TIOF.Click/TIOFWikiHeader)
-***
 
 # Table of Contents
 <details>

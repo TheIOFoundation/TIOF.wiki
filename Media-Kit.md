@@ -29,13 +29,13 @@
    - [URL Shorteners](#URL-Shorteners)
    - [Email](#Email)
    - [Internal Communications](#Internal-Communications)
-   - [Project Repositories](#Project-Repositories)
+   - [Initiatives' Repositories](#Initiatives-Repositories)
    - [Social Media](#Social-Media)
    - [Events](#Events)
    - [Donations & Crowdfunding](#Donations--Crowdfunding)
    - [Human Resources](#Human-Resources)
 
-5. [TIOF Projects](#tiof-projects)
+5. [TIOF Initiatives](#tiof-inititives)
 
 
 </details>
@@ -258,7 +258,7 @@ The following are the official #Tags used by The IO Foundation in all of its Med
 * #EndRemedy
 * #RightsByDesign
 
-Note: Each TIOF project has its own set of #Tags. Please refer to the corresponding [project's Media Kit](#tiof-projects) for their #Tags list.
+Note: Each TIOF initiative has its own set of #Tags. Please refer to the corresponding [initiative's Media Kit](#tiof-initiative) for their #Tags list.
 
 <a href="#top">Back to top</a>
 
@@ -275,7 +275,7 @@ The following is the official website for The IO Foundation:
 | **Alternative URLs** | [.com](https://TheIOFoundation.com) [.net](https://TheIOFoundation.net) [.eu](https://TheIOFoundation.eu) [.asia](https://TheIOFoundation.asia) |
 | **Short URL** | https://TIOF.Click/TIOFWeb |
 | **Status**  | Active - Planning for a major overhaul | 
-| **Contents** | Publishing of general information about TIOF and its advocacy + Projects Presentation + Publications + Events | 
+| **Contents** | Publishing of general information about TIOF and its advocacy + Initiatives Presentation + Publications + Events | 
 | **Usage** | Primary reference to The IO Foundation | 
 
 <a href="#top">Back to top</a>
@@ -302,7 +302,7 @@ The following are the official URL shortener domains used by The IO Foundation:
 | **Short URL** | None | None |
 | **Full URL** | None | None |
 | **Status**  | Active | Active |
-| **Usage** | Shorten URLs related to TIOF and its projects | Shorten URLs related to other organizations or projects that TIOF supports | 
+| **Usage** | Shorten URLs related to TIOF and its initiatives | Shorten URLs related to other organizations or projects that TIOF supports | 
 
 <a href="#top">Back to top</a>
 
@@ -333,8 +333,8 @@ WIP
 
 <a href="#top">Back to top</a>
 
-## Project Repositories
-The following are the official project repositories used by The IO Foundation:
+## Initiatives' Repositories
+The following are the official initiative's repositories used by The IO Foundation:
 
 
 |  **Type**  | [TIOF Profile on GH ](http://TIOF.Click/TIOFGitHub) | [TIOF Repository on GH ](http://TIOF.Click/TIOFRepo) | 
@@ -344,7 +344,7 @@ The following are the official project repositories used by The IO Foundation:
 | **Full URL** | https://github.com/TheIOFoundation/ | https://github.com/TheIOFoundation/TIOF |
 | **Status**  | Active | WIP |
 | **Content**  | Official profile of TIOF in GitHub | Public repository showcasing TIOF's advocacy work |
-| **Usage** | Consolidation of all GH presence for TIOF | Project Management + Community Collaboration + Transparency platform  | 
+| **Usage** | Consolidation of all GH presence for TIOF | Initiative Management + Community Collaboration + Transparency platform  | 
 
 <a href="#top">Back to top</a>
 
@@ -401,8 +401,8 @@ WIP
 
 <a href="#top">Back to top</a>
 
-# TIOF Projects
-The following is a list of TIOF's projects and a quick link to their corresponding Media Kit.
+# TIOF Initiatives
+The following is a list of TIOF's initiatives and a quick link to their corresponding Media Kit.
 
 | UDDR | TechUp | Project Lockdown | BHR in Tech |
 |----------------|-------------------------------|-----------------------------|-------------------------------|

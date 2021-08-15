@@ -15,7 +15,7 @@
    - [Mission & Vision](#mission--vision)
    - [Values](#values)
    - [The advocacy](#the-advocacy)
-   - [TIOF's Principles](#tiofs-principles)
+   - [DCDR Principles](#dcdr-principles)
    - [TIOF Members](#tiof-members)
 3. [Contents](#contents)
    - [Descriptions](#descriptions)
@@ -121,7 +121,7 @@ While there is currently no agreed-upon iconography for the Data-Centric Digital
 
 <a href="#top">Back to top</a>
 
-## TIOF's Principles
+## DCDR Principles
 The following are the official formulations of 3 Principles that The IO Foundation puts forward to guide technologist in their role as NextGen Rights defenders.
 
 > I Am My Data: _Treat their data as you'd want to be treated._
@@ -134,7 +134,7 @@ The following are the official formulations of 3 Principles that The IO Foundati
 
 <br/><br/>
 
-> Rights By Design: _No policy uncoded behind._
+> Rights By Design: _Leave no policy uncoded behind._
 <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/TIOF%20Principles/%5BTIOF%5D%20Comms%20%5BP%5D%20Principles%20PIII%20T%20XXX%20v1.0.png" width ="75x" />
 
 

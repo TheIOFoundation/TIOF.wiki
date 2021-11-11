@@ -40,7 +40,7 @@ For a structure of The IO Foundation, please visit
 <a href="#top">Back to top</a>
 
 ## About this document
-This document sets out the standards established by TIOF in matters of Intellectual Property you will need to be aware of while being a Member for TIOF. It establishes all necessary considerations in the creation of materials of different nature (including but not limited to documents, images, videos and datasets) and how the applicable IP will be established and communicated. You should familiarize yourself with them and comply with them at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team Comms Coordinator, who is the ultimate responsible for its application.
+This document sets out the standards established by TIOF in matters of Intellectual Property you will need to be aware of while being a Member for TIOF. It establishes all necessary considerations in the creation of materials of different nature (including but not limited to documents, articles, books, images, videos and datasets) and how the applicable IP will be established and communicated. You should familiarize yourself with them and comply with them at all times. Any questions you may have with regard to its contents or what you have to do to comply with it should be referred to your corresponding Team Comms Coordinator, who is the ultimate responsible for its application.
 
 Any Member who breaches this Policy will face disciplinary action, which could result in dismissal for gross misconduct. Any non-Member who breaches this Policy may have their contract (or equivalent official relationship with TIOF) terminated with immediate effect.
 
@@ -66,26 +66,51 @@ This document applies within all TIOF spaces, including (although not limited to
 # Policy details
 
 ## Intellectual property
+The IO Foundation is committed to its DCDR advocacy and to share all of its generated materials to be available and shareable by all under a licensing model that preserves and encourages their usage and benefit. 
+
+Currently, TIOF has adopted the following licenses:
+
+### Creative Commons
+
+Applicable for: All productions such as documents, books, videos
+
+### GNU
+Applicable for: Software
+
+### ???
+Applicable for: Datasets
+
+### Others 
+Should there be a type of material that is not listed above, please reach out to your corresponding Team Comms Coordinator for clarification and to update this document.
 
 
 <a href="#top">Back to top</a>
 
 ## Creative Commons
 
-
 <a href="#top">Back to top</a>
 
 ### Current CC version
 
+<a href="#top">Back to top</a>
+
+## GNU
 
 <a href="#top">Back to top</a>
 
-## Partnerships, collaborations and contracts
+## ???
 
+<a href="#top">Back to top</a>
+
+
+## Partnerships, collaborations and contracts
+Exceptions
 
 <a href="#top">Back to top</a>
 
 ## Notices and logos
+All materials produced by TIOF, that are not under excluding terms as indicated in the @@@Exceptions, are to be published under Creative Commons. The licensing terms must be clearly indicated in the material and links to further information such as this policy and the terms of the licensing are to be made easily available.
+
 
 
 <a href="#top">Back to top</a>

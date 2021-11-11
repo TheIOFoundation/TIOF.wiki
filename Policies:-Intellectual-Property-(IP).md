@@ -104,7 +104,12 @@ Should there be a type of material that is not listed above, please reach out to
 
 
 ## Partnerships, collaborations and contracts
+When engaging in collaborations of any sort, TIOF is mandated to comply with its IP Policy. While in occasions the engagement document may indicate a conflicting IP approach, TIOF must make all efforts to agree on an open modality akin to its own.
+
+When such option is not possible, TIOF will not engage in said collaboration.
+
 Exceptions
+Anything that does not generate materials that are related to the DCDR advocacy.
 
 <a href="#top">Back to top</a>
 

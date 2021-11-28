@@ -173,7 +173,7 @@ The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital
 <a href="#top">Back to top</a>
 
 ### Mini 3
-The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective and seek to prevent misuse of user data in our digital societies.
+The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective and seek to prevent misuse of citizen's data in our digital societies.
 
 <a href="#top">Back to top</a>
 

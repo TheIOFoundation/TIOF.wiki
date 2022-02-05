@@ -11,12 +11,12 @@
    - [About this document](#about-this-document)
    - [Scope](#scope)
 2. [Policy details](#policy-details)
-   - [Organization Taxonomy]
-   - [Organization Chart]
-   - [Salary Matrix](#What-is-bribery)
-   - [Global calculations]
-   - [Other considerations]
-   - [Taxes]
+   - [Organization Taxonomy] (#organization-taxonomy)
+   - [Organization Chart] (#organization-chart)
+   - [Salary Matrix](#salary-matrix)
+   - [Global calculations] (#global-calculations)
+   - [Other considerations] (#other-considerations)
+   - [Taxes] (#taxes)
 
 
 **Notes: Missing Career Plans?**

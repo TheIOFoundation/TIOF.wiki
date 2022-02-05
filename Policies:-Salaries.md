@@ -85,6 +85,9 @@ https://TIOF.Click/TIOFOrgChart
 
 Salary Matrix document: https://TIOF.Click/TIOFSalaryMatrix
 
+The document has an About tab describing its components and with instructions on how to use it.
+
+
 Salaries are calculated to provide for a decent living in the context of the European zone.
 
 Under no circumstance the resulting salary is to be under the minimum wage of the applicable jurisdiction. 

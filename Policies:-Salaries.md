@@ -11,15 +11,19 @@
    - [About this document](#about-this-document)
    - [Scope](#scope)
 2. [Policy details](#policy-details)
-   - [What is bribery?](#What-is-bribery)
-   - [Gifts and hospitality](#gifts-and-hospitality)
-   - [Record keeping](#record-keeping)
-   - [How to raise a concern](#How-to-raise-a-concern)
-   - [Conduct outside of Work](#Conduct-outside-of-work)
+   - [Organization Taxonomy]
+   - [Organization Chart]
+   - [Salary Matrix](#What-is-bribery)
+   - [Global calculations]
+   - [Other considerations]
+   - [Taxes]
+
+
+**Notes: Missing Career Plans?**
+
 
 </details>
 
-**Notes: Missing Career Plans?**
 
 
 # Introduction
@@ -61,6 +65,66 @@ This document applies within all TIOF spaces, including (although not limited to
 
 
 # Policy details
+
+## Organization Taxonomy
+
+This policy is guided by TIOF's Organization Taxonomy.
+https://TIOF.Click/OrgTaxonomy
+
+<a href="#top">Back to top</a>
+
+## Organization Chart
+
+https://TIOF.Click/TIOFOrgChart
+
+
+<a href="#top">Back to top</a>
+
+
+## Salary Matrix
+
+Salary Matrix document: https://TIOF.Click/TIOFSalaryMatrix
+
+Salaries are calculated to provide for a decent living in the context of the European zone.
+
+Under no circumstance the resulting salary is to be under the minimum wage of the applicable jurisdiction. 
+
+Note: It is noted that cost of living disparities across the European zone exist. For the purpose of simplifying management the organization has decided to base the final number on the tax-applicable jurisdiction of the Member.
+
+
+<a href="#top">Back to top</a>
+
+## Global calculations
+
+
+Coefficient to be extracted from OANDA 1 January of fiscal year.
+
+WE REQUIRE A CORRECTION COEFFICIENT BASED ON COST OF LIVING ON SITE.
+Numbeo / Payscale / Others
+
+Purchasing Parity Power
+http://salaryconverter.nigelb.me/
+
+Under no circumstance the resulting salary is to be under the minimum wage of the applicable jurisdiction. 
+
+
+<a href="#top">Back to top</a>
+
+## Other considerations
+
+Add Estonian inflation? / Year
+Add to policy: At any given time, Highest and Lowest are never beyond x7
+
+
+<a href="#top">Back to top</a>
+
+## Taxes
+
+
+<a href="#top">Back to top</a>
+
+
+
 
 ## Data Protection statement
 

@@ -148,6 +148,12 @@ The organization shall proceed with no further delays, even if the Member is not
 The Member relinquishes all further claims over the information hosted in its services.
 
 
+## Accessing this Handbook
+From Basaas
+ShortURL http://TIOF.Click/TIOFHBHR
+
+Note: As a best practice, always avoid sharing the full URL as you see in the browser as this may change over time. The ShortURL is always the right link to share.
+
 
 
 

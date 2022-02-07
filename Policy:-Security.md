@@ -1,5 +1,6 @@
 \<a id="top">\</a>  
-!\[logo\](http://TIOF.Click/TIOFWikiHeader)
+!\[logo\](https://user-images.githubusercontent.com/9198668/103214045-6c668e00-494a-11eb-94bb-4246857b8380.png)  
+ 
 
 \# Table of Contents  
 \<details>  
@@ -18,10 +19,8 @@
   - \[Other considerations\] (#other-considerations)  
   - \[Taxes\] (#taxes)
 
-  
 \*\*Notes: Missing Career Plans?\*\*
 
-  
 \</details>
 
 \# Introduction
@@ -61,5 +60,4 @@ This document applies within all TIOF spaces, including (although not limited to
 
 \<a href="#top">Back to top\</a>
 
-  
 \# Policy details

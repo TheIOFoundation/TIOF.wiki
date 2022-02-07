@@ -70,8 +70,13 @@ Because we recognize the importance of preserving and protecting our own Rights 
 <a href="#top">Back to top</a>
 
 
+## Structure
 
+Org Structure
 
+Org Nomenclature
+
+Org Chart
 
 
 

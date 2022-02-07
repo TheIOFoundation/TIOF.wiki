@@ -162,3 +162,28 @@ POLICY STATEMENT
 
 
 CODE OF CONDUCT
+
+
+
+
+
+## Strikes
+Abscence
+Misbehavior
+
+
+
+## Disciplinary Measures
+Suspension
+Dismissal
+
+
+# Continuous Training
+In-house training
+
+
+
+
+
+
+

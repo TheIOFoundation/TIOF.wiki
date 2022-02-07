@@ -1,5 +1,20 @@
   
-\# TIOF general Dev Guidelines
+# TIOF general Dev Guidelines
+
+
+
+# Front-End
+
+# Back-End
+
+
+# Software lifecycle
+
+
+
+
+
+
 
 @@@ Link to TIOF' Repo
 

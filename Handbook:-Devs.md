@@ -15,6 +15,17 @@
 
 
 
+Useful Chrome extensions
+
+Find something similar:
+https://chrome.google.com/webstore/detail/hoverify/bbpokcagpggnekcmamgdieebhpkjmljm
+
+
+
+
+
+
+
 
 @@@ Link to TIOF' Repo
 

@@ -131,6 +131,21 @@ Then we work oursevles on a doc that describes the whole procedure (we do have d
 
 
 
+## Offboarding (
+The Offboarding process shall be conducted as follows:
+
+1st attempt: Last day of the Member
+On the last day, the Member will be assisted in the offboarding by Team HR (Manager or Officer level / Coordinator - Deputy).
+The template to be used is XXX
+The Member has to be on-premise (physical or virtual).
+
+2nd attempt: 1 week after the last day of the Member
+If the 1st attempt is not successful, a second attempt will be tried. 
+The Member has to be on-premise (physical or virtual).
+
+3rd attempt: 2 weeks after the last day of the Member 
+The organization shall proceed with no further delays, even if the Member is not present.
+The Member relinquishes all further claims over the information hosted in its services.
 
 
 
@@ -164,6 +179,12 @@ POLICY STATEMENT
 CODE OF CONDUCT
 
 
+# Stages
+
+See Taxonomy
+
+
+## Banned
 
 
 

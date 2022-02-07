@@ -3,19 +3,5 @@
 
 
 
-Summary of Policies
-
-
-
-# Code of Conduct
-
-
-
-# Data & Privacy
-
-
-
-# Media
-
-
+# Summary of Policies
 

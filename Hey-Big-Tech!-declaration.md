@@ -1,6 +1,6 @@
 <a id="top"></a>
 ![logo](http://TIOF.Click/TIOFWikiHeader)
-***
+
 
 ## To the citizen
 

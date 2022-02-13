@@ -20,7 +20,7 @@
 3. [Contents](#contents)
    - [Descriptions](#descriptions)
    - [Logos](#logos)
-   - Fonts (Typeface) (#fonts-typeface)
+   - [Fonts (Typeface)](#fonts-typeface)
    - [Color palette](#color-palette)
    - [QR Codes](#qr-codes)
    - [#Tags](#tags)

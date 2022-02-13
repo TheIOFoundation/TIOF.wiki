@@ -218,6 +218,10 @@ The following are the official logos of The IO Foundation:
 | **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
 | **Usage** | | | | |
 
+
+For more information, please refer to [TIOF's Branding Guidelines](https://TIOF.Click/BrandingKit).
+
+
 <a href="#top">Back to top</a>
 
 ## Fonts (typeface)

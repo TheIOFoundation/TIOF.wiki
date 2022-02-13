@@ -220,6 +220,18 @@ The following are the official logos of The IO Foundation:
 
 <a href="#top">Back to top</a>
 
+## Fonts (typeface)
+The official font for The IO Foundation content is Montserrat.
+
+Note: Only in the event that the official font is not available (and only if), the following fonts can be used as backup:
+- Helvetica
+- Arial
+
+
+For more information, please refer to [TIOF's Branding Guidelines](https://TIOF.Click/BrandingKit).
+
+<a href="#top">Back to top</a>
+
 
 ## Color palette
 The following are the official colors composing The IO Foundation's color palette:
@@ -238,6 +250,9 @@ The following are the official colors composing The IO Foundation's color palett
 | **Hex** | #89898E | #4E5056 | #66B5C5 | #50919F | #F79552 |
 
 **Note:** Due to Google Calendar limitations, the [[TIOF] Public Calendar](https://TIOF.Click/EventsCal) uses their _Graphite_ color coding.
+
+
+For more information, please refer to [TIOF's Branding Guidelines](https://TIOF.Click/BrandingKit).
 
 <a href="#top">Back to top</a>
 
@@ -261,6 +276,8 @@ The following are the official #Tags used by The IO Foundation in all of its Med
 * #IamMyData
 * #EndRemedy
 * #RightsByDesign
+* #RightsTech
+
 
 Note: Each TIOF initiative has its own set of #Tags. Please refer to the corresponding [initiative's Media Kit](#tiof-initiative) for their #Tags list.
 

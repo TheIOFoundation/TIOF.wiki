@@ -163,7 +163,7 @@ The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric 
 
 As data becomes an increasingly powerful economic, political, and social force, _programmers are emerging as the next generation of Human and Digital Rights defenders_. There remains, however, a limited international understanding of the impact of technology on Human and Digital Rights.
 
-Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with all stakeholders ranging from civil society, programmer communities, bodies of governance and corporate.
+Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Data-Centric Digital Rights in collaboration with all stakeholders ranging from civil society, programmer communities, bodies of governance and corporate.
 
 <a href="#top">Back to top</a>
 

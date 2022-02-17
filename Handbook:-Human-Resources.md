@@ -64,7 +64,38 @@ Notifications will also reach the people involved in the position (their own per
 
 
 
+Member Provisioning Stages
+Sourcing
+When: When we open a position and go through all the existing leads to offer it to them.
+Team: Notification (?)
+Applicant: You have been selected for a new position + Basic Info
 
+
+
+Applied
+When: When a new applicant applies for an open position.
+Team: Notification 
+Applicant: Thx  + Basic Info
+
+Screening
+When: A candidate made first cut.
+Team: 
+Applicant: Informed + extra info
+
+Interview
+When: 
+Team: 
+Applicant: 
+
+Offer
+When: 
+Team: 
+Applicant: 
+
+Hired
+When: 
+Team: 
+Applicant: 
 
 
 

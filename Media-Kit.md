@@ -1,6 +1,3 @@
-# MOVED TO GITBOOK
-
-
 <a id="top"></a>
 ![logo](http://TIOF.Click/TIOFWikiHeader)
 
